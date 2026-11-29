@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T10:21:47.498726+00:00",
+  "generated_at": "2026-11-29T02:43:14.391268+00:00",
   "teams": {
     "BOS": {
       "skaters": [
@@ -232,12 +232,6 @@
           "birthDate": "2001-09-19"
         },
         {
-          "name": "Conor Sheary",
-          "id": 8477839,
-          "position": "LW",
-          "birthDate": "1992-06-08"
-        },
-        {
           "name": "Tage Thompson",
           "id": 8479420,
           "position": "C",
@@ -400,10 +394,10 @@
           "birthDate": "2002-03-28"
         },
         {
-          "name": "Jacob Bernard-Docker",
-          "id": 8480879,
+          "name": "Jacob Bryson",
+          "id": 8480196,
           "position": "D",
-          "birthDate": "2000-06-30"
+          "birthDate": "1997-11-18"
         },
         {
           "name": "Ben Chiarot",
@@ -980,6 +974,12 @@
           "id": 8476453,
           "position": "RW",
           "birthDate": "1993-06-17"
+        },
+        {
+          "name": "Lucas Mercuri",
+          "id": 8482518,
+          "position": "C",
+          "birthDate": "2002-03-07"
         },
         {
           "name": "Ilya Mikheyev",
@@ -2490,6 +2490,12 @@
           "birthDate": "1993-12-18"
         },
         {
+          "name": "Clay Stevenson",
+          "id": 8483532,
+          "position": "G",
+          "birthDate": "1999-03-03"
+        },
+        {
           "name": "Logan Thompson",
           "id": 8480313,
           "position": "G",
@@ -2812,6 +2818,12 @@
           "id": 8478406,
           "position": "G",
           "birthDate": "1996-12-09"
+        },
+        {
+          "name": "Trent Miner",
+          "id": 8481529,
+          "position": "G",
+          "birthDate": "2001-02-05"
         },
         {
           "name": "Scott Wedgewood",
@@ -3254,12 +3266,6 @@
           "id": 8481593,
           "position": "D",
           "birthDate": "2001-09-08"
-        },
-        {
-          "name": "William Trudeau",
-          "id": 8482806,
-          "position": "D",
-          "birthDate": "2002-10-11"
         },
         {
           "name": "Adam Wilsby",
@@ -3838,12 +3844,6 @@
           "birthDate": "2006-10-02"
         },
         {
-          "name": "Nico Myatovic",
-          "id": 8484201,
-          "position": "LW",
-          "birthDate": "2004-12-01"
-        },
-        {
           "name": "Nikita Nesterenko",
           "id": 8481754,
           "position": "C",
@@ -4136,6 +4136,12 @@
           "id": 8480842,
           "position": "C",
           "birthDate": "2000-06-29"
+        },
+        {
+          "name": "Isaac Howard",
+          "id": 8483455,
+          "position": "LW",
+          "birthDate": "2004-03-30"
         },
         {
           "name": "Zach Hyman",
@@ -4726,6 +4732,12 @@
           "id": 8475831,
           "position": "G",
           "birthDate": "1991-11-25"
+        },
+        {
+          "name": "Nikke Kokko",
+          "id": 8483668,
+          "position": "G",
+          "birthDate": "2004-03-14"
         }
       ]
     },
@@ -4820,6 +4832,12 @@
           "id": 8482079,
           "position": "C",
           "birthDate": "2001-09-23"
+        },
+        {
+          "name": "Chase Wouters",
+          "id": 8481163,
+          "position": "C",
+          "birthDate": "2000-02-08"
         },
         {
           "name": "Guillaume Brisebois",

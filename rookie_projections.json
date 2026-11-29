@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T10:21:47.502553+00:00",
+  "generated_at": "2026-11-29T02:43:14.394550+00:00",
   "players": {
     "callerosen": {
       "points_pg": 0.2236,
@@ -55,6 +55,17 @@
       "source_games": 53,
       "name": "Jake O'Brien",
       "team": "SEA"
+    },
+    "chasewouters": {
+      "points_pg": 0.1634,
+      "goals_pg": 0.0691,
+      "assists_pg": 0.0943,
+      "shots_pg": 0.7683,
+      "source_league": "AHL",
+      "source_season": 20252026,
+      "source_games": 70,
+      "name": "Chase Wouters",
+      "team": "VAN"
     }
   }
 }
