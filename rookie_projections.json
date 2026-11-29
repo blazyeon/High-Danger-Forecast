@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T02:43:14.394550+00:00",
+  "generated_at": "2026-11-29T10:19:19.166103+00:00",
   "players": {
     "callerosen": {
       "points_pg": 0.2236,
@@ -11,17 +11,6 @@
       "source_games": 61,
       "name": "Calle Rosen",
       "team": "STL"
-    },
-    "yegorborikov": {
-      "points_pg": 0.3763,
-      "goals_pg": 0.2007,
-      "assists_pg": 0.1756,
-      "shots_pg": 2.2298,
-      "source_league": "KHL",
-      "source_season": 20252026,
-      "source_games": 59,
-      "name": "Yegor Borikov",
-      "team": "UTA"
     },
     "kirillkirsanov": {
       "points_pg": 0.264,
