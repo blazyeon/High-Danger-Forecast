@@ -1,14 +1,8 @@
 {
-  "generated_at": "2026-11-29T10:19:19.162237+00:00",
+  "generated_at": "2026-11-30T03:01:40.157422+00:00",
   "teams": {
     "BOS": {
       "skaters": [
-        {
-          "name": "Michael Eyssimont",
-          "id": 8479591,
-          "position": "C",
-          "birthDate": "1996-09-09"
-        },
         {
           "name": "Morgan Geekie",
           "id": 8479987,
@@ -1906,12 +1900,6 @@
           "birthDate": "1993-03-14"
         },
         {
-          "name": "Juuso Parssinen",
-          "id": 8481704,
-          "position": "C",
-          "birthDate": "2001-02-01"
-        },
-        {
           "name": "Gabe Perreault",
           "id": 8484210,
           "position": "RW",
@@ -2674,12 +2662,6 @@
           "birthDate": "2001-05-10"
         },
         {
-          "name": "Gavin Brindley",
-          "id": 8484149,
-          "position": "C",
-          "birthDate": "2004-10-05"
-        },
-        {
           "name": "T.J. Hughes",
           "id": 8486171,
           "position": "RW",
@@ -2818,12 +2800,6 @@
           "id": 8478406,
           "position": "G",
           "birthDate": "1996-12-09"
-        },
-        {
-          "name": "Trent Miner",
-          "id": 8481529,
-          "position": "G",
-          "birthDate": "2001-02-05"
         },
         {
           "name": "Scott Wedgewood",
@@ -3380,12 +3356,6 @@
           "id": 8480281,
           "position": "RW",
           "birthDate": "1999-06-25"
-        },
-        {
-          "name": "Nathan Walker",
-          "id": 8477573,
-          "position": "LW",
-          "birthDate": "1994-02-07"
         },
         {
           "name": "Justin Barron",

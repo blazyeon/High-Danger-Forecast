@@ -13,13 +13,13 @@
   },
   {
     "team": "BOS",
-    "player": "James Hagens",
-    "status": "ir",
+    "player": "David Pastrnak",
+    "status": "dtd",
     "injured": true
   },
   {
     "team": "BOS",
-    "player": "David Pastrnak",
+    "player": "Elias Lindholm",
     "status": "dtd",
     "injured": true
   },
@@ -86,12 +86,6 @@
   {
     "team": "CHI",
     "player": "Connor Bedard",
-    "status": "out",
-    "injured": true
-  },
-  {
-    "team": "CHI",
-    "player": "Wyatt Kaiser",
     "status": "out",
     "injured": true
   },
@@ -325,14 +319,20 @@
   },
   {
     "team": "NYI",
+    "player": "Kyle Palmieri",
+    "status": "ir",
+    "injured": true
+  },
+  {
+    "team": "NYI",
     "player": "Ryan Pulock",
     "status": "out",
     "injured": true
   },
   {
     "team": "NYI",
-    "player": "Kyle Palmieri",
-    "status": "ir",
+    "player": "Anthony Duclair",
+    "status": "out",
     "injured": true
   },
   {
@@ -632,12 +632,18 @@
   {
     "team": "VAN",
     "player": "Elias Pettersson",
-    "status": "dtd",
+    "status": "ir",
     "injured": true
   },
   {
     "team": "VAN",
     "player": "Filip Chytil",
+    "status": "dtd",
+    "injured": true
+  },
+  {
+    "team": "VAN",
+    "player": "Elias Nils Pettersson",
     "status": "dtd",
     "injured": true
   },
