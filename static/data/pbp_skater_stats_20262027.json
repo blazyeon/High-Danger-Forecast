@@ -3115,12 +3115,12 @@
       "goals": 2,
       "assists": 4,
       "points": 6,
-      "shots": 29,
+      "shots": 30,
       "gpg": 0.08695652173913043,
       "apg": 0.17391304347826086,
       "ppg": 0.2608695652173913,
-      "sogpg": 1.2608695652173914,
-      "sh_pct": 0.06896551724137931,
+      "sogpg": 1.3043478260869565,
+      "sh_pct": 0.06666666666666667,
       "plus_minus": -7,
       "pim": 6,
       "toi_pg": 14.013043333333334,
@@ -3132,7 +3132,7 @@
       "xgf_pg": 0.08857025291396008,
       "pbp_goals": 2,
       "pbp_assists": 4,
-      "pbp_shots": 29
+      "pbp_shots": 30
     },
     {
       "name": "Dmitri Voronkov",
@@ -9714,7 +9714,7 @@
       "power_play_goals": 0,
       "short_handed_goals": 0,
       "game_winning_goals": 0,
-      "xgf_pg": 0.22817421948737465,
+      "xgf_pg": 0.2260584429208763,
       "pbp_goals": 7,
       "pbp_assists": 6,
       "pbp_shots": 33
@@ -9862,12 +9862,12 @@
       "goals": 2,
       "assists": 2,
       "points": 4,
-      "shots": 13,
+      "shots": 14,
       "gpg": 0.14285714285714285,
       "apg": 0.14285714285714285,
       "ppg": 0.2857142857142857,
-      "sogpg": 0.9285714285714286,
-      "sh_pct": 0.15384615384615385,
+      "sogpg": 1.0,
+      "sh_pct": 0.14285714285714285,
       "plus_minus": 1,
       "pim": 9,
       "toi_pg": 8.876190000000001,
@@ -9879,7 +9879,7 @@
       "xgf_pg": 0.10729119824767187,
       "pbp_goals": 2,
       "pbp_assists": 2,
-      "pbp_shots": 13
+      "pbp_shots": 14
     },
     {
       "name": "Lane Hutson",
@@ -10740,7 +10740,7 @@
       "power_play_goals": 0,
       "short_handed_goals": 1,
       "game_winning_goals": 1,
-      "xgf_pg": 0.2131850797012176,
+      "xgf_pg": 0.2130301997968029,
       "pbp_goals": 4,
       "pbp_assists": 23,
       "pbp_shots": 76
@@ -12505,12 +12505,12 @@
       "goals": 2,
       "assists": 1,
       "points": 3,
-      "shots": 19,
+      "shots": 18,
       "gpg": 0.10526315789473684,
       "apg": 0.05263157894736842,
       "ppg": 0.15789473684210525,
-      "sogpg": 1.0,
-      "sh_pct": 0.10526315789473684,
+      "sogpg": 0.9473684210526315,
+      "sh_pct": 0.1111111111111111,
       "plus_minus": -4,
       "pim": 4,
       "toi_pg": 9.025438333333334,
@@ -12519,10 +12519,10 @@
       "power_play_goals": 0,
       "short_handed_goals": 1,
       "game_winning_goals": 0,
-      "xgf_pg": 0.14999098400309657,
+      "xgf_pg": 0.14714910689832114,
       "pbp_goals": 2,
       "pbp_assists": 1,
-      "pbp_shots": 19
+      "pbp_shots": 18
     },
     {
       "name": "Noah Laba",
@@ -13059,7 +13059,7 @@
       "power_play_goals": 0,
       "short_handed_goals": 0,
       "game_winning_goals": 0,
-      "xgf_pg": 0.09955578243037831,
+      "xgf_pg": 0.09955428123511496,
       "pbp_goals": 1,
       "pbp_assists": 6,
       "pbp_shots": 27
@@ -13339,12 +13339,12 @@
       "goals": 1,
       "assists": 3,
       "points": 4,
-      "shots": 20,
+      "shots": 21,
       "gpg": 0.038461538461538464,
       "apg": 0.11538461538461539,
       "ppg": 0.15384615384615385,
-      "sogpg": 0.7692307692307693,
-      "sh_pct": 0.05,
+      "sogpg": 0.8076923076923077,
+      "sh_pct": 0.047619047619047616,
       "plus_minus": 1,
       "pim": 14,
       "toi_pg": 14.937819999999999,
@@ -13356,7 +13356,7 @@
       "xgf_pg": 0.05945370384735849,
       "pbp_goals": 1,
       "pbp_assists": 3,
-      "pbp_shots": 20
+      "pbp_shots": 21
     },
     {
       "name": "Hoyt Stanley",
@@ -14257,10 +14257,10 @@
       "ppg": 0.8148148148148148,
       "sogpg": 2.1481481481481484,
       "sh_pct": 0.05172413793103448,
-      "plus_minus": -12,
+      "plus_minus": -13,
       "pim": 6,
-      "toi_pg": 23.285801666666668,
-      "ppg_raw": 1397.1481,
+      "toi_pg": 23.28395,
+      "ppg_raw": 1397.037,
       "faceoff_pct": 0.0,
       "power_play_goals": 2,
       "short_handed_goals": 0,
@@ -14311,10 +14311,10 @@
       "ppg": 0.5769230769230769,
       "sogpg": 2.6153846153846154,
       "sh_pct": 0.1323529411764706,
-      "plus_minus": -12,
+      "plus_minus": -11,
       "pim": 6,
-      "toi_pg": 19.70064166666667,
-      "ppg_raw": 1182.0385,
+      "toi_pg": 19.702563333333334,
+      "ppg_raw": 1182.1538,
       "faceoff_pct": 44.4444,
       "power_play_goals": 3,
       "short_handed_goals": 1,
@@ -14400,7 +14400,7 @@
       "power_play_goals": 0,
       "short_handed_goals": 0,
       "game_winning_goals": 0,
-      "xgf_pg": 0.12633319437841145,
+      "xgf_pg": 0.12603136838465168,
       "pbp_goals": 4,
       "pbp_assists": 6,
       "pbp_shots": 28
@@ -21447,5 +21447,5 @@
       "pbp_shots": 21
     }
   ],
-  "updated_at": "2026-12-01T10:13:02Z"
+  "updated_at": "2026-12-01T19:10:22Z"
 }

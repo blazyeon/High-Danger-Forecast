@@ -12,6 +12,12 @@
     "injured": true
   },
   {
+    "team": "ANA",
+    "player": "Roger McQueen",
+    "status": "dtd",
+    "injured": true
+  },
+  {
     "team": "BOS",
     "player": "Elias Lindholm",
     "status": "ir",
@@ -108,12 +114,6 @@
     "injured": true
   },
   {
-    "team": "CHI",
-    "player": "Jordan Greenway",
-    "status": "dtd",
-    "injured": true
-  },
-  {
     "team": "CBJ",
     "player": "Conor Garland",
     "status": "ir",
@@ -147,12 +147,6 @@
     "team": "COL",
     "player": "Nathan MacKinnon",
     "status": "out",
-    "injured": true
-  },
-  {
-    "team": "COL",
-    "player": "Mackenzie Blackwood",
-    "status": "dtd",
     "injured": true
   },
   {
@@ -207,6 +201,12 @@
     "team": "DET",
     "player": "Sam Montembeault",
     "status": "ir",
+    "injured": true
+  },
+  {
+    "team": "DET",
+    "player": "Mason Appleton",
+    "status": "dtd",
     "injured": true
   },
   {
