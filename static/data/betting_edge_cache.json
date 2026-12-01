@@ -20237,6 +20237,435 @@
         }
       ],
       "no_odds_games": []
+    },
+    "2026-12-01": {
+      "date": "2026-12-01",
+      "computed_at": "2026-12-01T10:13:46.658865+00:00",
+      "source": "sharpapi",
+      "odds_fetched_at": "2026-12-01T10:13:18.120351+00:00",
+      "warning": null,
+      "no_games": false,
+      "scanned": 9,
+      "matched": 9,
+      "with_edges": 9,
+      "dropped": 0,
+      "games": [
+        {
+          "home": "WSH",
+          "away": "VAN",
+          "home_name": "Capitals",
+          "away_name": "Canucks",
+          "start_time": "2026-12-02T00:00:00Z",
+          "best_edge": 0.1547,
+          "edges": [
+            {
+              "market": "Total 6.5",
+              "side": "Under",
+              "pick": "Under",
+              "team": null,
+              "odds": 100,
+              "odds_decimal": 2.0,
+              "model_prob": 0.633,
+              "implied_prob": 0.4783,
+              "edge": 0.1547,
+              "book": "draftkings"
+            },
+            {
+              "market": "Puck Line (-1.5)",
+              "side": "WAS Capitals",
+              "pick": "WAS Capitals",
+              "team": "WSH",
+              "odds": -130,
+              "odds_decimal": 1.7692307692307692,
+              "model_prob": 0.605,
+              "implied_prob": 0.5427,
+              "edge": 0.0623,
+              "book": "draftkings"
+            },
+            {
+              "market": "Moneyline",
+              "side": "WAS Capitals",
+              "pick": "WAS Capitals",
+              "team": "WSH",
+              "odds": -325,
+              "odds_decimal": 1.3076923076923077,
+              "model_prob": 0.716,
+              "implied_prob": 0.7335,
+              "edge": -0.0175,
+              "book": "draftkings"
+            }
+          ]
+        },
+        {
+          "home": "EDM",
+          "away": "BUF",
+          "home_name": "Oilers",
+          "away_name": "Sabres",
+          "start_time": "2026-12-02T01:00:00Z",
+          "best_edge": 0.1453,
+          "edges": [
+            {
+              "market": "Total 6.5",
+              "side": "Under",
+              "pick": "Under",
+              "team": null,
+              "odds": -114,
+              "odds_decimal": 1.8771929824561404,
+              "model_prob": 0.654,
+              "implied_prob": 0.5087,
+              "edge": 0.1453,
+              "book": "fanduel"
+            },
+            {
+              "market": "Puck Line (-1.5)",
+              "side": "EDM Oilers",
+              "pick": "EDM Oilers",
+              "team": "EDM",
+              "odds": 164,
+              "odds_decimal": 2.6399999999999997,
+              "model_prob": 0.468,
+              "implied_prob": 0.3631,
+              "edge": 0.1049,
+              "book": "draftkings"
+            },
+            {
+              "market": "Moneyline",
+              "side": "Edmonton Oilers",
+              "pick": "Edmonton Oilers",
+              "team": "EDM",
+              "odds": -148,
+              "odds_decimal": 1.6756756756756757,
+              "model_prob": 0.621,
+              "implied_prob": 0.5721,
+              "edge": 0.0489,
+              "book": "draftkings"
+            }
+          ]
+        },
+        {
+          "home": "LAK",
+          "away": "VGK",
+          "home_name": "Kings",
+          "away_name": "Golden Knights",
+          "start_time": "2026-12-02T03:00:00Z",
+          "best_edge": 0.1255,
+          "edges": [
+            {
+              "market": "Moneyline",
+              "side": "VGK Golden Knights",
+              "pick": "VGK Golden Knights",
+              "team": "VGK",
+              "odds": -125,
+              "odds_decimal": 1.8,
+              "model_prob": 0.658,
+              "implied_prob": 0.5325,
+              "edge": 0.1255,
+              "book": "draftkings"
+            },
+            {
+              "market": "Total 6.5",
+              "side": "Under",
+              "pick": "Under",
+              "team": null,
+              "odds": -135,
+              "odds_decimal": 1.7407407407407407,
+              "model_prob": 0.667,
+              "implied_prob": 0.5514,
+              "edge": 0.1156,
+              "book": "draftkings"
+            },
+            {
+              "market": "Puck Line (-1.5)",
+              "side": "VGK Golden Knights",
+              "pick": "VGK Golden Knights",
+              "team": "VGK",
+              "odds": 195,
+              "odds_decimal": 2.95,
+              "model_prob": 0.434,
+              "implied_prob": 0.325,
+              "edge": 0.109,
+              "book": "draftkings"
+            }
+          ]
+        },
+        {
+          "home": "NJD",
+          "away": "SJS",
+          "home_name": "Devils",
+          "away_name": "Sharks",
+          "start_time": "2026-12-02T00:30:00Z",
+          "best_edge": 0.1233,
+          "edges": [
+            {
+              "market": "Puck Line (-1.5)",
+              "side": "NJ Devils",
+              "pick": "NJ Devils",
+              "team": "NJD",
+              "odds": -108,
+              "odds_decimal": 1.925925925925926,
+              "model_prob": 0.619,
+              "implied_prob": 0.4957,
+              "edge": 0.1233,
+              "book": "draftkings"
+            },
+            {
+              "market": "Total 6.5",
+              "side": "Under",
+              "pick": "Under",
+              "team": null,
+              "odds": -105,
+              "odds_decimal": 1.9523809523809523,
+              "model_prob": 0.516,
+              "implied_prob": 0.4892,
+              "edge": 0.0268,
+              "book": "draftkings"
+            },
+            {
+              "market": "Moneyline",
+              "side": "NJ Devils",
+              "pick": "NJ Devils",
+              "team": "NJD",
+              "odds": -265,
+              "odds_decimal": 1.3773584905660377,
+              "model_prob": 0.689,
+              "implied_prob": 0.6958,
+              "edge": -0.0068,
+              "book": "draftkings"
+            }
+          ]
+        },
+        {
+          "home": "BOS",
+          "away": "COL",
+          "home_name": "Bruins",
+          "away_name": "Avalanche",
+          "start_time": "2026-12-02T01:00:00Z",
+          "best_edge": 0.1013,
+          "edges": [
+            {
+              "market": "Total 6.5",
+              "side": "Under",
+              "pick": "Under",
+              "team": null,
+              "odds": -130,
+              "odds_decimal": 1.7692307692307692,
+              "model_prob": 0.644,
+              "implied_prob": 0.5427,
+              "edge": 0.1013,
+              "book": "draftkings"
+            },
+            {
+              "market": "Puck Line (1.5)",
+              "side": "BOS Bruins",
+              "pick": "BOS Bruins",
+              "team": "BOS",
+              "odds": -238,
+              "odds_decimal": 1.4201680672268908,
+              "model_prob": 0.741,
+              "implied_prob": 0.675,
+              "edge": 0.066,
+              "book": "draftkings"
+            },
+            {
+              "market": "Moneyline",
+              "side": "Colorado Avalanche",
+              "pick": "Colorado Avalanche",
+              "team": "COL",
+              "odds": -125,
+              "odds_decimal": 1.8,
+              "model_prob": 0.536,
+              "implied_prob": 0.5312,
+              "edge": 0.0048,
+              "book": "fanduel"
+            }
+          ]
+        },
+        {
+          "home": "ANA",
+          "away": "MIN",
+          "home_name": "Ducks",
+          "away_name": "Wild",
+          "start_time": "2026-12-02T03:00:00Z",
+          "best_edge": 0.0792,
+          "edges": [
+            {
+              "market": "Total 6.5",
+              "side": "Under",
+              "pick": "Under",
+              "team": null,
+              "odds": -115,
+              "odds_decimal": 1.8695652173913042,
+              "model_prob": 0.59,
+              "implied_prob": 0.5108,
+              "edge": 0.0792,
+              "book": "draftkings"
+            },
+            {
+              "market": "Puck Line (1.5)",
+              "side": "ANA Ducks",
+              "pick": "ANA Ducks",
+              "team": "ANA",
+              "odds": -175,
+              "odds_decimal": 1.5714285714285714,
+              "model_prob": 0.66,
+              "implied_prob": 0.6092,
+              "edge": 0.0508,
+              "book": "draftkings"
+            },
+            {
+              "market": "Moneyline",
+              "side": "Minnesota Wild",
+              "pick": "Minnesota Wild",
+              "team": "MIN",
+              "odds": -155,
+              "odds_decimal": 1.6451612903225805,
+              "model_prob": 0.611,
+              "implied_prob": 0.583,
+              "edge": 0.028,
+              "book": "draftkings"
+            }
+          ]
+        },
+        {
+          "home": "SEA",
+          "away": "DAL",
+          "home_name": "Kraken",
+          "away_name": "Stars",
+          "start_time": "2026-12-02T02:40:00Z",
+          "best_edge": 0.0731,
+          "edges": [
+            {
+              "market": "Total 5.5",
+              "side": "Under",
+              "pick": "Under",
+              "team": null,
+              "odds": 102,
+              "odds_decimal": 2.02,
+              "model_prob": 0.547,
+              "implied_prob": 0.4739,
+              "edge": 0.0731,
+              "book": "draftkings"
+            },
+            {
+              "market": "Moneyline",
+              "side": "Dallas Stars",
+              "pick": "Dallas Stars",
+              "team": "DAL",
+              "odds": -170,
+              "odds_decimal": 1.5882352941176472,
+              "model_prob": 0.649,
+              "implied_prob": 0.6038,
+              "edge": 0.0452,
+              "book": "draftkings"
+            },
+            {
+              "market": "Puck Line (-1.5)",
+              "side": "DAL Stars",
+              "pick": "DAL Stars",
+              "team": "DAL",
+              "odds": 142,
+              "odds_decimal": 2.42,
+              "model_prob": 0.403,
+              "implied_prob": 0.3962,
+              "edge": 0.0068,
+              "book": "draftkings"
+            }
+          ]
+        },
+        {
+          "home": "NYI",
+          "away": "FLA",
+          "home_name": "Islanders",
+          "away_name": "Panthers",
+          "start_time": "2026-12-02T00:00:00Z",
+          "best_edge": 0.0586,
+          "edges": [
+            {
+              "market": "Moneyline",
+              "side": "Florida Panthers",
+              "pick": "Florida Panthers",
+              "team": "FLA",
+              "odds": -135,
+              "odds_decimal": 1.7407407407407407,
+              "model_prob": 0.61,
+              "implied_prob": 0.5514,
+              "edge": 0.0586,
+              "book": "draftkings"
+            },
+            {
+              "market": "Puck Line (-1.5)",
+              "side": "FLA Panthers",
+              "pick": "FLA Panthers",
+              "team": "FLA",
+              "odds": 180,
+              "odds_decimal": 2.8,
+              "model_prob": 0.379,
+              "implied_prob": 0.3425,
+              "edge": 0.0365,
+              "book": "draftkings"
+            },
+            {
+              "market": "Total 5.5",
+              "side": "Over",
+              "pick": "Over",
+              "team": null,
+              "odds": -118,
+              "odds_decimal": 1.847457627118644,
+              "model_prob": 0.546,
+              "implied_prob": 0.5174,
+              "edge": 0.0286,
+              "book": "draftkings"
+            }
+          ]
+        },
+        {
+          "home": "DET",
+          "away": "CGY",
+          "home_name": "Red Wings",
+          "away_name": "Flames",
+          "start_time": "2026-12-02T00:00:00Z",
+          "best_edge": 0.0392,
+          "edges": [
+            {
+              "market": "Total 5.5",
+              "side": "Over",
+              "pick": "Over",
+              "team": null,
+              "odds": -115,
+              "odds_decimal": 1.8695652173913042,
+              "model_prob": 0.55,
+              "implied_prob": 0.5108,
+              "edge": 0.0392,
+              "book": "draftkings"
+            },
+            {
+              "market": "Puck Line (-1.5)",
+              "side": "DET Red Wings",
+              "pick": "DET Red Wings",
+              "team": "DET",
+              "odds": 164,
+              "odds_decimal": 2.6399999999999997,
+              "model_prob": 0.369,
+              "implied_prob": 0.3631,
+              "edge": 0.0059,
+              "book": "draftkings"
+            },
+            {
+              "market": "Moneyline",
+              "side": "Detroit Red Wings",
+              "pick": "Detroit Red Wings",
+              "team": "DET",
+              "odds": -162,
+              "odds_decimal": 1.617283950617284,
+              "model_prob": 0.524,
+              "implied_prob": 0.5934,
+              "edge": -0.0694,
+              "book": "draftkings"
+            }
+          ]
+        }
+      ],
+      "no_odds_games": []
     }
   }
 }
