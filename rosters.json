@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T19:12:06.626467+00:00",
+  "generated_at": "2026-12-02T17:07:11.731327+00:00",
   "teams": {
     "BOS": {
       "skaters": [
@@ -628,12 +628,6 @@
           "birthDate": "2004-02-03"
         },
         {
-          "name": "Brett Berard",
-          "id": 8482132,
-          "position": "LW",
-          "birthDate": "2002-09-09"
-        },
-        {
           "name": "Zachary Bolduc",
           "id": 8482737,
           "position": "RW",
@@ -922,6 +916,12 @@
     "TBL": {
       "skaters": [
         {
+          "name": "Nick Abruzzese",
+          "id": 8481720,
+          "position": "C",
+          "birthDate": "1999-06-04"
+        },
+        {
           "name": "Anthony Cirelli",
           "id": 8478519,
           "position": "C",
@@ -1084,12 +1084,6 @@
           "birthDate": "1994-08-15"
         },
         {
-          "name": "Brendan Brisson",
-          "id": 8482153,
-          "position": "C",
-          "birthDate": "2001-10-22"
-        },
-        {
           "name": "Easton Cowan",
           "id": 8484158,
           "position": "RW",
@@ -1192,12 +1186,6 @@
           "birthDate": "1993-10-12"
         },
         {
-          "name": "Cole McWard",
-          "id": 8484287,
-          "position": "D",
-          "birthDate": "2001-06-09"
-        },
-        {
           "name": "Dakota Mermis",
           "id": 8477541,
           "position": "D",
@@ -1235,12 +1223,6 @@
         }
       ],
       "goalies": [
-        {
-          "name": "Artur Akhtyamov",
-          "id": 8482515,
-          "position": "G",
-          "birthDate": "2001-10-31"
-        },
         {
           "name": "Sergei Bobrovsky",
           "id": 8475683,
@@ -1586,6 +1568,12 @@
           "id": 8481721,
           "position": "RW",
           "birthDate": "2001-03-15"
+        },
+        {
+          "name": "Lenni Hameenaho",
+          "id": 8484177,
+          "position": "RW",
+          "birthDate": "2004-11-07"
         },
         {
           "name": "Nico Hischier",
@@ -2080,12 +2068,6 @@
           "birthDate": "2003-05-02"
         },
         {
-          "name": "Cole Knuble",
-          "id": 8483787,
-          "position": "RW",
-          "birthDate": "2004-07-01"
-        },
-        {
           "name": "Travis Konecny",
           "id": 8478439,
           "position": "RW",
@@ -2444,12 +2426,6 @@
           "id": 8480796,
           "position": "D",
           "birthDate": "1999-10-06"
-        },
-        {
-          "name": "Justin Holl",
-          "id": 8475718,
-          "position": "D",
-          "birthDate": "1992-01-30"
         },
         {
           "name": "Cole Hutson",
@@ -3506,12 +3482,6 @@
           "id": 8480855,
           "position": "C",
           "birthDate": "2000-01-06"
-        },
-        {
-          "name": "Ben McCartney",
-          "id": 8481827,
-          "position": "LW",
-          "birthDate": "2001-07-13"
         },
         {
           "name": "Liam O'Brien",
@@ -4600,6 +4570,12 @@
           "birthDate": "1990-05-15"
         },
         {
+          "name": "Jagger Firkus",
+          "id": 8483442,
+          "position": "RW",
+          "birthDate": "2004-04-29"
+        },
+        {
           "name": "Frederick Gaudreau",
           "id": 8477919,
           "position": "C",
@@ -4634,6 +4610,12 @@
           "id": 8483570,
           "position": "C",
           "birthDate": "1998-11-15"
+        },
+        {
+          "name": "Jani Nyman",
+          "id": 8483497,
+          "position": "RW",
+          "birthDate": "2004-07-30"
         },
         {
           "name": "Jake O'Brien",

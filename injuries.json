@@ -37,12 +37,6 @@
   },
   {
     "team": "BUF",
-    "player": "Konsta Helenius",
-    "status": "ir",
-    "injured": true
-  },
-  {
-    "team": "BUF",
     "player": "Tyson Kozak",
     "status": "out",
     "injured": true
@@ -181,7 +175,7 @@
   },
   {
     "team": "DAL",
-    "player": "Roope Hintz",
+    "player": "Radek Faksa",
     "status": "dtd",
     "injured": true
   },
@@ -271,12 +265,6 @@
   },
   {
     "team": "MTL",
-    "player": "Josh Anderson",
-    "status": "ir",
-    "injured": true
-  },
-  {
-    "team": "MTL",
     "player": "Mike Matheson",
     "status": "out",
     "injured": true
@@ -309,6 +297,12 @@
     "team": "NJD",
     "player": "Brenden Dillon",
     "status": "out",
+    "injured": true
+  },
+  {
+    "team": "NJD",
+    "player": "Jesper Bratt",
+    "status": "dtd",
     "injured": true
   },
   {
@@ -426,12 +420,6 @@
     "injured": true
   },
   {
-    "team": "SJS",
-    "player": "Jacob Trouba",
-    "status": "dtd",
-    "injured": true
-  },
-  {
     "team": "SEA",
     "player": "Jared McCann",
     "status": "ir",
@@ -512,6 +500,12 @@
   {
     "team": "TBL",
     "player": "Nikita Kucherov",
+    "status": "dtd",
+    "injured": true
+  },
+  {
+    "team": "TBL",
+    "player": "Anthony Cirelli",
     "status": "dtd",
     "injured": true
   },
@@ -612,9 +606,21 @@
     "injured": true
   },
   {
+    "team": "VAN",
+    "player": "Zeev Buium",
+    "status": "dtd",
+    "injured": true
+  },
+  {
     "team": "VGK",
     "player": "Noah Hanifin",
     "status": "out",
+    "injured": true
+  },
+  {
+    "team": "VGK",
+    "player": "Trevor Connelly",
+    "status": "dtd",
     "injured": true
   },
   {

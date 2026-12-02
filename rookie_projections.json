@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-01T19:12:06.630712+00:00",
+  "generated_at": "2026-12-02T17:07:11.734545+00:00",
   "players": {
-    "rileyduran": {
-      "points_pg": 0.34,
-      "goals_pg": 0.08,
-      "assists_pg": 0.26,
-      "shots_pg": 0.8889,
+    "nickabruzzese": {
+      "points_pg": 0.418,
+      "goals_pg": 0.11,
+      "assists_pg": 0.308,
+      "shots_pg": 1.2222,
       "source_league": "AHL",
       "source_season": 20262027,
-      "source_games": 22,
-      "name": "Riley Duran",
-      "team": "BOS"
+      "source_games": 20,
+      "name": "Nick Abruzzese",
+      "team": "TBL"
     },
     "pierreengvall": {
       "points_pg": 0.4017,
@@ -44,17 +44,6 @@
       "source_games": 20,
       "name": "Kirill Kirsanov",
       "team": "LAK"
-    },
-    "camlund": {
-      "points_pg": 0.2973,
-      "goals_pg": 0.107,
-      "assists_pg": 0.1903,
-      "shots_pg": 1.1892,
-      "source_league": "AHL",
-      "source_season": 20252026,
-      "source_games": 37,
-      "name": "Cam Lund",
-      "team": "SJS"
     },
     "jakeobrien": {
       "points_pg": 0.4738,
