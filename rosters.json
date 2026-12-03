@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:07:11.731327+00:00",
+  "generated_at": "2026-12-03T00:25:11.821848+00:00",
   "teams": {
     "BOS": {
       "skaters": [
@@ -968,6 +968,12 @@
           "id": 8480995,
           "position": "RW",
           "birthDate": "1999-03-09"
+        },
+        {
+          "name": "Dominic James",
+          "id": 8483752,
+          "position": "C",
+          "birthDate": "2002-07-03"
         },
         {
           "name": "Nikita Kucherov",
@@ -2194,12 +2200,6 @@
           "birthDate": "1999-06-26"
         },
         {
-          "name": "Avery Hayes",
-          "id": 8482993,
-          "position": "RW",
-          "birthDate": "2002-10-10"
-        },
-        {
           "name": "Ben Kindel",
           "id": 8485414,
           "position": "C",
@@ -2408,6 +2408,12 @@
           "id": 8476880,
           "position": "RW",
           "birthDate": "1994-03-29"
+        },
+        {
+          "name": "Ryan Chesley",
+          "id": 8483430,
+          "position": "D",
+          "birthDate": "2004-02-27"
         },
         {
           "name": "Jakob Chychrun",
@@ -3102,12 +3108,6 @@
           "birthDate": "1998-06-07"
         },
         {
-          "name": "Calvin Pickard",
-          "id": 8475717,
-          "position": "G",
-          "birthDate": "1992-04-15"
-        },
-        {
           "name": "Jesper Wallstedt",
           "id": 8482661,
           "position": "G",
@@ -3392,12 +3392,6 @@
           "id": 8476892,
           "position": "D",
           "birthDate": "1993-05-12"
-        },
-        {
-          "name": "Calle Rosen",
-          "id": 8480157,
-          "position": "D",
-          "birthDate": "1994-02-02"
         },
         {
           "name": "Tyler Tucker",
@@ -4364,12 +4358,6 @@
           "id": 8476979,
           "position": "D",
           "birthDate": "1992-03-14"
-        },
-        {
-          "name": "Kirill Kirsanov",
-          "id": 8482922,
-          "position": "D",
-          "birthDate": "2002-09-19"
         }
       ],
       "goalies": [

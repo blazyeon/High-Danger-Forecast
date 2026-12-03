@@ -1,6 +1,6 @@
 {
   "source": "daily_faceoff",
-  "updated_at": "2026-12-02T16:27:24.760Z",
+  "updated_at": "2026-12-03T00:21:54.060Z",
   "teams": {
     "ANA": {
       "pp1": [
@@ -125,8 +125,8 @@
         "Ivan Provorov",
         "Damon Severson"
       ],
-      "updated_at": "2026-12-01T14:39:00.884Z",
-      "source": "Last Game (2026-11-30)"
+      "updated_at": "2026-12-02T18:01:42.473Z",
+      "source": "Brian Hedger"
     },
     "COL": {
       "pp1": [
@@ -269,8 +269,8 @@
         "Noah Dobson",
         "Alexandre Texier"
       ],
-      "updated_at": "2026-12-02T16:27:24.760Z",
-      "source": "Projected"
+      "updated_at": "2026-12-03T00:16:42.313Z",
+      "source": "Arpon Basu"
     },
     "NSH": {
       "pp1": [
@@ -335,7 +335,7 @@
         "Adam Fox"
       ],
       "pp2": [
-        "Tye Kartye",
+        "Eeli Tolvanen",
         "Taylor Raddysh",
         "Will Cuylle",
         "Sean Durzi",
@@ -359,8 +359,8 @@
         "Thomas Chabot",
         "Fabian Zetterlund"
       ],
-      "updated_at": "2026-12-01T14:36:01.043Z",
-      "source": "Last Game (2026-11-30)"
+      "updated_at": "2026-12-02T19:12:34.532Z",
+      "source": "Alex Adams"
     },
     "PHI": {
       "pp1": [
@@ -377,8 +377,8 @@
         "Oliver Bonk",
         "Tyson Foerster"
       ],
-      "updated_at": "2026-12-01T14:41:48.313Z",
-      "source": "Last Game (2026-11-30)"
+      "updated_at": "2026-12-02T19:11:38.423Z",
+      "source": "Charlie O'Connor"
     },
     "PIT": {
       "pp1": [
@@ -436,21 +436,21 @@
     },
     "STL": {
       "pp1": [
-        "Dylan Holloway",
+        "Jimmy Snuggerud",
         "Mason McTavish",
         "Jake Neighbours",
         "Robert Thomas",
         "Philip Broberg"
       ],
       "pp2": [
-        "Connor McMichael",
-        "Pius Suter",
+        "Dylan Holloway",
         "Pavel Buchnevich",
+        "Connor McMichael",
         "Logan Mailloux",
-        "Jonatan Berggren"
+        "Dalibor Dvorsky"
       ],
-      "updated_at": "2026-11-29T15:34:21.811Z",
-      "source": "Last Game (2026-11-28)"
+      "updated_at": "2026-12-02T17:28:47.684Z",
+      "source": "Lou Korac"
     },
     "TBL": {
       "pp1": [
@@ -462,13 +462,13 @@
       ],
       "pp2": [
         "Ilya Mikheyev",
-        "Anthony Cirelli",
         "Yanni Gourde",
+        "Nick Abruzzese",
         "Sam O'Reilly",
         "J.J. Moser"
       ],
-      "updated_at": "2026-12-02T03:10:41.271Z",
-      "source": "Eduardo Encina"
+      "updated_at": "2026-12-03T00:21:54.060Z",
+      "source": "Projected"
     },
     "TOR": {
       "pp1": [
@@ -480,31 +480,31 @@
       ],
       "pp2": [
         "Easton Cowan",
-        "Nick Paul",
+        "Jack Roslovic",
         "William Nylander",
         "Morgan Rielly",
-        "Jack Roslovic"
+        "Oliver Ekman-Larsson"
       ],
-      "updated_at": "2026-12-01T14:42:47.238Z",
-      "source": "Last Game (2026-11-30)"
+      "updated_at": "2026-12-02T18:02:44.688Z",
+      "source": "Arun Srinivasan"
     },
     "UTA": {
       "pp1": [
-        "Anders Lee",
-        "Vincent Trocheck",
         "Dylan Guenther",
+        "Logan Cooley",
+        "Vincent Trocheck",
         "Clayton Keller",
         "Zac Jones"
       ],
       "pp2": [
         "Yegor Borikov",
         "Barrett Hayton",
-        "Kailer Yamamoto",
+        "Anders Lee",
         "Dmitri Simashev",
         "MacKenzie Weegar"
       ],
-      "updated_at": "2026-12-01T14:46:51.119Z",
-      "source": "Last Game (2026-11-30)"
+      "updated_at": "2026-12-02T17:47:34.178Z",
+      "source": "Brogan Houston"
     },
     "VAN": {
       "pp1": [
@@ -575,8 +575,8 @@
         "Neal Pionk",
         "Dawson Mercer"
       ],
-      "updated_at": "2026-12-01T14:45:18.135Z",
-      "source": "Last Game (2026-11-30)"
+      "updated_at": "2026-12-02T19:12:10.537Z",
+      "source": "Mike McIntyre"
     }
   }
 }

@@ -457,14 +457,8 @@
   },
   {
     "team": "STL",
-    "player": "Jimmy Snuggerud",
-    "status": "ir",
-    "injured": true
-  },
-  {
-    "team": "STL",
-    "player": "Brandon Carlo",
-    "status": "ir",
+    "player": "Pavel Buchnevich",
+    "status": "dtd",
     "injured": true
   },
   {
@@ -482,13 +476,13 @@
   {
     "team": "TBL",
     "player": "Erik Cernak",
-    "status": "dtd",
+    "status": "ir",
     "injured": true
   },
   {
     "team": "TBL",
     "player": "Victor Hedman",
-    "status": "dtd",
+    "status": "ir",
     "injured": true
   },
   {
@@ -566,18 +560,6 @@
   {
     "team": "UTA",
     "player": "Mikhail Sergachev",
-    "status": "dtd",
-    "injured": true
-  },
-  {
-    "team": "UTA",
-    "player": "Logan Cooley",
-    "status": "dtd",
-    "injured": true
-  },
-  {
-    "team": "UTA",
-    "player": "Daniil But",
     "status": "dtd",
     "injured": true
   },

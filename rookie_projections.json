@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:07:11.734545+00:00",
+  "generated_at": "2026-12-03T00:25:11.826201+00:00",
   "players": {
     "nickabruzzese": {
       "points_pg": 0.418,
@@ -23,27 +23,16 @@
       "name": "Pierre Engvall",
       "team": "NYI"
     },
-    "callerosen": {
-      "points_pg": 0.2236,
-      "goals_pg": 0.0577,
-      "assists_pg": 0.1659,
-      "shots_pg": 0.6412,
-      "source_league": "AHL",
-      "source_season": 20252026,
-      "source_games": 61,
-      "name": "Calle Rosen",
-      "team": "STL"
-    },
-    "kirillkirsanov": {
-      "points_pg": 0.264,
-      "goals_pg": 0.044,
-      "assists_pg": 0.22,
-      "shots_pg": 0.4889,
+    "ryanchesley": {
+      "points_pg": 0.1467,
+      "goals_pg": 0.021,
+      "assists_pg": 0.1257,
+      "shots_pg": 0.2328,
       "source_league": "AHL",
       "source_season": 20262027,
-      "source_games": 20,
-      "name": "Kirill Kirsanov",
-      "team": "LAK"
+      "source_games": 21,
+      "name": "Ryan Chesley",
+      "team": "WSH"
     },
     "jakeobrien": {
       "points_pg": 0.4738,

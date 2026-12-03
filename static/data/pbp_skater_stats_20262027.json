@@ -739,12 +739,12 @@
       "goals": 1,
       "assists": 2,
       "points": 3,
-      "shots": 17,
+      "shots": 18,
       "gpg": 0.07692307692307693,
       "apg": 0.15384615384615385,
       "ppg": 0.23076923076923078,
-      "sogpg": 1.3076923076923077,
-      "sh_pct": 0.058823529411764705,
+      "sogpg": 1.3846153846153846,
+      "sh_pct": 0.05555555555555555,
       "plus_minus": 2,
       "pim": 2,
       "toi_pg": 11.773076666666666,
@@ -756,7 +756,7 @@
       "xgf_pg": 0.13943873421584393,
       "pbp_goals": 1,
       "pbp_assists": 2,
-      "pbp_shots": 17
+      "pbp_shots": 18
     },
     {
       "name": "Hampus Lindholm",
@@ -4881,7 +4881,7 @@
       "power_play_goals": 2,
       "short_handed_goals": 0,
       "game_winning_goals": 2,
-      "xgf_pg": 0.27723823530897374,
+      "xgf_pg": 0.27661766791168146,
       "pbp_goals": 11,
       "pbp_assists": 13,
       "pbp_shots": 54
@@ -7095,7 +7095,7 @@
       "power_play_goals": 0,
       "short_handed_goals": 1,
       "game_winning_goals": 2,
-      "xgf_pg": 0.11076665314882674,
+      "xgf_pg": 0.10875061467443187,
       "pbp_goals": 4,
       "pbp_assists": 7,
       "pbp_shots": 23
@@ -7567,12 +7567,12 @@
       "goals": 12,
       "assists": 12,
       "points": 24,
-      "shots": 64,
+      "shots": 65,
       "gpg": 0.42857142857142855,
       "apg": 0.42857142857142855,
       "ppg": 0.8571428571428571,
-      "sogpg": 2.2857142857142856,
-      "sh_pct": 0.1875,
+      "sogpg": 2.3214285714285716,
+      "sh_pct": 0.18461538461538463,
       "plus_minus": 12,
       "pim": 16,
       "toi_pg": 18.23035666666667,
@@ -7584,7 +7584,7 @@
       "xgf_pg": 0.3136550275661908,
       "pbp_goals": 12,
       "pbp_assists": 12,
-      "pbp_shots": 64
+      "pbp_shots": 65
     },
     {
       "name": "Aleksander Barkov",
@@ -7702,12 +7702,12 @@
       "goals": 12,
       "assists": 14,
       "points": 26,
-      "shots": 82,
+      "shots": 83,
       "gpg": 0.42857142857142855,
       "apg": 0.5,
       "ppg": 0.9285714285714286,
-      "sogpg": 2.9285714285714284,
-      "sh_pct": 0.14634146341463414,
+      "sogpg": 2.9642857142857144,
+      "sh_pct": 0.14457831325301204,
       "plus_minus": 6,
       "pim": 6,
       "toi_pg": 20.081548333333334,
@@ -7719,7 +7719,7 @@
       "xgf_pg": 0.4678383909666311,
       "pbp_goals": 12,
       "pbp_assists": 14,
-      "pbp_shots": 82
+      "pbp_shots": 83
     },
     {
       "name": "Sam Bennett",
@@ -9120,7 +9120,7 @@
       "power_play_goals": 8,
       "short_handed_goals": 0,
       "game_winning_goals": 5,
-      "xgf_pg": 0.44112009521719203,
+      "xgf_pg": 0.44062366971728906,
       "pbp_goals": 20,
       "pbp_assists": 30,
       "pbp_shots": 86
@@ -11938,12 +11938,12 @@
       "goals": 9,
       "assists": 17,
       "points": 26,
-      "shots": 90,
+      "shots": 91,
       "gpg": 0.3333333333333333,
       "apg": 0.6296296296296297,
       "ppg": 0.9629629629629629,
-      "sogpg": 3.3333333333333335,
-      "sh_pct": 0.1,
+      "sogpg": 3.3703703703703702,
+      "sh_pct": 0.0989010989010989,
       "plus_minus": -4,
       "pim": 16,
       "toi_pg": 26.756173333333333,
@@ -11952,10 +11952,10 @@
       "power_play_goals": 1,
       "short_handed_goals": 0,
       "game_winning_goals": 2,
-      "xgf_pg": 0.29329035498882133,
+      "xgf_pg": 0.2947055428009,
       "pbp_goals": 9,
       "pbp_assists": 17,
-      "pbp_shots": 90
+      "pbp_shots": 91
     },
     {
       "name": "Victor Eklund",
@@ -18997,11 +18997,11 @@
       "goals": 0,
       "assists": 4,
       "points": 4,
-      "shots": 11,
+      "shots": 10,
       "gpg": 0.0,
       "apg": 0.2222222222222222,
       "ppg": 0.2222222222222222,
-      "sogpg": 0.6111111111111112,
+      "sogpg": 0.5555555555555556,
       "sh_pct": 0.0,
       "plus_minus": -7,
       "pim": 33,
@@ -19011,10 +19011,10 @@
       "power_play_goals": 0,
       "short_handed_goals": 0,
       "game_winning_goals": 0,
-      "xgf_pg": 0.03827997315547228,
+      "xgf_pg": 0.0373664613199989,
       "pbp_goals": 0,
       "pbp_assists": 4,
-      "pbp_shots": 11
+      "pbp_shots": 10
     },
     {
       "name": "Brendan Gallagher",
@@ -21249,7 +21249,7 @@
       "power_play_goals": 2,
       "short_handed_goals": 0,
       "game_winning_goals": 2,
-      "xgf_pg": 0.262577715150229,
+      "xgf_pg": 0.2696384602382292,
       "pbp_goals": 7,
       "pbp_assists": 8,
       "pbp_shots": 37
@@ -21525,5 +21525,5 @@
       "pbp_shots": 21
     }
   ],
-  "updated_at": "2026-12-02T17:05:05Z"
+  "updated_at": "2026-12-03T00:23:27Z"
 }
