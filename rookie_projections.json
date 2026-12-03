@@ -1,17 +1,6 @@
 {
-  "generated_at": "2026-12-03T00:25:11.826201+00:00",
+  "generated_at": "2026-12-03T21:15:14.955517+00:00",
   "players": {
-    "nickabruzzese": {
-      "points_pg": 0.418,
-      "goals_pg": 0.11,
-      "assists_pg": 0.308,
-      "shots_pg": 1.2222,
-      "source_league": "AHL",
-      "source_season": 20262027,
-      "source_games": 20,
-      "name": "Nick Abruzzese",
-      "team": "TBL"
-    },
     "pierreengvall": {
       "points_pg": 0.4017,
       "goals_pg": 0.1913,

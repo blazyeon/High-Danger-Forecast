@@ -74,12 +74,18 @@
   {
     "team": "CAR",
     "player": "Nikolaj Ehlers",
-    "status": "out",
+    "status": "dtd",
     "injured": true
   },
   {
     "team": "CAR",
-    "player": "Logan Stankoven",
+    "player": "Andrei Svechnikov",
+    "status": "dtd",
+    "injured": true
+  },
+  {
+    "team": "CAR",
+    "player": "Taylor Hall",
     "status": "dtd",
     "injured": true
   },
@@ -97,14 +103,8 @@
   },
   {
     "team": "CHI",
-    "player": "Tyler Bertuzzi",
-    "status": "dtd",
-    "injured": true
-  },
-  {
-    "team": "CHI",
     "player": "Patrick Kane",
-    "status": "ir",
+    "status": "out",
     "injured": true
   },
   {
@@ -176,7 +176,7 @@
   {
     "team": "DAL",
     "player": "Radek Faksa",
-    "status": "dtd",
+    "status": "ir",
     "injured": true
   },
   {
@@ -254,12 +254,6 @@
   {
     "team": "MIN",
     "player": "Olli Maatta",
-    "status": "ir",
-    "injured": true
-  },
-  {
-    "team": "MIN",
-    "player": "Quinn Hughes",
     "status": "ir",
     "injured": true
   },
@@ -372,12 +366,6 @@
     "injured": true
   },
   {
-    "team": "OTT",
-    "player": "Warren Foegele",
-    "status": "ir",
-    "injured": true
-  },
-  {
     "team": "PHI",
     "player": "Nikita Grebenkin",
     "status": "ir",
@@ -453,12 +441,6 @@
     "team": "STL",
     "player": "Tyler Tucker",
     "status": "ir",
-    "injured": true
-  },
-  {
-    "team": "STL",
-    "player": "Pavel Buchnevich",
-    "status": "dtd",
     "injured": true
   },
   {
