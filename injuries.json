@@ -43,12 +43,6 @@
   },
   {
     "team": "BUF",
-    "player": "Zach Benson",
-    "status": "dtd",
-    "injured": true
-  },
-  {
-    "team": "BUF",
     "player": "Noah Ostlund",
     "status": "dtd",
     "injured": true
@@ -80,12 +74,6 @@
   {
     "team": "CAR",
     "player": "Andrei Svechnikov",
-    "status": "dtd",
-    "injured": true
-  },
-  {
-    "team": "CAR",
-    "player": "Taylor Hall",
     "status": "dtd",
     "injured": true
   },
@@ -357,6 +345,12 @@
     "team": "NYR",
     "player": "Oliver Bjorkstrand",
     "status": "out",
+    "injured": true
+  },
+  {
+    "team": "NYR",
+    "player": "Pavel Dorofeyev",
+    "status": "dtd",
     "injured": true
   },
   {
