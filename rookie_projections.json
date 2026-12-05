@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:52:59.774410+00:00",
+  "generated_at": "2026-12-05T03:08:40.530355+00:00",
   "players": {
     "pierreengvall": {
       "points_pg": 0.4017,
@@ -22,6 +22,17 @@
       "source_games": 21,
       "name": "Ryan Chesley",
       "team": "WSH"
+    },
+    "alexnylander": {
+      "points_pg": 0.3588,
+      "goals_pg": 0.1625,
+      "assists_pg": 0.1963,
+      "shots_pg": 1.8051,
+      "source_league": "AHL",
+      "source_season": 20252026,
+      "source_games": 65,
+      "name": "Alex Nylander",
+      "team": "CGY"
     },
     "jakeobrien": {
       "points_pg": 0.4738,

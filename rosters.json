@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:52:59.769811+00:00",
+  "generated_at": "2026-12-05T03:08:40.526397+00:00",
   "teams": {
     "BOS": {
       "skaters": [
@@ -20,12 +20,6 @@
           "id": 8485395,
           "position": "C",
           "birthDate": "2006-11-03"
-        },
-        {
-          "name": "Ivan Ivan",
-          "id": 8483930,
-          "position": "C",
-          "birthDate": "2002-08-20"
         },
         {
           "name": "Tanner Jeannot",
@@ -398,12 +392,6 @@
           "id": 8482078,
           "position": "LW",
           "birthDate": "2002-03-28"
-        },
-        {
-          "name": "Jacob Bryson",
-          "id": 8480196,
-          "position": "D",
-          "birthDate": "1997-11-18"
         },
         {
           "name": "Ben Chiarot",
@@ -2212,6 +2200,12 @@
           "birthDate": "1999-06-26"
         },
         {
+          "name": "Avery Hayes",
+          "id": 8482993,
+          "position": "RW",
+          "birthDate": "2002-10-10"
+        },
+        {
           "name": "Ben Kindel",
           "id": 8485414,
           "position": "C",
@@ -3964,6 +3958,12 @@
           "birthDate": "2000-09-14"
         },
         {
+          "name": "Alex Nylander",
+          "id": 8479423,
+          "position": "LW",
+          "birthDate": "1998-03-02"
+        },
+        {
           "name": "Brennan Othmann",
           "id": 8482747,
           "position": "LW",
@@ -4160,12 +4160,6 @@
           "id": 8481617,
           "position": "RW",
           "birthDate": "2001-06-24"
-        },
-        {
-          "name": "Matt Savoie",
-          "id": 8483512,
-          "position": "C",
-          "birthDate": "2004-01-01"
         },
         {
           "name": "Evan Bouchard",
@@ -4508,12 +4502,6 @@
           "id": 8475200,
           "position": "D",
           "birthDate": "1991-07-23"
-        },
-        {
-          "name": "Eric Pohlkamp",
-          "id": 8484421,
-          "position": "D",
-          "birthDate": "2004-03-23"
         },
         {
           "name": "Jacob Trouba",

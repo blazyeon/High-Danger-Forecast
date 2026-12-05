@@ -7,12 +7,6 @@
   },
   {
     "team": "ANA",
-    "player": "Leo Carlsson",
-    "status": "dtd",
-    "injured": true
-  },
-  {
-    "team": "ANA",
     "player": "Roger McQueen",
     "status": "dtd",
     "injured": true
@@ -33,6 +27,12 @@
     "team": "BUF",
     "player": "Matt Grzelcyk",
     "status": "ir",
+    "injured": true
+  },
+  {
+    "team": "BUF",
+    "player": "Mattias Samuelsson",
+    "status": "out",
     "injured": true
   },
   {
@@ -192,6 +192,12 @@
     "injured": true
   },
   {
+    "team": "DET",
+    "player": "Michael Rasmussen",
+    "status": "dtd",
+    "injured": true
+  },
+  {
     "team": "EDM",
     "player": "Alec Regula",
     "status": "ir",
@@ -260,6 +266,18 @@
   {
     "team": "MTL",
     "player": "Zack Bolduc",
+    "status": "dtd",
+    "injured": true
+  },
+  {
+    "team": "NSH",
+    "player": "Jack Drury",
+    "status": "dtd",
+    "injured": true
+  },
+  {
+    "team": "NSH",
+    "player": "Ross Colton",
     "status": "dtd",
     "injured": true
   },
@@ -354,6 +372,12 @@
     "injured": true
   },
   {
+    "team": "NYR",
+    "player": "Adam Fox",
+    "status": "dtd",
+    "injured": true
+  },
+  {
     "team": "OTT",
     "player": "William Eklund",
     "status": "ir",
@@ -396,12 +420,6 @@
     "injured": true
   },
   {
-    "team": "SJS",
-    "player": "Kiefer Sherwood",
-    "status": "ir",
-    "injured": true
-  },
-  {
     "team": "SEA",
     "player": "Jared McCann",
     "status": "ir",
@@ -435,6 +453,12 @@
     "team": "STL",
     "player": "Tyler Tucker",
     "status": "ir",
+    "injured": true
+  },
+  {
+    "team": "STL",
+    "player": "Pavel Buchnevich",
+    "status": "none",
     "injured": true
   },
   {
@@ -499,14 +523,20 @@
   },
   {
     "team": "TOR",
+    "player": "Marshall Rifai",
+    "status": "ir",
+    "injured": true
+  },
+  {
+    "team": "TOR",
     "player": "Miles Wood",
     "status": "ir",
     "injured": true
   },
   {
     "team": "TOR",
-    "player": "Marshall Rifai",
-    "status": "ir",
+    "player": "Gavin McKenna",
+    "status": "dtd",
     "injured": true
   },
   {
@@ -577,12 +607,6 @@
   },
   {
     "team": "VGK",
-    "player": "Trevor Connelly",
-    "status": "dtd",
-    "injured": true
-  },
-  {
-    "team": "VGK",
     "player": "Mark Stone",
     "status": "dtd",
     "injured": true
@@ -621,6 +645,12 @@
     "team": "WPG",
     "player": "Dylan DeMelo",
     "status": "ir",
+    "injured": true
+  },
+  {
+    "team": "WPG",
+    "player": "Isak Rosen",
+    "status": "dtd",
     "injured": true
   }
 ]
