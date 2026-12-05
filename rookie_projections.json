@@ -1,17 +1,6 @@
 {
-  "generated_at": "2026-12-05T03:08:40.530355+00:00",
+  "generated_at": "2026-12-05T10:40:15.640020+00:00",
   "players": {
-    "pierreengvall": {
-      "points_pg": 0.4017,
-      "goals_pg": 0.1913,
-      "assists_pg": 0.2104,
-      "shots_pg": 2.1256,
-      "source_league": "AHL",
-      "source_season": 20262027,
-      "source_games": 23,
-      "name": "Pierre Engvall",
-      "team": "NYI"
-    },
     "ryanchesley": {
       "points_pg": 0.1467,
       "goals_pg": 0.021,
@@ -33,17 +22,6 @@
       "source_games": 65,
       "name": "Alex Nylander",
       "team": "CGY"
-    },
-    "jakeobrien": {
-      "points_pg": 0.4738,
-      "goals_pg": 0.1426,
-      "assists_pg": 0.3311,
-      "shots_pg": 1.5849,
-      "source_league": "OHL",
-      "source_season": 20252026,
-      "source_games": 53,
-      "name": "Jake O'Brien",
-      "team": "SEA"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "source": "daily_faceoff",
-  "updated_at": "2026-12-05T02:58:07.702Z",
+  "updated_at": "2026-12-05T03:52:41.323Z",
   "teams": {
     "ANA": {
       "pp1": [
@@ -305,8 +305,8 @@
         "Arseny Gritsyuk",
         "Dougie Hamilton"
       ],
-      "updated_at": "2026-12-04T15:08:05.034Z",
-      "source": "Last Game (2026-12-03)"
+      "updated_at": "2026-12-05T03:20:37.878Z",
+      "source": "Amanda Stein"
     },
     "NYI": {
       "pp1": [
@@ -332,16 +332,16 @@
         "J.T. Miller",
         "Will Cuylle",
         "Mika Zibanejad",
-        "Scott Morrow"
+        "Adam Fox"
       ],
       "pp2": [
         "Eeli Tolvanen",
         "Noah Laba",
         "Taylor Raddysh",
         "Sean Durzi",
-        "Vladislav Gavrikov"
+        "Scott Morrow"
       ],
-      "updated_at": "2026-12-05T02:02:10.743Z",
+      "updated_at": "2026-12-05T03:21:17.450Z",
       "source": "Vince Mercogliano"
     },
     "OTT": {
@@ -474,18 +474,18 @@
       "pp1": [
         "Kirill Marchenko",
         "John Tavares",
-        "William Nylander",
+        "Gavin McKenna",
         "Darren Raddysh",
         "Auston Matthews"
       ],
       "pp2": [
         "Easton Cowan",
-        "Nick Paul",
         "Jack Roslovic",
+        "William Nylander",
         "Morgan Rielly",
         "Oliver Ekman-Larsson"
       ],
-      "updated_at": "2026-12-04T18:27:55.271Z",
+      "updated_at": "2026-12-05T03:52:41.323Z",
       "source": "Andre Leal"
     },
     "UTA": {
