@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-05T10:40:15.640020+00:00",
+  "generated_at": "2026-12-06T02:48:50.488282+00:00",
   "players": {
+    "marcdelgaizo": {
+      "points_pg": 0.3143,
+      "goals_pg": 0.1048,
+      "assists_pg": 0.2095,
+      "shots_pg": 1.164,
+      "source_league": "AHL",
+      "source_season": 20262027,
+      "source_games": 21,
+      "name": "Marc Del Gaizo",
+      "team": "NYR"
+    },
     "ryanchesley": {
       "points_pg": 0.1467,
       "goals_pg": 0.021,
@@ -22,6 +33,17 @@
       "source_games": 65,
       "name": "Alex Nylander",
       "team": "CGY"
+    },
+    "viljamimarjala": {
+      "points_pg": 0.3771,
+      "goals_pg": 0.0419,
+      "assists_pg": 0.3352,
+      "shots_pg": 0.4656,
+      "source_league": "AHL",
+      "source_season": 20262027,
+      "source_games": 21,
+      "name": "Viljami Marjala",
+      "team": "EDM"
     }
   }
 }

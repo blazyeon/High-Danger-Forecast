@@ -6,21 +6,9 @@
     "injured": true
   },
   {
-    "team": "ANA",
-    "player": "Roger McQueen",
-    "status": "dtd",
-    "injured": true
-  },
-  {
     "team": "BOS",
     "player": "Elias Lindholm",
     "status": "ir",
-    "injured": true
-  },
-  {
-    "team": "BOS",
-    "player": "David Pastrnak",
-    "status": "dtd",
     "injured": true
   },
   {
@@ -108,12 +96,6 @@
     "injured": true
   },
   {
-    "team": "CBJ",
-    "player": "Denton Mateychuk",
-    "status": "out",
-    "injured": true
-  },
-  {
     "team": "COL",
     "player": "Josh Manson",
     "status": "ir",
@@ -133,13 +115,13 @@
   },
   {
     "team": "COL",
-    "player": "Gavin Brindley",
-    "status": "dtd",
+    "player": "Mackenzie Blackwood",
+    "status": "out",
     "injured": true
   },
   {
     "team": "COL",
-    "player": "Martin Necas",
+    "player": "Gavin Brindley",
     "status": "dtd",
     "injured": true
   },
@@ -270,18 +252,6 @@
     "injured": true
   },
   {
-    "team": "NSH",
-    "player": "Jack Drury",
-    "status": "dtd",
-    "injured": true
-  },
-  {
-    "team": "NSH",
-    "player": "Ross Colton",
-    "status": "dtd",
-    "injured": true
-  },
-  {
     "team": "NJD",
     "player": "Anthony Mantha",
     "status": "ir",
@@ -295,13 +265,19 @@
   },
   {
     "team": "NJD",
-    "player": "Brenden Dillon",
-    "status": "out",
+    "player": "Amadeus Lombardi",
+    "status": "dtd",
     "injured": true
   },
   {
     "team": "NJD",
     "player": "Jesper Bratt",
+    "status": "dtd",
+    "injured": true
+  },
+  {
+    "team": "NJD",
+    "player": "Brett Pesce",
     "status": "dtd",
     "injured": true
   },
@@ -387,6 +363,18 @@
     "team": "PHI",
     "player": "Nikita Grebenkin",
     "status": "ir",
+    "injured": true
+  },
+  {
+    "team": "PHI",
+    "player": "Dan Vladar",
+    "status": "ir",
+    "injured": true
+  },
+  {
+    "team": "PHI",
+    "player": "Noel Acciari",
+    "status": "dtd",
     "injured": true
   },
   {
@@ -504,6 +492,12 @@
     "injured": true
   },
   {
+    "team": "TBL",
+    "player": "Sam O&#x27;Reilly",
+    "status": "dtd",
+    "injured": true
+  },
+  {
     "team": "TOR",
     "player": "Elvis Merzlikins",
     "status": "ir",
@@ -589,7 +583,7 @@
   },
   {
     "team": "VAN",
-    "player": "Elias Nils Pettersson",
+    "player": "Jake DeBrusk",
     "status": "dtd",
     "injured": true
   },
@@ -608,6 +602,12 @@
   {
     "team": "VGK",
     "player": "Mark Stone",
+    "status": "dtd",
+    "injured": true
+  },
+  {
+    "team": "VGK",
+    "player": "Nic Dowd",
     "status": "dtd",
     "injured": true
   },
@@ -645,12 +645,6 @@
     "team": "WPG",
     "player": "Dylan DeMelo",
     "status": "ir",
-    "injured": true
-  },
-  {
-    "team": "WPG",
-    "player": "Isak Rosen",
-    "status": "dtd",
     "injured": true
   }
 ]

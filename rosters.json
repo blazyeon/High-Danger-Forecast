@@ -1,14 +1,8 @@
 {
-  "generated_at": "2026-12-05T10:40:15.632853+00:00",
+  "generated_at": "2026-12-06T02:48:50.483800+00:00",
   "teams": {
     "BOS": {
       "skaters": [
-        {
-          "name": "Riley Duran",
-          "id": 8482213,
-          "position": "C",
-          "birthDate": "2002-01-25"
-        },
         {
           "name": "Morgan Geekie",
           "id": 8479987,
@@ -262,6 +256,12 @@
           "birthDate": "1994-01-05"
         },
         {
+          "name": "Caleb Jones",
+          "id": 8478452,
+          "position": "D",
+          "birthDate": "1997-06-06"
+        },
+        {
           "name": "Zach Metsa",
           "id": 8484305,
           "position": "D",
@@ -350,6 +350,12 @@
           "id": 8481523,
           "position": "C",
           "birthDate": "2001-01-21"
+        },
+        {
+          "name": "Nate Danielson",
+          "id": 8484160,
+          "position": "C",
+          "birthDate": "2004-09-27"
         },
         {
           "name": "Alex DeBrincat",
@@ -916,6 +922,12 @@
           "birthDate": "1997-07-15"
         },
         {
+          "name": "Dylan Duke",
+          "id": 8482663,
+          "position": "LW",
+          "birthDate": "2003-03-04"
+        },
+        {
           "name": "Conor Geekie",
           "id": 8483447,
           "position": "C",
@@ -986,6 +998,12 @@
           "id": 8484770,
           "position": "RW",
           "birthDate": "2006-03-30"
+        },
+        {
+          "name": "Jakob Pelletier",
+          "id": 8481592,
+          "position": "LW",
+          "birthDate": "2001-03-07"
         },
         {
           "name": "Brayden Point",
@@ -1948,6 +1966,12 @@
           "birthDate": "1993-04-18"
         },
         {
+          "name": "Marc Del Gaizo",
+          "id": 8481743,
+          "position": "D",
+          "birthDate": "1999-10-11"
+        },
+        {
           "name": "Sean Durzi",
           "id": 8480434,
           "position": "D",
@@ -2153,6 +2177,12 @@
         }
       ],
       "goalies": [
+        {
+          "name": "Aleksei Kolosov",
+          "id": 8482783,
+          "position": "G",
+          "birthDate": "2002-01-04"
+        },
         {
           "name": "Dan Vladar",
           "id": 8478435,
@@ -2802,6 +2832,12 @@
           "birthDate": "1996-12-09"
         },
         {
+          "name": "Ilya Nabokov",
+          "id": 8484996,
+          "position": "G",
+          "birthDate": "2003-03-27"
+        },
+        {
           "name": "Scott Wedgewood",
           "id": 8475809,
           "position": "G",
@@ -3172,6 +3208,12 @@
           "birthDate": "1990-12-27"
         },
         {
+          "name": "Nino Niederreiter",
+          "id": 8475799,
+          "position": "RW",
+          "birthDate": "1992-09-08"
+        },
+        {
           "name": "Ryan O'Reilly",
           "id": 8475158,
           "position": "C",
@@ -3218,12 +3260,6 @@
           "id": 8474600,
           "position": "D",
           "birthDate": "1990-06-01"
-        },
-        {
-          "name": "Ilya Lyubushkin",
-          "id": 8480950,
-          "position": "D",
-          "birthDate": "1994-04-06"
         },
         {
           "name": "Nick Perbix",
@@ -3640,12 +3676,6 @@
           "birthDate": "1992-11-22"
         },
         {
-          "name": "Nino Niederreiter",
-          "id": 8475799,
-          "position": "RW",
-          "birthDate": "1992-09-08"
-        },
-        {
           "name": "Cole Perfetti",
           "id": 8482149,
           "position": "C",
@@ -3698,6 +3728,12 @@
           "id": 8477938,
           "position": "D",
           "birthDate": "1996-07-08"
+        },
+        {
+          "name": "Ilya Lyubushkin",
+          "id": 8480950,
+          "position": "D",
+          "birthDate": "1994-04-06"
         },
         {
           "name": "Josh Morrissey",
@@ -4136,6 +4172,12 @@
           "id": 8477953,
           "position": "RW",
           "birthDate": "1996-07-23"
+        },
+        {
+          "name": "Viljami Marjala",
+          "id": 8482759,
+          "position": "LW",
+          "birthDate": "2003-01-29"
         },
         {
           "name": "Connor McDavid",
