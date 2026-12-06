@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T02:48:50.483800+00:00",
+  "generated_at": "2026-12-06T10:20:56.003374+00:00",
   "teams": {
     "BOS": {
       "skaters": [
@@ -1862,12 +1862,6 @@
           "id": 8477416,
           "position": "RW",
           "birthDate": "1995-04-10"
-        },
-        {
-          "name": "Anton Blidh",
-          "id": 8477320,
-          "position": "LW",
-          "birthDate": "1995-03-14"
         },
         {
           "name": "Jaroslav Chmelar",
