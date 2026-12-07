@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T02:57:12.864465+00:00",
+  "generated_at": "2026-12-07T11:31:30.517624+00:00",
   "players": {
     "marcdelgaizo": {
       "points_pg": 0.3143,
@@ -33,17 +33,6 @@
       "source_games": 65,
       "name": "Alex Nylander",
       "team": "CGY"
-    },
-    "viljamimarjala": {
-      "points_pg": 0.3771,
-      "goals_pg": 0.0419,
-      "assists_pg": 0.3352,
-      "shots_pg": 0.4656,
-      "source_league": "AHL",
-      "source_season": 20262027,
-      "source_games": 21,
-      "name": "Viljami Marjala",
-      "team": "EDM"
     }
   }
 }

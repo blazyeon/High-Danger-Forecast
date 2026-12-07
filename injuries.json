@@ -1,5 +1,11 @@
 [
   {
+    "team": "ANA",
+    "player": "Tim Washe",
+    "status": "dtd",
+    "injured": true
+  },
+  {
     "team": "BOS",
     "player": "Elias Lindholm",
     "status": "ir",
