@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T10:20:56.003374+00:00",
+  "generated_at": "2026-12-07T02:57:12.860004+00:00",
   "teams": {
     "BOS": {
       "skaters": [
@@ -404,6 +404,12 @@
           "id": 8475279,
           "position": "D",
           "birthDate": "1991-05-09"
+        },
+        {
+          "name": "Simon Edvinsson",
+          "id": 8482762,
+          "position": "D",
+          "birthDate": "2003-02-05"
         },
         {
           "name": "Andreas Englund",
@@ -920,12 +926,6 @@
           "id": 8478519,
           "position": "C",
           "birthDate": "1997-07-15"
-        },
-        {
-          "name": "Dylan Duke",
-          "id": 8482663,
-          "position": "LW",
-          "birthDate": "2003-03-04"
         },
         {
           "name": "Conor Geekie",
@@ -1940,6 +1940,12 @@
           "id": 8483669,
           "position": "LW",
           "birthDate": "2004-09-07"
+        },
+        {
+          "name": "Vladimir Tarasenko",
+          "id": 8475765,
+          "position": "RW",
+          "birthDate": "1991-12-13"
         },
         {
           "name": "Eeli Tolvanen",
@@ -3724,12 +3730,6 @@
           "birthDate": "1996-07-08"
         },
         {
-          "name": "Ilya Lyubushkin",
-          "id": 8480950,
-          "position": "D",
-          "birthDate": "1994-04-06"
-        },
-        {
           "name": "Josh Morrissey",
           "id": 8477504,
           "position": "D",
@@ -4940,12 +4940,6 @@
           "id": 8476881,
           "position": "C",
           "birthDate": "1993-11-12"
-        },
-        {
-          "name": "Alexander Holtz",
-          "id": 8482125,
-          "position": "RW",
-          "birthDate": "2002-01-23"
         },
         {
           "name": "Brett Howden",
