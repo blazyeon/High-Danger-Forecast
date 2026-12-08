@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:31:30.513965+00:00",
+  "generated_at": "2026-12-08T07:22:57.114254+00:00",
   "teams": {
     "BOS": {
       "skaters": [
@@ -14,6 +14,12 @@
           "id": 8485395,
           "position": "C",
           "birthDate": "2006-11-03"
+        },
+        {
+          "name": "Ivan Ivan",
+          "id": 8483930,
+          "position": "C",
+          "birthDate": "2002-08-20"
         },
         {
           "name": "Tanner Jeannot",
@@ -410,12 +416,6 @@
           "id": 8482762,
           "position": "D",
           "birthDate": "2003-02-05"
-        },
-        {
-          "name": "Andreas Englund",
-          "id": 8477971,
-          "position": "D",
-          "birthDate": "1996-01-21"
         },
         {
           "name": "Justin Faulk",
@@ -922,6 +922,12 @@
     "TBL": {
       "skaters": [
         {
+          "name": "Tristan Allard",
+          "id": 8484310,
+          "position": "LW",
+          "birthDate": "2002-06-23"
+        },
+        {
           "name": "Anthony Cirelli",
           "id": 8478519,
           "position": "C",
@@ -1150,12 +1156,6 @@
           "birthDate": "1995-03-20"
         },
         {
-          "name": "Aatu R\u00e4ty",
-          "id": 8482691,
-          "position": "C",
-          "birthDate": "2002-11-14"
-        },
-        {
           "name": "Jack Roslovic",
           "id": 8478458,
           "position": "C",
@@ -1196,6 +1196,12 @@
           "id": 8476931,
           "position": "D",
           "birthDate": "1993-10-12"
+        },
+        {
+          "name": "Cole McWard",
+          "id": 8484287,
+          "position": "D",
+          "birthDate": "2001-06-09"
         },
         {
           "name": "Dakota Mermis",
@@ -1628,6 +1634,12 @@
           "id": 8478542,
           "position": "C",
           "birthDate": "1993-07-28"
+        },
+        {
+          "name": "Riley Tufte",
+          "id": 8479362,
+          "position": "LW",
+          "birthDate": "1998-04-10"
         },
         {
           "name": "Declan Chisholm",
@@ -2656,6 +2668,12 @@
           "birthDate": "2005-10-28"
         },
         {
+          "name": "Connor Mackey",
+          "id": 8482067,
+          "position": "D",
+          "birthDate": "1996-09-12"
+        },
+        {
           "name": "Sam Rinzel",
           "id": 8483506,
           "position": "D",
@@ -3322,12 +3340,6 @@
           "birthDate": "1998-07-20"
         },
         {
-          "name": "Dalibor Dvorsky",
-          "id": 8484164,
-          "position": "RW",
-          "birthDate": "2005-06-15"
-        },
-        {
           "name": "Dylan Holloway",
           "id": 8482077,
           "position": "LW",
@@ -3418,12 +3430,6 @@
           "birthDate": "1991-12-05"
         },
         {
-          "name": "Adam Jiricek",
-          "id": 8484790,
-          "position": "D",
-          "birthDate": "2006-06-28"
-        },
-        {
           "name": "Logan Mailloux",
           "id": 8482733,
           "position": "D",
@@ -3434,6 +3440,12 @@
           "id": 8476892,
           "position": "D",
           "birthDate": "1993-05-12"
+        },
+        {
+          "name": "Calle Rosen",
+          "id": 8480157,
+          "position": "D",
+          "birthDate": "1994-02-02"
         },
         {
           "name": "Tyler Tucker",
@@ -3826,12 +3838,6 @@
           "birthDate": "1996-08-07"
         },
         {
-          "name": "Roger McQueen",
-          "id": 8485400,
-          "position": "C",
-          "birthDate": "2006-10-02"
-        },
-        {
           "name": "Nikita Nesterenko",
           "id": 8481754,
           "position": "C",
@@ -3898,12 +3904,6 @@
           "birthDate": "2003-11-25"
         },
         {
-          "name": "Travis Mitchell",
-          "id": 8484262,
-          "position": "D",
-          "birthDate": "1999-11-25"
-        },
-        {
           "name": "Ian Moore",
           "id": 8482178,
           "position": "D",
@@ -3917,12 +3917,6 @@
         }
       ],
       "goalies": [
-        {
-          "name": "Laurent Brossoit",
-          "id": 8476316,
-          "position": "G",
-          "birthDate": "1993-03-23"
-        },
         {
           "name": "Lukas Dostal",
           "id": 8480843,
@@ -4034,6 +4028,12 @@
           "id": 8480860,
           "position": "D",
           "birthDate": "2000-06-27"
+        },
+        {
+          "name": "Andreas Englund",
+          "id": 8477971,
+          "position": "D",
+          "birthDate": "1996-01-21"
         },
         {
           "name": "Joel Hanley",
@@ -4748,6 +4748,12 @@
           "id": 8480078,
           "position": "C",
           "birthDate": "1999-09-05"
+        },
+        {
+          "name": "Braeden Cootes",
+          "id": 8485385,
+          "position": "C",
+          "birthDate": "2007-02-09"
         },
         {
           "name": "Paul Cotter",

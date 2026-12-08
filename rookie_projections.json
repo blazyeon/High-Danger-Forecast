@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:31:30.517624+00:00",
+  "generated_at": "2026-12-08T07:22:57.118038+00:00",
   "players": {
     "marcdelgaizo": {
       "points_pg": 0.3143,
@@ -22,6 +22,17 @@
       "source_games": 21,
       "name": "Ryan Chesley",
       "team": "WSH"
+    },
+    "callerosen": {
+      "points_pg": 0.2236,
+      "goals_pg": 0.0577,
+      "assists_pg": 0.1659,
+      "shots_pg": 0.6412,
+      "source_league": "AHL",
+      "source_season": 20252026,
+      "source_games": 61,
+      "name": "Calle Rosen",
+      "team": "STL"
     },
     "alexnylander": {
       "points_pg": 0.3588,
