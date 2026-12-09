@@ -72,12 +72,6 @@
     "injured": true
   },
   {
-    "team": "CAR",
-    "player": "Andrei Svechnikov",
-    "status": "dtd",
-    "injured": true
-  },
-  {
     "team": "CHI",
     "player": "Bowen Byram",
     "status": "ir",
@@ -152,7 +146,7 @@
   {
     "team": "DET",
     "player": "Simon Edvinsson",
-    "status": "out",
+    "status": "dtd",
     "injured": true
   },
   {
@@ -170,13 +164,13 @@
   {
     "team": "DET",
     "player": "Mason Appleton",
-    "status": "dtd",
+    "status": "out",
     "injured": true
   },
   {
     "team": "DET",
     "player": "Michael Rasmussen",
-    "status": "dtd",
+    "status": "out",
     "injured": true
   },
   {
@@ -228,6 +222,18 @@
     "injured": true
   },
   {
+    "team": "MIN",
+    "player": "Danila Yurov",
+    "status": "ir",
+    "injured": true
+  },
+  {
+    "team": "MIN",
+    "player": "Yakov Trenin",
+    "status": "out",
+    "injured": true
+  },
+  {
     "team": "MTL",
     "player": "Mike Matheson",
     "status": "ir",
@@ -237,12 +243,6 @@
     "team": "MTL",
     "player": "Chris Kreider",
     "status": "ir",
-    "injured": true
-  },
-  {
-    "team": "MTL",
-    "player": "Kaiden Guhle",
-    "status": "dtd",
     "injured": true
   },
   {
@@ -260,6 +260,12 @@
   {
     "team": "NSH",
     "player": "Nino Niederreiter",
+    "status": "dtd",
+    "injured": true
+  },
+  {
+    "team": "NSH",
+    "player": "Mavrik Bourque",
     "status": "dtd",
     "injured": true
   },
@@ -284,13 +290,13 @@
   {
     "team": "NJD",
     "player": "Amadeus Lombardi",
-    "status": "out",
+    "status": "ir",
     "injured": true
   },
   {
     "team": "NJD",
     "player": "Brett Pesce",
-    "status": "out",
+    "status": "ir",
     "injured": true
   },
   {
@@ -343,7 +349,7 @@
   },
   {
     "team": "NYR",
-    "player": "Adam Sykora",
+    "player": "Eeli Tolvanen",
     "status": "ir",
     "injured": true
   },
@@ -373,7 +379,7 @@
   },
   {
     "team": "NYR",
-    "player": "Eeli Tolvanen",
+    "player": "Mika Zibanejad",
     "status": "dtd",
     "injured": true
   },
@@ -390,6 +396,12 @@
     "injured": true
   },
   {
+    "team": "OTT",
+    "player": "Artem Zub",
+    "status": "dtd",
+    "injured": true
+  },
+  {
     "team": "PHI",
     "player": "Nikita Grebenkin",
     "status": "ir",
@@ -403,7 +415,7 @@
   },
   {
     "team": "PHI",
-    "player": "Noel Acciari",
+    "player": "Porter Martone",
     "status": "dtd",
     "injured": true
   },
@@ -429,12 +441,6 @@
     "team": "PIT",
     "player": "Nicholas Robertson",
     "status": "ir",
-    "injured": true
-  },
-  {
-    "team": "PIT",
-    "player": "Hendrix Lapierre",
-    "status": "dtd",
     "injured": true
   },
   {
@@ -469,7 +475,7 @@
   },
   {
     "team": "SEA",
-    "player": "Bobby McMann",
+    "player": "Mackie Samoskevich",
     "status": "dtd",
     "injured": true
   },
@@ -489,12 +495,6 @@
     "team": "STL",
     "player": "Tyler Tucker",
     "status": "ir",
-    "injured": true
-  },
-  {
-    "team": "STL",
-    "player": "Pavel Buchnevich",
-    "status": "none",
     "injured": true
   },
   {
@@ -578,6 +578,12 @@
   {
     "team": "TOR",
     "player": "Gavin McKenna",
+    "status": "ir",
+    "injured": true
+  },
+  {
+    "team": "TOR",
+    "player": "Oliver Ekman-Larsson",
     "status": "dtd",
     "injured": true
   },
@@ -642,24 +648,6 @@
     "injured": true
   },
   {
-    "team": "VGK",
-    "player": "Noah Hanifin",
-    "status": "ir",
-    "injured": true
-  },
-  {
-    "team": "VGK",
-    "player": "Mark Stone",
-    "status": "dtd",
-    "injured": true
-  },
-  {
-    "team": "VGK",
-    "player": "Nic Dowd",
-    "status": "dtd",
-    "injured": true
-  },
-  {
     "team": "WSH",
     "player": "Jakob Chychrun",
     "status": "ir",
@@ -674,12 +662,6 @@
   {
     "team": "WPG",
     "player": "Nick Bjugstad",
-    "status": "ir",
-    "injured": true
-  },
-  {
-    "team": "WPG",
-    "player": "Vladislav Namestnikov",
     "status": "ir",
     "injured": true
   },

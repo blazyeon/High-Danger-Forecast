@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:12:04.800780+00:00",
+  "generated_at": "2026-12-09T06:11:25.814923+00:00",
   "teams": {
     "BOS": {
       "skaters": [
@@ -532,12 +532,6 @@
           "birthDate": "1995-11-06"
         },
         {
-          "name": "Cole Schwindt",
-          "id": 8481655,
-          "position": "RW",
-          "birthDate": "2001-04-25"
-        },
-        {
           "name": "Brady Tkachuk",
           "id": 8480801,
           "position": "LW",
@@ -898,6 +892,12 @@
           "birthDate": "2001-02-24"
         },
         {
+          "name": "Carter Yakemchuk",
+          "id": 8484759,
+          "position": "D",
+          "birthDate": "2005-09-29"
+        },
+        {
           "name": "Artem Zub",
           "id": 8482245,
           "position": "D",
@@ -921,12 +921,6 @@
     },
     "TBL": {
       "skaters": [
-        {
-          "name": "Tristan Allard",
-          "id": 8484310,
-          "position": "LW",
-          "birthDate": "2002-06-23"
-        },
         {
           "name": "Anthony Cirelli",
           "id": 8478519,
@@ -1114,6 +1108,12 @@
           "birthDate": "1997-05-22"
         },
         {
+          "name": "Luke Haymes",
+          "id": 8485467,
+          "position": "C",
+          "birthDate": "2003-07-28"
+        },
+        {
           "name": "Dakota Joshua",
           "id": 8478057,
           "position": "C",
@@ -1184,6 +1184,12 @@
           "id": 8483565,
           "position": "D",
           "birthDate": "1998-05-12"
+        },
+        {
+          "name": "Noah Chadwick",
+          "id": 8484464,
+          "position": "D",
+          "birthDate": "2005-05-10"
         },
         {
           "name": "Oliver Ekman-Larsson",
@@ -1786,12 +1792,6 @@
           "birthDate": "1991-02-01"
         },
         {
-          "name": "Calum Ritchie",
-          "id": 8484221,
-          "position": "C",
-          "birthDate": "2005-01-21"
-        },
-        {
           "name": "Brayden Schenn",
           "id": 8475170,
           "position": "C",
@@ -1876,6 +1876,12 @@
           "birthDate": "1995-04-10"
         },
         {
+          "name": "Anton Blidh",
+          "id": 8477320,
+          "position": "LW",
+          "birthDate": "1995-03-14"
+        },
+        {
           "name": "Jaroslav Chmelar",
           "id": 8482877,
           "position": "RW",
@@ -1892,6 +1898,12 @@
           "id": 8481604,
           "position": "RW",
           "birthDate": "2000-10-26"
+        },
+        {
+          "name": "Justin Dowling",
+          "id": 8475413,
+          "position": "C",
+          "birthDate": "1990-10-01"
         },
         {
           "name": "Glenn Gawdin",
@@ -1960,6 +1972,12 @@
           "birthDate": "1991-12-13"
         },
         {
+          "name": "Carey Terrance",
+          "id": 8484236,
+          "position": "C",
+          "birthDate": "2005-05-10"
+        },
+        {
           "name": "Eeli Tolvanen",
           "id": 8480009,
           "position": "RW",
@@ -1970,18 +1988,6 @@
           "id": 8480813,
           "position": "C",
           "birthDate": "2000-01-13"
-        },
-        {
-          "name": "Mika Zibanejad",
-          "id": 8476459,
-          "position": "C",
-          "birthDate": "1993-04-18"
-        },
-        {
-          "name": "Marc Del Gaizo",
-          "id": 8481743,
-          "position": "D",
-          "birthDate": "1999-10-11"
         },
         {
           "name": "Sean Durzi",
@@ -3062,6 +3068,12 @@
           "id": 8473422,
           "position": "LW",
           "birthDate": "1987-10-31"
+        },
+        {
+          "name": "Dylan Gambrell",
+          "id": 8479580,
+          "position": "C",
+          "birthDate": "1996-08-26"
         },
         {
           "name": "Ryan Hartman",
@@ -4628,12 +4640,6 @@
           "id": 8483570,
           "position": "C",
           "birthDate": "1998-11-15"
-        },
-        {
-          "name": "Jani Nyman",
-          "id": 8483497,
-          "position": "RW",
-          "birthDate": "2004-07-30"
         },
         {
           "name": "Mackie Samoskevich",

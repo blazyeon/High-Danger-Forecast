@@ -1,15 +1,26 @@
 {
-  "generated_at": "2026-12-08T13:12:04.805285+00:00",
+  "generated_at": "2026-12-09T06:11:25.819283+00:00",
   "players": {
-    "marcdelgaizo": {
-      "points_pg": 0.3143,
+    "noahchadwick": {
+      "points_pg": 0.3981,
       "goals_pg": 0.1048,
-      "assists_pg": 0.2095,
+      "assists_pg": 0.2933,
       "shots_pg": 1.164,
       "source_league": "AHL",
       "source_season": 20262027,
       "source_games": 21,
-      "name": "Marc Del Gaizo",
+      "name": "Noah Chadwick",
+      "team": "TOR"
+    },
+    "careyterrance": {
+      "points_pg": 0.11,
+      "goals_pg": 0.066,
+      "assists_pg": 0.044,
+      "shots_pg": 0.7333,
+      "source_league": "AHL",
+      "source_season": 20262027,
+      "source_games": 20,
+      "name": "Carey Terrance",
       "team": "NYR"
     },
     "ryanchesley": {
@@ -22,6 +33,17 @@
       "source_games": 21,
       "name": "Ryan Chesley",
       "team": "WSH"
+    },
+    "dylangambrell": {
+      "points_pg": 0.4526,
+      "goals_pg": 0.1257,
+      "assists_pg": 0.3269,
+      "shots_pg": 1.3968,
+      "source_league": "AHL",
+      "source_season": 20252026,
+      "source_games": 35,
+      "name": "Dylan Gambrell",
+      "team": "MIN"
     },
     "callerosen": {
       "points_pg": 0.2236,
