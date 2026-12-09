@@ -1,6 +1,6 @@
 {
   "source": "daily_faceoff",
-  "updated_at": "2026-12-09T04:23:21.475Z",
+  "updated_at": "2026-12-09T13:34:47.137Z",
   "teams": {
     "ANA": {
       "pp1": [
@@ -328,20 +328,20 @@
     },
     "NYR": {
       "pp1": [
-        "Alexis Lafreni\u00e8re",
+        "Will Cuylle",
         "J.T. Miller",
-        "Vladimir Tarasenko",
-        "Sean Durzi",
-        "Adam Fox"
+        "Alexis Lafreni\u00e8re",
+        "Adam Fox",
+        "Vladimir Tarasenko"
       ],
       "pp2": [
         "Tye Kartye",
-        "Taylor Raddysh",
-        "Will Cuylle",
-        "Vladislav Gavrikov",
-        "Adam Fox"
+        "Glenn Gawdin",
+        "Jaroslav Chmelar",
+        "Sean Durzi",
+        "Vladislav Gavrikov"
       ],
-      "updated_at": "2026-12-08T23:38:15.267Z",
+      "updated_at": "2026-12-09T13:34:47.137Z",
       "source": "Mollie Walker"
     },
     "OTT": {
