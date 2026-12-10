@@ -2,7 +2,7 @@
   {
     "team": "ANA",
     "player": "Tim Washe",
-    "status": "dtd",
+    "status": "out",
     "injured": true
   },
   {
@@ -103,12 +103,6 @@
   },
   {
     "team": "COL",
-    "player": "Zachary L&#x27;Heureux",
-    "status": "ir",
-    "injured": true
-  },
-  {
-    "team": "COL",
     "player": "Nathan MacKinnon",
     "status": "ir",
     "injured": true
@@ -141,18 +135,6 @@
     "team": "DAL",
     "player": "Radek Faksa",
     "status": "ir",
-    "injured": true
-  },
-  {
-    "team": "DET",
-    "player": "Simon Edvinsson",
-    "status": "dtd",
-    "injured": true
-  },
-  {
-    "team": "DET",
-    "player": "William Wallinder",
-    "status": "dtd",
     "injured": true
   },
   {
@@ -302,6 +284,12 @@
   {
     "team": "NJD",
     "player": "Cody Glass",
+    "status": "out",
+    "injured": true
+  },
+  {
+    "team": "NJD",
+    "player": "Evan Rodrigues",
     "status": "dtd",
     "injured": true
   },
@@ -456,14 +444,14 @@
     "injured": true
   },
   {
-    "team": "SJS",
-    "player": "Mason Marchment",
-    "status": "dtd",
+    "team": "SEA",
+    "player": "Jared McCann",
+    "status": "ir",
     "injured": true
   },
   {
     "team": "SEA",
-    "player": "Jared McCann",
+    "player": "Berkly Catton",
     "status": "ir",
     "injured": true
   },
@@ -476,12 +464,6 @@
   {
     "team": "SEA",
     "player": "Mackie Samoskevich",
-    "status": "dtd",
-    "injured": true
-  },
-  {
-    "team": "SEA",
-    "player": "Berkly Catton",
     "status": "dtd",
     "injured": true
   },
@@ -506,12 +488,6 @@
   {
     "team": "TBL",
     "player": "Emil Lilleberg",
-    "status": "ir",
-    "injured": true
-  },
-  {
-    "team": "TBL",
-    "player": "Erik Cernak",
     "status": "ir",
     "injured": true
   },
@@ -669,6 +645,12 @@
     "team": "WPG",
     "player": "Dylan DeMelo",
     "status": "ir",
+    "injured": true
+  },
+  {
+    "team": "WPG",
+    "player": "Alex Iafallo",
+    "status": "dtd",
     "injured": true
   }
 ]

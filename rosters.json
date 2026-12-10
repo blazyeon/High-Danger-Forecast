@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T14:49:16.515523+00:00",
+  "generated_at": "2026-12-10T10:03:53.920087+00:00",
   "teams": {
     "BOS": {
       "skaters": [
@@ -80,6 +80,12 @@
           "id": 8483505,
           "position": "C",
           "birthDate": "2004-03-10"
+        },
+        {
+          "name": "Alex Steeves",
+          "id": 8482634,
+          "position": "C",
+          "birthDate": "1999-12-10"
         },
         {
           "name": "Pavel Zacha",
@@ -1624,6 +1630,12 @@
           "birthDate": "1994-09-16"
         },
         {
+          "name": "Marc McLaughlin",
+          "id": 8483397,
+          "position": "C",
+          "birthDate": "1999-07-26"
+        },
+        {
           "name": "Timo Meier",
           "id": 8478414,
           "position": "RW",
@@ -1642,6 +1654,12 @@
           "birthDate": "1993-07-28"
         },
         {
+          "name": "Ben Steeves",
+          "id": 8484834,
+          "position": "LW",
+          "birthDate": "2002-05-10"
+        },
+        {
           "name": "Riley Tufte",
           "id": 8479362,
           "position": "LW",
@@ -1658,6 +1676,12 @@
           "id": 8475455,
           "position": "D",
           "birthDate": "1990-11-13"
+        },
+        {
+          "name": "Ethan Edwards",
+          "id": 8482194,
+          "position": "D",
+          "birthDate": "2002-06-06"
         },
         {
           "name": "Dougie Hamilton",
@@ -1748,6 +1772,12 @@
           "id": 8478115,
           "position": "LW",
           "birthDate": "1996-05-31"
+        },
+        {
+          "name": "Quinn Finley",
+          "id": 8483441,
+          "position": "LW",
+          "birthDate": "2004-08-08"
         },
         {
           "name": "Emil Heineman",
@@ -1972,12 +2002,6 @@
           "birthDate": "1991-12-13"
         },
         {
-          "name": "Carey Terrance",
-          "id": 8484236,
-          "position": "C",
-          "birthDate": "2005-05-10"
-        },
-        {
           "name": "Eeli Tolvanen",
           "id": 8480009,
           "position": "RW",
@@ -1988,6 +2012,12 @@
           "id": 8480813,
           "position": "C",
           "birthDate": "2000-01-13"
+        },
+        {
+          "name": "Mika Zibanejad",
+          "id": 8476459,
+          "position": "C",
+          "birthDate": "1993-04-18"
         },
         {
           "name": "Sean Durzi",
@@ -2246,12 +2276,6 @@
           "id": 8480980,
           "position": "C",
           "birthDate": "1999-06-26"
-        },
-        {
-          "name": "Avery Hayes",
-          "id": 8482993,
-          "position": "RW",
-          "birthDate": "2002-10-10"
         },
         {
           "name": "Ben Kindel",
@@ -2710,12 +2734,6 @@
     "COL": {
       "skaters": [
         {
-          "name": "Adam Beckman",
-          "id": 8481550,
-          "position": "LW",
-          "birthDate": "2001-05-10"
-        },
-        {
           "name": "T.J. Hughes",
           "id": 8486171,
           "position": "RW",
@@ -2756,12 +2774,6 @@
           "id": 8477492,
           "position": "C",
           "birthDate": "1995-09-01"
-        },
-        {
-          "name": "Taylor Makar",
-          "id": 8482953,
-          "position": "LW",
-          "birthDate": "2001-03-13"
         },
         {
           "name": "Martin Necas",
@@ -3092,12 +3104,6 @@
           "id": 8477446,
           "position": "C",
           "birthDate": "1995-03-07"
-        },
-        {
-          "name": "Tyler Pitlick",
-          "id": 8475752,
-          "position": "C",
-          "birthDate": "1991-11-01"
         },
         {
           "name": "Maxim Shabanov",
@@ -3880,6 +3886,12 @@
           "birthDate": "1994-03-14"
         },
         {
+          "name": "Anton Wahlberg",
+          "id": 8484238,
+          "position": "C",
+          "birthDate": "2005-07-04"
+        },
+        {
           "name": "Tim Washe",
           "id": 8485512,
           "position": "C",
@@ -4142,12 +4154,6 @@
           "id": 8480842,
           "position": "C",
           "birthDate": "2000-06-29"
-        },
-        {
-          "name": "Isaac Howard",
-          "id": 8483455,
-          "position": "LW",
-          "birthDate": "2004-03-30"
         },
         {
           "name": "Zach Hyman",
