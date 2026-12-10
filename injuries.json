@@ -12,6 +12,12 @@
     "injured": true
   },
   {
+    "team": "BOS",
+    "player": "David Pastrnak",
+    "status": "ir",
+    "injured": true
+  },
+  {
     "team": "BUF",
     "player": "Matt Grzelcyk",
     "status": "ir",
@@ -192,6 +198,12 @@
     "injured": true
   },
   {
+    "team": "FLA",
+    "player": "Lars Eller",
+    "status": "dtd",
+    "injured": true
+  },
+  {
     "team": "LAK",
     "player": "Erik Gustafsson",
     "status": "ir",
@@ -217,12 +229,6 @@
   },
   {
     "team": "MTL",
-    "player": "Mike Matheson",
-    "status": "ir",
-    "injured": true
-  },
-  {
-    "team": "MTL",
     "player": "Chris Kreider",
     "status": "ir",
     "injured": true
@@ -230,12 +236,18 @@
   {
     "team": "MTL",
     "player": "Zack Bolduc",
-    "status": "dtd",
+    "status": "out",
     "injured": true
   },
   {
     "team": "MTL",
     "player": "Ivan Demidov",
+    "status": "dtd",
+    "injured": true
+  },
+  {
+    "team": "MTL",
+    "player": "David Reinbacher",
     "status": "dtd",
     "injured": true
   },
@@ -381,12 +393,6 @@
     "team": "OTT",
     "player": "Warren Foegele",
     "status": "out",
-    "injured": true
-  },
-  {
-    "team": "OTT",
-    "player": "Artem Zub",
-    "status": "dtd",
     "injured": true
   },
   {

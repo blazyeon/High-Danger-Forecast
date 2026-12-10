@@ -1,6 +1,6 @@
 {
   "source": "daily_faceoff",
-  "updated_at": "2026-12-10T02:23:34.887Z",
+  "updated_at": "2026-12-10T16:52:50.248Z",
   "teams": {
     "ANA": {
       "pp1": [
@@ -25,18 +25,18 @@
         "Morgan Geekie",
         "Pavel Zacha",
         "Casey Mittelstadt",
-        "David Pastrnak",
+        "JJ Peterka",
         "Charlie McAvoy"
       ],
       "pp2": [
-        "James Hagens",
+        "Matthew Poitras",
         "Fraser Minten",
-        "JJ Peterka",
+        "James Hagens",
         "Hampus Lindholm",
         "Mason Lohrei"
       ],
-      "updated_at": "2026-12-09T15:06:54.523Z",
-      "source": "Last Game (2026-12-08)"
+      "updated_at": "2026-12-10T12:40:15.416Z",
+      "source": "Projected"
     },
     "BUF": {
       "pp1": [
@@ -102,13 +102,13 @@
       ],
       "pp2": [
         "Andrew Mangiapane",
+        "Ryan Greene",
         "Ryan Donato",
-        "Jordan Greenway",
-        "Artyom Levshunov",
+        "Alex Vlasic",
         "Teuvo Teravainen"
       ],
-      "updated_at": "2026-12-09T15:09:11.853Z",
-      "source": "Last Game (2026-12-08)"
+      "updated_at": "2026-12-10T16:50:10.650Z",
+      "source": "Mark Lazerus"
     },
     "CBJ": {
       "pp1": [
@@ -125,8 +125,8 @@
         "Ivan Provorov",
         "Conor Garland"
       ],
-      "updated_at": "2026-12-08T14:44:52.374Z",
-      "source": "Last Game (2026-12-07)"
+      "updated_at": "2026-12-10T16:29:22.091Z",
+      "source": "Projected"
     },
     "COL": {
       "pp1": [
@@ -159,10 +159,10 @@
         "Justin Hryckowian",
         "Tyler Seguin",
         "Thomas Harley",
-        "Esa Lindell"
+        "David Perron"
       ],
-      "updated_at": "2026-12-10T00:20:09.313Z",
-      "source": "Robert Tiffin"
+      "updated_at": "2026-12-10T14:53:05.695Z",
+      "source": "Last Game (2026-12-09)"
     },
     "DET": {
       "pp1": [
@@ -176,11 +176,11 @@
         "Marco Kasper",
         "J.T. Compher",
         "Andrew Copp",
-        "Kirby Dach",
+        "Michael Brandsegg-Nyg\u00e5rd",
         "Justin Faulk"
       ],
-      "updated_at": "2026-12-10T00:18:41.014Z",
-      "source": "@DetroitRedWings"
+      "updated_at": "2026-12-10T14:29:06.003Z",
+      "source": "Last Game (2026-12-09)"
     },
     "EDM": {
       "pp1": [
@@ -215,8 +215,8 @@
         "Carter Verhaeghe",
         "Aaron Ekblad"
       ],
-      "updated_at": "2026-12-09T15:08:09.881Z",
-      "source": "Last Game (2026-12-08)"
+      "updated_at": "2026-12-10T15:45:37.716Z",
+      "source": "Projected"
     },
     "LAK": {
       "pp1": [
@@ -233,8 +233,8 @@
         "Kevin Fiala",
         "Drew Doughty"
       ],
-      "updated_at": "2026-12-06T15:34:47.632Z",
-      "source": "Last Game (2026-12-05)"
+      "updated_at": "2026-12-10T14:55:14.171Z",
+      "source": "Last Game (2026-12-09)"
     },
     "MIN": {
       "pp1": [
@@ -251,8 +251,8 @@
         "Jared Spurgeon",
         "Brock Faber"
       ],
-      "updated_at": "2026-12-09T15:25:13.760Z",
-      "source": "Last Game (2026-12-08)"
+      "updated_at": "2026-12-10T16:52:50.248Z",
+      "source": "Projected"
     },
     "MTL": {
       "pp1": [
@@ -269,8 +269,8 @@
         "Noah Dobson",
         "Alexandre Texier"
       ],
-      "updated_at": "2026-12-09T15:18:24.174Z",
-      "source": "Last Game (2026-12-08)"
+      "updated_at": "2026-12-10T16:25:46.473Z",
+      "source": "Projected"
     },
     "NSH": {
       "pp1": [
@@ -305,8 +305,8 @@
         "Arseny Gritsyuk",
         "Dougie Hamilton"
       ],
-      "updated_at": "2026-12-09T17:33:10.721Z",
-      "source": "Mike Morreale (Projected)"
+      "updated_at": "2026-12-10T14:30:19.056Z",
+      "source": "Last Game (2026-12-09)"
     },
     "NYI": {
       "pp1": [
@@ -359,8 +359,8 @@
         "Thomas Chabot",
         "Claude Giroux"
       ],
-      "updated_at": "2026-12-09T15:21:41.328Z",
-      "source": "Last Game (2026-12-08)"
+      "updated_at": "2026-12-10T16:08:46.643Z",
+      "source": "TSN1200"
     },
     "PHI": {
       "pp1": [
@@ -413,8 +413,8 @@
         "Dmitry Orlov",
         "Will Smith"
       ],
-      "updated_at": "2026-12-10T02:23:34.887Z",
-      "source": "Sheng Peng"
+      "updated_at": "2026-12-10T14:54:09.442Z",
+      "source": "Last Game (2026-12-09)"
     },
     "SEA": {
       "pp1": [
@@ -467,7 +467,7 @@
         "Victor Hedman",
         "Jakob Pelletier"
       ],
-      "updated_at": "2026-12-09T17:32:26.667Z",
+      "updated_at": "2026-12-10T15:10:06.299Z",
       "source": "Projected"
     },
     "TOR": {
@@ -485,8 +485,8 @@
         "Morgan Rielly",
         "Nick Blankenburg"
       ],
-      "updated_at": "2026-12-10T00:19:08.530Z",
-      "source": "David Alter"
+      "updated_at": "2026-12-10T14:46:39.230Z",
+      "source": "Last Game (2026-12-09)"
     },
     "UTA": {
       "pp1": [
@@ -575,8 +575,8 @@
         "Neal Pionk",
         "Dawson Mercer"
       ],
-      "updated_at": "2026-12-09T15:18:42.513Z",
-      "source": "Last Game (2026-12-08)"
+      "updated_at": "2026-12-10T16:09:56.637Z",
+      "source": "Connor Hrabchak"
     }
   }
 }

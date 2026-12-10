@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T10:03:53.920087+00:00",
+  "generated_at": "2026-12-10T16:53:21.711363+00:00",
   "teams": {
     "BOS": {
       "skaters": [
@@ -898,12 +898,6 @@
           "birthDate": "2001-02-24"
         },
         {
-          "name": "Carter Yakemchuk",
-          "id": 8484759,
-          "position": "D",
-          "birthDate": "2005-09-29"
-        },
-        {
           "name": "Artem Zub",
           "id": 8482245,
           "position": "D",
@@ -968,6 +962,12 @@
           "id": 8479542,
           "position": "LW",
           "birthDate": "1998-08-27"
+        },
+        {
+          "name": "Jansen Harkins",
+          "id": 8478424,
+          "position": "C",
+          "birthDate": "1997-05-23"
         },
         {
           "name": "Pontus Holmberg",
@@ -1928,12 +1928,6 @@
           "id": 8481604,
           "position": "RW",
           "birthDate": "2000-10-26"
-        },
-        {
-          "name": "Justin Dowling",
-          "id": 8475413,
-          "position": "C",
-          "birthDate": "1990-10-01"
         },
         {
           "name": "Glenn Gawdin",
@@ -3496,12 +3490,6 @@
           "birthDate": "2005-08-28"
         },
         {
-          "name": "Daniil But",
-          "id": 8484388,
-          "position": "LW",
-          "birthDate": "2005-02-15"
-        },
-        {
           "name": "Michael Carcone",
           "id": 8479619,
           "position": "LW",
@@ -3584,12 +3572,6 @@
           "id": 8480084,
           "position": "D",
           "birthDate": "1994-11-21"
-        },
-        {
-          "name": "Artem Duda",
-          "id": 8483436,
-          "position": "D",
-          "birthDate": "2004-04-08"
         },
         {
           "name": "Zac Jones",
@@ -4610,6 +4592,12 @@
           "id": 8483442,
           "position": "RW",
           "birthDate": "2004-04-29"
+        },
+        {
+          "name": "Oscar Fisker Molgaard",
+          "id": 8484168,
+          "position": "C",
+          "birthDate": "2005-02-18"
         },
         {
           "name": "Frederick Gaudreau",

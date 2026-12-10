@@ -6436,12 +6436,12 @@
       "goals": 9,
       "assists": 10,
       "points": 19,
-      "shots": 102,
+      "shots": 101,
       "gpg": 0.3,
       "apg": 0.3333333333333333,
       "ppg": 0.6333333333333333,
-      "sogpg": 3.4,
-      "sh_pct": 0.08823529411764706,
+      "sogpg": 3.3666666666666667,
+      "sh_pct": 0.0891089108910891,
       "plus_minus": 2,
       "pim": 15,
       "toi_pg": 19.5,
@@ -6450,10 +6450,10 @@
       "power_play_goals": 2,
       "short_handed_goals": 0,
       "game_winning_goals": 0,
-      "xgf_pg": 0.4098446930929601,
+      "xgf_pg": 0.4101056681897736,
       "pbp_goals": 9,
       "pbp_assists": 10,
-      "pbp_shots": 105
+      "pbp_shots": 104
     },
     {
       "name": "Michael Rasmussen",
@@ -6801,7 +6801,7 @@
       "power_play_goals": 0,
       "short_handed_goals": 0,
       "game_winning_goals": 0,
-      "xgf_pg": 0.07121364045745135,
+      "xgf_pg": 0.07078994853714753,
       "pbp_goals": 2,
       "pbp_assists": 4,
       "pbp_shots": 33
@@ -21990,5 +21990,5 @@
       "pbp_shots": 27
     }
   ],
-  "updated_at": "2026-12-10T10:01:50Z"
+  "updated_at": "2026-12-10T16:51:10Z"
 }
