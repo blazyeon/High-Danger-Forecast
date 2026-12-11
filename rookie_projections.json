@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:12:59.128904+00:00",
+  "generated_at": "2026-12-11T18:08:50.089924+00:00",
   "players": {
     "noahchadwick": {
       "points_pg": 0.3981,
@@ -23,6 +23,17 @@
       "name": "Ethan Edwards",
       "team": "NJD"
     },
+    "marcdelgaizo": {
+      "points_pg": 0.32,
+      "goals_pg": 0.1,
+      "assists_pg": 0.22,
+      "shots_pg": 1.1111,
+      "source_league": "AHL",
+      "source_season": 20262027,
+      "source_games": 22,
+      "name": "Marc Del Gaizo",
+      "team": "NYR"
+    },
     "ryanchesley": {
       "points_pg": 0.1467,
       "goals_pg": 0.021,
@@ -33,6 +44,17 @@
       "source_games": 21,
       "name": "Ryan Chesley",
       "team": "WSH"
+    },
+    "marosjedlicka": {
+      "points_pg": 0.1584,
+      "goals_pg": 0.0352,
+      "assists_pg": 0.1232,
+      "shots_pg": 0.3911,
+      "source_league": "AHL",
+      "source_season": 20262027,
+      "source_games": 25,
+      "name": "Maros Jedlicka",
+      "team": "COL"
     },
     "callerosen": {
       "points_pg": 0.2236,

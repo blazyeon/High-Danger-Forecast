@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:12:59.125971+00:00",
+  "generated_at": "2026-12-11T18:08:50.086874+00:00",
   "teams": {
     "BOS": {
       "skaters": [
@@ -214,12 +214,6 @@
           "birthDate": "1998-02-04"
         },
         {
-          "name": "Ryan McLeod",
-          "id": 8480802,
-          "position": "C",
-          "birthDate": "1999-09-21"
-        },
-        {
           "name": "Josh Norris",
           "id": 8480064,
           "position": "C",
@@ -284,6 +278,12 @@
           "id": 8480807,
           "position": "D",
           "birthDate": "2000-03-14"
+        },
+        {
+          "name": "Braden Schneider",
+          "id": 8482073,
+          "position": "D",
+          "birthDate": "2001-09-20"
         },
         {
           "name": "Conor Timmins",
@@ -1942,6 +1942,12 @@
           "birthDate": "2001-10-11"
         },
         {
+          "name": "Ryan McLeod",
+          "id": 8480802,
+          "position": "C",
+          "birthDate": "1999-09-21"
+        },
+        {
           "name": "J.T. Miller",
           "id": 8476468,
           "position": "C",
@@ -2002,6 +2008,12 @@
           "birthDate": "1993-04-18"
         },
         {
+          "name": "Marc Del Gaizo",
+          "id": 8481743,
+          "position": "D",
+          "birthDate": "1999-10-11"
+        },
+        {
           "name": "Sean Durzi",
           "id": 8480434,
           "position": "D",
@@ -2036,12 +2048,6 @@
           "id": 8481525,
           "position": "D",
           "birthDate": "2001-03-09"
-        },
-        {
-          "name": "Braden Schneider",
-          "id": 8482073,
-          "position": "D",
-          "birthDate": "2001-09-20"
         },
         {
           "name": "Alberts Smits",
@@ -2162,12 +2168,6 @@
           "id": 8481122,
           "position": "D",
           "birthDate": "1998-09-19"
-        },
-        {
-          "name": "Oliver Bonk",
-          "id": 8484148,
-          "position": "D",
-          "birthDate": "2005-01-09"
         },
         {
           "name": "Jamie Drysdale",
@@ -2722,6 +2722,12 @@
           "birthDate": "2001-11-09"
         },
         {
+          "name": "Maros Jedlicka",
+          "id": 8484497,
+          "position": "C",
+          "birthDate": "2002-10-23"
+        },
+        {
           "name": "Nazem Kadri",
           "id": 8475172,
           "position": "C",
@@ -3002,12 +3008,6 @@
           "id": 8474574,
           "position": "D",
           "birthDate": "1990-02-01"
-        },
-        {
-          "name": "Trey Taylor",
-          "id": 8485468,
-          "position": "D",
-          "birthDate": "2002-02-04"
         }
       ],
       "goalies": [
