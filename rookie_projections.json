@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T16:53:21.715213+00:00",
+  "generated_at": "2026-12-11T11:12:59.128904+00:00",
   "players": {
     "noahchadwick": {
       "points_pg": 0.3981,
@@ -23,17 +23,6 @@
       "name": "Ethan Edwards",
       "team": "NJD"
     },
-    "quinnfinley": {
-      "points_pg": 0.3657,
-      "goals_pg": 0.1884,
-      "assists_pg": 0.1773,
-      "shots_pg": 2.0931,
-      "source_league": "NCAA",
-      "source_season": 20252026,
-      "source_games": 37,
-      "name": "Quinn Finley",
-      "team": "NYI"
-    },
     "ryanchesley": {
       "points_pg": 0.1467,
       "goals_pg": 0.021,
@@ -45,17 +34,6 @@
       "name": "Ryan Chesley",
       "team": "WSH"
     },
-    "dylangambrell": {
-      "points_pg": 0.4526,
-      "goals_pg": 0.1257,
-      "assists_pg": 0.3269,
-      "shots_pg": 1.3968,
-      "source_league": "AHL",
-      "source_season": 20252026,
-      "source_games": 35,
-      "name": "Dylan Gambrell",
-      "team": "MIN"
-    },
     "callerosen": {
       "points_pg": 0.2236,
       "goals_pg": 0.0577,
@@ -66,17 +44,6 @@
       "source_games": 61,
       "name": "Calle Rosen",
       "team": "STL"
-    },
-    "antonwahlberg": {
-      "points_pg": 0.4048,
-      "goals_pg": 0.1232,
-      "assists_pg": 0.2816,
-      "shots_pg": 1.3689,
-      "source_league": "AHL",
-      "source_season": 20262027,
-      "source_games": 25,
-      "name": "Anton Wahlberg",
-      "team": "ANA"
     },
     "alexnylander": {
       "points_pg": 0.3588,

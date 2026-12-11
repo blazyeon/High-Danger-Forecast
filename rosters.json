@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T16:53:21.711363+00:00",
+  "generated_at": "2026-12-11T11:12:59.125971+00:00",
   "teams": {
     "BOS": {
       "skaters": [
@@ -266,12 +266,6 @@
           "id": 8476891,
           "position": "D",
           "birthDate": "1994-01-05"
-        },
-        {
-          "name": "Caleb Jones",
-          "id": 8478452,
-          "position": "D",
-          "birthDate": "1997-06-06"
         },
         {
           "name": "Zach Metsa",
@@ -1658,12 +1652,6 @@
           "id": 8484834,
           "position": "LW",
           "birthDate": "2002-05-10"
-        },
-        {
-          "name": "Riley Tufte",
-          "id": 8479362,
-          "position": "LW",
-          "birthDate": "1998-04-10"
         },
         {
           "name": "Declan Chisholm",
