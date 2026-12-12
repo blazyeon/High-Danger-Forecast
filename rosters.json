@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T11:34:31.444078+00:00",
+  "generated_at": "2026-12-12T16:56:29.244653+00:00",
   "teams": {
     "BOS": {
       "skaters": [
@@ -460,6 +460,12 @@
           "id": 8478470,
           "position": "G",
           "birthDate": "1996-10-30"
+        },
+        {
+          "name": "Michal Postava",
+          "id": 8485545,
+          "position": "G",
+          "birthDate": "2002-02-28"
         },
         {
           "name": "Daniil Tarasov",
@@ -1190,6 +1196,12 @@
           "id": 8484464,
           "position": "D",
           "birthDate": "2005-05-10"
+        },
+        {
+          "name": "Ben Danford",
+          "id": 8484805,
+          "position": "D",
+          "birthDate": "2006-02-06"
         },
         {
           "name": "Oliver Ekman-Larsson",

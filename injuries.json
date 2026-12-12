@@ -25,13 +25,19 @@
   },
   {
     "team": "BOS",
-    "player": "Tanner Jeannot",
-    "status": "dtd",
+    "player": "Nikita Zadorov",
+    "status": "out",
     "injured": true
   },
   {
     "team": "BOS",
     "player": "Will Borgen",
+    "status": "dtd",
+    "injured": true
+  },
+  {
+    "team": "BOS",
+    "player": "Tanner Jeannot",
     "status": "dtd",
     "injured": true
   },
@@ -105,6 +111,12 @@
     "team": "CHI",
     "player": "Patrick Kane",
     "status": "out",
+    "injured": true
+  },
+  {
+    "team": "CHI",
+    "player": "Tyler Bertuzzi",
+    "status": "dtd",
     "injured": true
   },
   {
@@ -452,12 +464,6 @@
   {
     "team": "SEA",
     "player": "Berkly Catton",
-    "status": "ir",
-    "injured": true
-  },
-  {
-    "team": "SEA",
-    "player": "Philipp Grubauer",
     "status": "ir",
     "injured": true
   },
