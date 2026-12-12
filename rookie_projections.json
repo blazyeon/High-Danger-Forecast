@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:08:50.089924+00:00",
+  "generated_at": "2026-12-12T11:34:31.447389+00:00",
   "players": {
     "noahchadwick": {
       "points_pg": 0.3981,
@@ -35,13 +35,13 @@
       "team": "NYR"
     },
     "ryanchesley": {
-      "points_pg": 0.1467,
-      "goals_pg": 0.021,
-      "assists_pg": 0.1257,
-      "shots_pg": 0.2328,
+      "points_pg": 0.14,
+      "goals_pg": 0.02,
+      "assists_pg": 0.12,
+      "shots_pg": 0.2222,
       "source_league": "AHL",
       "source_season": 20262027,
-      "source_games": 21,
+      "source_games": 22,
       "name": "Ryan Chesley",
       "team": "WSH"
     },
@@ -66,17 +66,6 @@
       "source_games": 61,
       "name": "Calle Rosen",
       "team": "STL"
-    },
-    "alexnylander": {
-      "points_pg": 0.3588,
-      "goals_pg": 0.1625,
-      "assists_pg": 0.1963,
-      "shots_pg": 1.8051,
-      "source_league": "AHL",
-      "source_season": 20252026,
-      "source_games": 65,
-      "name": "Alex Nylander",
-      "team": "CGY"
     }
   }
 }
