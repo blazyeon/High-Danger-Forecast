@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-12T16:56:29.249380+00:00",
+  "generated_at": "2026-12-13T09:23:44.995147+00:00",
   "players": {
     "noahchadwick": {
-      "points_pg": 0.3981,
-      "goals_pg": 0.1048,
-      "assists_pg": 0.2933,
-      "shots_pg": 1.164,
+      "points_pg": 0.4,
+      "goals_pg": 0.1,
+      "assists_pg": 0.3,
+      "shots_pg": 1.1111,
       "source_league": "AHL",
       "source_season": 20262027,
-      "source_games": 21,
+      "source_games": 22,
       "name": "Noah Chadwick",
       "team": "TOR"
     },
@@ -46,26 +46,15 @@
       "team": "NYR"
     },
     "ryanchesley": {
-      "points_pg": 0.14,
-      "goals_pg": 0.02,
-      "assists_pg": 0.12,
-      "shots_pg": 0.2222,
+      "points_pg": 0.1339,
+      "goals_pg": 0.0191,
+      "assists_pg": 0.1148,
+      "shots_pg": 0.2126,
       "source_league": "AHL",
       "source_season": 20262027,
-      "source_games": 22,
+      "source_games": 23,
       "name": "Ryan Chesley",
       "team": "WSH"
-    },
-    "marosjedlicka": {
-      "points_pg": 0.1584,
-      "goals_pg": 0.0352,
-      "assists_pg": 0.1232,
-      "shots_pg": 0.3911,
-      "source_league": "AHL",
-      "source_season": 20262027,
-      "source_games": 25,
-      "name": "Maros Jedlicka",
-      "team": "COL"
     },
     "callerosen": {
       "points_pg": 0.2236,

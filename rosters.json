@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T16:56:29.244653+00:00",
+  "generated_at": "2026-12-13T09:23:44.990218+00:00",
   "teams": {
     "BOS": {
       "skaters": [
@@ -116,6 +116,12 @@
           "id": 8477365,
           "position": "D",
           "birthDate": "1995-04-28"
+        },
+        {
+          "name": "Jordan Harris",
+          "id": 8480887,
+          "position": "D",
+          "birthDate": "2000-07-07"
         },
         {
           "name": "Hampus Lindholm",
@@ -3098,6 +3104,12 @@
           "id": 8477446,
           "position": "C",
           "birthDate": "1995-03-07"
+        },
+        {
+          "name": "Tyler Pitlick",
+          "id": 8475752,
+          "position": "C",
+          "birthDate": "1991-11-01"
         },
         {
           "name": "Maxim Shabanov",
