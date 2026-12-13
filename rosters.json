@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T09:23:44.990218+00:00",
+  "generated_at": "2026-12-13T16:00:57.118102+00:00",
   "teams": {
     "BOS": {
       "skaters": [
@@ -2188,6 +2188,12 @@
           "birthDate": "1998-09-19"
         },
         {
+          "name": "Oliver Bonk",
+          "id": 8484148,
+          "position": "D",
+          "birthDate": "2005-01-09"
+        },
+        {
           "name": "Jamie Drysdale",
           "id": 8482142,
           "position": "D",
@@ -2226,10 +2232,10 @@
       ],
       "goalies": [
         {
-          "name": "Aleksei Kolosov",
-          "id": 8482783,
+          "name": "Erik Portillo",
+          "id": 8481707,
           "position": "G",
-          "birthDate": "2002-01-04"
+          "birthDate": "2000-09-03"
         },
         {
           "name": "Dan Vladar",
@@ -2698,12 +2704,6 @@
           "birthDate": "2005-10-28"
         },
         {
-          "name": "Connor Mackey",
-          "id": 8482067,
-          "position": "D",
-          "birthDate": "1996-09-12"
-        },
-        {
           "name": "Sam Rinzel",
           "id": 8483506,
           "position": "D",
@@ -2738,12 +2738,6 @@
           "id": 8486171,
           "position": "RW",
           "birthDate": "2001-11-09"
-        },
-        {
-          "name": "Maros Jedlicka",
-          "id": 8484497,
-          "position": "C",
-          "birthDate": "2002-10-23"
         },
         {
           "name": "Nazem Kadri",
@@ -3104,12 +3098,6 @@
           "id": 8477446,
           "position": "C",
           "birthDate": "1995-03-07"
-        },
-        {
-          "name": "Tyler Pitlick",
-          "id": 8475752,
-          "position": "C",
-          "birthDate": "1991-11-01"
         },
         {
           "name": "Maxim Shabanov",
@@ -4754,12 +4742,6 @@
           "id": 8480078,
           "position": "C",
           "birthDate": "1999-09-05"
-        },
-        {
-          "name": "Braeden Cootes",
-          "id": 8485385,
-          "position": "C",
-          "birthDate": "2007-02-09"
         },
         {
           "name": "Paul Cotter",

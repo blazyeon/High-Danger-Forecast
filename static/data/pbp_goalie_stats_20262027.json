@@ -1309,12 +1309,12 @@
       "l": 5,
       "otl": 2,
       "ga": 42,
-      "sa": 399,
-      "sv": 357,
-      "sv_pct": 0.894737,
+      "sa": 400,
+      "sv": 358,
+      "sv_pct": 0.895,
       "gaa": 3.010393,
-      "sa_per_game": 24.9375,
-      "saves_per_game": 22.3125,
+      "sa_per_game": 25.0,
+      "saves_per_game": 22.375,
       "ga_per_game": 2.625,
       "toi_total_hours": 13.951666666666666,
       "shutouts": 0,
@@ -1785,5 +1785,5 @@
       "gsax_per_60": 0.0060427999965182635
     }
   ],
-  "updated_at": "2026-12-13T09:22:28Z"
+  "updated_at": "2026-12-13T15:59:41Z"
 }
