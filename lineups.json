@@ -1,6 +1,6 @@
 {
   "source": "daily_faceoff",
-  "updated_at": "2026-12-14T00:37:30.259Z",
+  "updated_at": "2026-12-14T17:15:04.014Z",
   "teams": {
     "ANA": {
       "pp1": [
@@ -17,8 +17,8 @@
         "Stian Solberg",
         "Tristan Luneau"
       ],
-      "updated_at": "2026-12-13T23:55:58.868Z",
-      "source": "Anaheim Ducks"
+      "updated_at": "2026-12-14T15:02:37.093Z",
+      "source": "Last Game (2026-12-13)"
     },
     "BOS": {
       "pp1": [
@@ -31,12 +31,12 @@
       "pp2": [
         "Matthew Poitras",
         "Fraser Minten",
-        "Marat Khusnutdinov",
+        "James Hagens",
         "Mason Lohrei",
-        "James Hagens"
+        "Frederic Brunet"
       ],
-      "updated_at": "2026-12-13T17:46:03.906Z",
-      "source": "@CanesPR"
+      "updated_at": "2026-12-14T14:58:54.539Z",
+      "source": "Last Game (2026-12-13)"
     },
     "BUF": {
       "pp1": [
@@ -89,8 +89,8 @@
         "Alexander Nikishin",
         "Logan Stankoven"
       ],
-      "updated_at": "2026-12-13T17:43:55.099Z",
-      "source": "Walt Ruff"
+      "updated_at": "2026-12-14T14:59:38.848Z",
+      "source": "Last Game (2026-12-13)"
     },
     "CHI": {
       "pp1": [
@@ -125,8 +125,8 @@
         "Ivan Provorov",
         "Conor Garland"
       ],
-      "updated_at": "2026-12-13T22:29:30.692Z",
-      "source": "@BlueJacketsNHL "
+      "updated_at": "2026-12-14T15:00:47.156Z",
+      "source": "Last Game (2026-12-13)"
     },
     "COL": {
       "pp1": [
@@ -176,10 +176,10 @@
         "Marco Kasper",
         "J.T. Compher",
         "Andrew Copp",
-        "Michael Brandsegg-Nyg\u00e5rd",
+        "Kirby Dach",
         "Justin Faulk"
       ],
-      "updated_at": "2026-12-12T23:44:02.531Z",
+      "updated_at": "2026-12-14T17:13:08.182Z",
       "source": "Ansar Khan"
     },
     "EDM": {
@@ -197,8 +197,8 @@
         "Owen Michaels",
         "Ryan Shea"
       ],
-      "updated_at": "2026-12-12T23:36:49.848Z",
-      "source": "Edmonton Oilers"
+      "updated_at": "2026-12-14T17:14:00.712Z",
+      "source": "Bob Stauffer"
     },
     "FLA": {
       "pp1": [
@@ -215,7 +215,7 @@
         "Carter Verhaeghe",
         "Aaron Ekblad"
       ],
-      "updated_at": "2026-12-13T02:06:16.278Z",
+      "updated_at": "2026-12-14T17:10:53.977Z",
       "source": "Rob Darragh"
     },
     "LAK": {
@@ -341,8 +341,8 @@
         "Sean Durzi",
         "Scott Morrow"
       ],
-      "updated_at": "2026-12-13T23:41:30.825Z",
-      "source": "Jonny Lazarus"
+      "updated_at": "2026-12-14T15:01:49.308Z",
+      "source": "Last Game (2026-12-13)"
     },
     "OTT": {
       "pp1": [
@@ -395,8 +395,8 @@
         "Kris Letang",
         "Tommy Novak"
       ],
-      "updated_at": "2026-12-13T20:22:20.325Z",
-      "source": "https://www.nhl.com/gamecenter/2026020516"
+      "updated_at": "2026-12-14T17:15:04.014Z",
+      "source": "@PensInsideScoop"
     },
     "SJS": {
       "pp1": [
@@ -449,26 +449,26 @@
         "Justin Barron",
         "Logan Mailloux"
       ],
-      "updated_at": "2026-12-14T00:37:30.259Z",
-      "source": "Matthew DeFranks"
+      "updated_at": "2026-12-14T15:06:20.389Z",
+      "source": "Last Game (2026-12-13)"
     },
     "TBL": {
       "pp1": [
-        "Lucas Mercuri",
+        "Gage Goncalves",
         "Brayden Point",
         "Jake Guentzel",
         "John Carlson",
-        "Gage Goncalves"
+        "Charle-Edouard D'Astous"
       ],
       "pp2": [
         "Jeffrey Viel",
         "Yanni Gourde",
         "Jakob Pelletier",
         "Ilya Mikheyev",
-        "Charle-Edouard D'Astous"
+        "Victor Hedman"
       ],
-      "updated_at": "2026-12-14T00:36:50.274Z",
-      "source": "Benjamin Pierce"
+      "updated_at": "2026-12-14T15:05:27.544Z",
+      "source": "Last Game (2026-12-13)"
     },
     "TOR": {
       "pp1": [
@@ -485,8 +485,8 @@
         "Morgan Rielly",
         "William Nylander"
       ],
-      "updated_at": "2026-12-13T23:40:50.534Z",
-      "source": "David Alter"
+      "updated_at": "2026-12-14T15:03:57.361Z",
+      "source": "Last Game (2026-12-13)"
     },
     "UTA": {
       "pp1": [
