@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T16:00:57.118102+00:00",
+  "generated_at": "2026-12-14T09:47:36.744510+00:00",
   "teams": {
     "BOS": {
       "skaters": [
@@ -1265,6 +1265,12 @@
         }
       ],
       "goalies": [
+        {
+          "name": "Artur Akhtyamov",
+          "id": 8482515,
+          "position": "G",
+          "birthDate": "2001-10-31"
+        },
         {
           "name": "Sergei Bobrovsky",
           "id": 8475683,

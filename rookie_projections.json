@@ -1,26 +1,15 @@
 {
-  "generated_at": "2026-12-13T16:00:57.121519+00:00",
+  "generated_at": "2026-12-14T09:47:36.748810+00:00",
   "players": {
     "noahchadwick": {
-      "points_pg": 0.4,
-      "goals_pg": 0.1,
-      "assists_pg": 0.3,
-      "shots_pg": 1.1111,
+      "points_pg": 0.4209,
+      "goals_pg": 0.0957,
+      "assists_pg": 0.3252,
+      "shots_pg": 1.0628,
       "source_league": "AHL",
       "source_season": 20262027,
-      "source_games": 22,
+      "source_games": 23,
       "name": "Noah Chadwick",
-      "team": "TOR"
-    },
-    "bendanford": {
-      "points_pg": 0.1354,
-      "goals_pg": 0.0,
-      "assists_pg": 0.1354,
-      "shots_pg": 0.0,
-      "source_league": "AHL",
-      "source_season": 20262027,
-      "source_games": 13,
-      "name": "Ben Danford",
       "team": "TOR"
     },
     "ethanedwards": {
@@ -46,13 +35,13 @@
       "team": "NYR"
     },
     "ryanchesley": {
-      "points_pg": 0.1339,
-      "goals_pg": 0.0191,
-      "assists_pg": 0.1148,
-      "shots_pg": 0.2126,
+      "points_pg": 0.1283,
+      "goals_pg": 0.0183,
+      "assists_pg": 0.11,
+      "shots_pg": 0.2037,
       "source_league": "AHL",
       "source_season": 20262027,
-      "source_games": 23,
+      "source_games": 24,
       "name": "Ryan Chesley",
       "team": "WSH"
     },
