@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T17:22:28.981121+00:00",
+  "generated_at": "2026-12-15T15:47:44.112918+00:00",
   "teams": {
     "BOS": {
       "skaters": [
@@ -880,6 +880,12 @@
           "birthDate": "1997-01-30"
         },
         {
+          "name": "Jorian Donovan",
+          "id": 8483435,
+          "position": "D",
+          "birthDate": "2004-04-05"
+        },
+        {
           "name": "Tyler Kleven",
           "id": 8482095,
           "position": "D",
@@ -902,6 +908,12 @@
           "id": 8481606,
           "position": "D",
           "birthDate": "2001-02-24"
+        },
+        {
+          "name": "Carter Yakemchuk",
+          "id": 8484759,
+          "position": "D",
+          "birthDate": "2005-09-29"
         },
         {
           "name": "Artem Zub",
@@ -968,12 +980,6 @@
           "id": 8479542,
           "position": "LW",
           "birthDate": "1998-08-27"
-        },
-        {
-          "name": "Jansen Harkins",
-          "id": 8478424,
-          "position": "C",
-          "birthDate": "1997-05-23"
         },
         {
           "name": "Pontus Holmberg",
@@ -2384,6 +2390,12 @@
           "id": 8471724,
           "position": "D",
           "birthDate": "1987-04-24"
+        },
+        {
+          "name": "Ilya Solovyov",
+          "id": 8482470,
+          "position": "D",
+          "birthDate": "2000-07-20"
         },
         {
           "name": "Spencer Stastney",
@@ -4000,12 +4012,6 @@
           "birthDate": "2000-09-14"
         },
         {
-          "name": "Alex Nylander",
-          "id": 8479423,
-          "position": "LW",
-          "birthDate": "1998-03-02"
-        },
-        {
           "name": "Brennan Othmann",
           "id": 8482747,
           "position": "LW",
@@ -4178,12 +4184,6 @@
           "id": 8477953,
           "position": "RW",
           "birthDate": "1996-07-23"
-        },
-        {
-          "name": "Viljami Marjala",
-          "id": 8482759,
-          "position": "LW",
-          "birthDate": "2003-01-29"
         },
         {
           "name": "Connor McDavid",
