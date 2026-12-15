@@ -204,12 +204,6 @@
     "injured": true
   },
   {
-    "team": "LAK",
-    "player": "Quinton Byfield",
-    "status": "dtd",
-    "injured": true
-  },
-  {
     "team": "MIN",
     "player": "Kirill Kaprizov",
     "status": "ir",
@@ -241,12 +235,6 @@
   },
   {
     "team": "NJD",
-    "player": "Jesper Bratt",
-    "status": "ir",
-    "injured": true
-  },
-  {
-    "team": "NJD",
     "player": "Brett Pesce",
     "status": "ir",
     "injured": true
@@ -254,13 +242,7 @@
   {
     "team": "NJD",
     "player": "Cody Glass",
-    "status": "out",
-    "injured": true
-  },
-  {
-    "team": "NJD",
-    "player": "Evan Rodrigues",
-    "status": "dtd",
+    "status": "ir",
     "injured": true
   },
   {
@@ -426,6 +408,12 @@
     "injured": true
   },
   {
+    "team": "STL",
+    "player": "Robert Thomas",
+    "status": "dtd",
+    "injured": true
+  },
+  {
     "team": "TBL",
     "player": "Brandon Hagel",
     "status": "ir",
@@ -495,12 +483,6 @@
     "team": "TOR",
     "player": "Miles Wood",
     "status": "ir",
-    "injured": true
-  },
-  {
-    "team": "TOR",
-    "player": "Oliver Ekman-Larsson",
-    "status": "dtd",
     "injured": true
   },
   {

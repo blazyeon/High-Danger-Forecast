@@ -1,17 +1,6 @@
 {
-  "generated_at": "2026-12-15T15:47:44.117701+00:00",
+  "generated_at": "2026-12-15T21:41:32.387370+00:00",
   "players": {
-    "noahchadwick": {
-      "points_pg": 0.4209,
-      "goals_pg": 0.0957,
-      "assists_pg": 0.3252,
-      "shots_pg": 1.0628,
-      "source_league": "AHL",
-      "source_season": 20262027,
-      "source_games": 23,
-      "name": "Noah Chadwick",
-      "team": "TOR"
-    },
     "ethanedwards": {
       "points_pg": 0.1467,
       "goals_pg": 0.0638,

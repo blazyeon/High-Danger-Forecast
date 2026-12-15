@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T15:47:44.112918+00:00",
+  "generated_at": "2026-12-15T21:41:32.384193+00:00",
   "teams": {
     "BOS": {
       "skaters": [
@@ -940,6 +940,12 @@
     "TBL": {
       "skaters": [
         {
+          "name": "Nick Abruzzese",
+          "id": 8481720,
+          "position": "C",
+          "birthDate": "1999-06-04"
+        },
+        {
           "name": "Anthony Cirelli",
           "id": 8478519,
           "position": "C",
@@ -986,12 +992,6 @@
           "id": 8480995,
           "position": "RW",
           "birthDate": "1999-03-09"
-        },
-        {
-          "name": "Dominic James",
-          "id": 8483752,
-          "position": "C",
-          "birthDate": "2002-07-03"
         },
         {
           "name": "Nikita Kucherov",
@@ -1126,12 +1126,6 @@
           "birthDate": "1997-05-22"
         },
         {
-          "name": "Luke Haymes",
-          "id": 8485467,
-          "position": "C",
-          "birthDate": "2003-07-28"
-        },
-        {
           "name": "Dakota Joshua",
           "id": 8478057,
           "position": "C",
@@ -1204,12 +1198,6 @@
           "birthDate": "1998-05-12"
         },
         {
-          "name": "Noah Chadwick",
-          "id": 8484464,
-          "position": "D",
-          "birthDate": "2005-05-10"
-        },
-        {
           "name": "Ben Danford",
           "id": 8484805,
           "position": "D",
@@ -1226,12 +1214,6 @@
           "id": 8476931,
           "position": "D",
           "birthDate": "1993-10-12"
-        },
-        {
-          "name": "Cole McWard",
-          "id": 8484287,
-          "position": "D",
-          "birthDate": "2001-06-09"
         },
         {
           "name": "Dakota Mermis",
@@ -1271,12 +1253,6 @@
         }
       ],
       "goalies": [
-        {
-          "name": "Artur Akhtyamov",
-          "id": 8482515,
-          "position": "G",
-          "birthDate": "2001-10-31"
-        },
         {
           "name": "Sergei Bobrovsky",
           "id": 8475683,
@@ -1652,12 +1628,6 @@
           "id": 8477511,
           "position": "RW",
           "birthDate": "1994-09-16"
-        },
-        {
-          "name": "Marc McLaughlin",
-          "id": 8483397,
-          "position": "C",
-          "birthDate": "1999-07-26"
         },
         {
           "name": "Timo Meier",
@@ -2244,10 +2214,10 @@
       ],
       "goalies": [
         {
-          "name": "Erik Portillo",
-          "id": 8481707,
+          "name": "Aleksei Kolosov",
+          "id": 8482783,
           "position": "G",
-          "birthDate": "2000-09-03"
+          "birthDate": "2002-01-04"
         },
         {
           "name": "Dan Vladar",
@@ -3434,12 +3404,6 @@
           "id": 8480281,
           "position": "RW",
           "birthDate": "1999-06-25"
-        },
-        {
-          "name": "Nathan Walker",
-          "id": 8477573,
-          "position": "LW",
-          "birthDate": "1994-02-07"
         },
         {
           "name": "Justin Barron",
@@ -4970,6 +4934,12 @@
           "id": 8478109,
           "position": "LW",
           "birthDate": "1995-07-18"
+        },
+        {
+          "name": "Jonas Rondbjerg",
+          "id": 8480007,
+          "position": "RW",
+          "birthDate": "1999-03-31"
         },
         {
           "name": "Mark Stone",
