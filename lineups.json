@@ -1,6 +1,6 @@
 {
   "source": "daily_faceoff",
-  "updated_at": "2026-12-15T18:48:32.776Z",
+  "updated_at": "2026-12-16T05:59:38.756Z",
   "teams": {
     "ANA": {
       "pp1": [
@@ -35,8 +35,8 @@
         "Mason Lohrei",
         "Frederic Brunet"
       ],
-      "updated_at": "2026-12-15T15:42:42.783Z",
-      "source": "Jack Studley"
+      "updated_at": "2026-12-15T23:36:25.252Z",
+      "source": "Scott McLaughlin"
     },
     "BUF": {
       "pp1": [
@@ -71,7 +71,7 @@
         "Ryan Strome",
         "Simon Nemec"
       ],
-      "updated_at": "2026-12-14T17:34:34.720Z",
+      "updated_at": "2026-12-16T05:59:38.756Z",
       "source": "Derek Wills"
     },
     "CAR": {
@@ -125,8 +125,8 @@
         "Ivan Provorov",
         "Conor Garland"
       ],
-      "updated_at": "2026-12-14T15:00:47.156Z",
-      "source": "Last Game (2026-12-13)"
+      "updated_at": "2026-12-15T23:44:29.384Z",
+      "source": "Mark Scheig"
     },
     "COL": {
       "pp1": [
@@ -179,7 +179,7 @@
         "Kirby Dach",
         "Justin Faulk"
       ],
-      "updated_at": "2026-12-14T17:13:08.182Z",
+      "updated_at": "2026-12-16T00:13:24.490Z",
       "source": "Ansar Khan"
     },
     "EDM": {
@@ -215,8 +215,8 @@
         "Aaron Ekblad",
         "Uvis Balinskis"
       ],
-      "updated_at": "2026-12-15T15:06:51.427Z",
-      "source": "Last Game (2026-12-14)"
+      "updated_at": "2026-12-15T23:39:07.829Z",
+      "source": "Rob Darragh"
     },
     "LAK": {
       "pp1": [
@@ -233,7 +233,7 @@
         "Erik Gustafsson",
         "Drew Doughty"
       ],
-      "updated_at": "2026-12-15T18:47:53.364Z",
+      "updated_at": "2026-12-16T00:08:30.387Z",
       "source": "Zach Dooley"
     },
     "MIN": {
@@ -431,7 +431,7 @@
         "Matthew Wood",
         "Vince Dunn"
       ],
-      "updated_at": "2026-12-13T02:44:19.536Z",
+      "updated_at": "2026-12-16T00:52:17.217Z",
       "source": "Emerald City Hockey"
     },
     "STL": {
@@ -454,21 +454,21 @@
     },
     "TBL": {
       "pp1": [
+        "Jake Guentzel",
+        "Sam O'Reilly",
         "Gage Goncalves",
         "Brayden Point",
-        "Jake Guentzel",
-        "John Carlson",
-        "Charle-Edouard D'Astous"
+        "John Carlson"
       ],
       "pp2": [
-        "Jeffrey Viel",
-        "Yanni Gourde",
-        "Jakob Pelletier",
         "Ilya Mikheyev",
+        "Anthony Cirelli",
+        "Yanni Gourde",
+        "Charle-Edouard D'Astous",
         "Victor Hedman"
       ],
-      "updated_at": "2026-12-14T15:05:27.544Z",
-      "source": "Last Game (2026-12-13)"
+      "updated_at": "2026-12-15T23:46:29.552Z",
+      "source": "Gabby Shirley"
     },
     "TOR": {
       "pp1": [
@@ -503,8 +503,8 @@
         "Zac Jones",
         "Vincent Trocheck"
       ],
-      "updated_at": "2026-12-15T15:11:16.536Z",
-      "source": "Last Game (2026-12-14)"
+      "updated_at": "2026-12-16T01:37:33.071Z",
+      "source": "Utah Mammoth"
     },
     "VAN": {
       "pp1": [

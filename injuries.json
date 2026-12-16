@@ -61,12 +61,6 @@
   },
   {
     "team": "CGY",
-    "player": "Jonathan Huberdeau",
-    "status": "ir",
-    "injured": true
-  },
-  {
-    "team": "CGY",
     "player": "Brennan Othmann",
     "status": "dtd",
     "injured": true
@@ -74,6 +68,12 @@
   {
     "team": "CGY",
     "player": "Brayden Pachal",
+    "status": "dtd",
+    "injured": true
+  },
+  {
+    "team": "CGY",
+    "player": "Jonathan Huberdeau",
     "status": "dtd",
     "injured": true
   },
@@ -445,14 +445,8 @@
   },
   {
     "team": "TBL",
-    "player": "Anthony Cirelli",
-    "status": "dtd",
-    "injured": true
-  },
-  {
-    "team": "TBL",
-    "player": "Sam O&#x27;Reilly",
-    "status": "dtd",
+    "player": "Andrei Vasilevskiy",
+    "status": "none",
     "injured": true
   },
   {

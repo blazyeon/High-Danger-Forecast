@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T21:41:32.384193+00:00",
+  "generated_at": "2026-12-16T09:44:22.614369+00:00",
   "teams": {
     "BOS": {
       "skaters": [
@@ -3074,6 +3074,12 @@
           "id": 8477451,
           "position": "RW",
           "birthDate": "1994-09-20"
+        },
+        {
+          "name": "Arthur Kaliyev",
+          "id": 8481560,
+          "position": "RW",
+          "birthDate": "2001-06-26"
         },
         {
           "name": "Kirill Kaprizov",
