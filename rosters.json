@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T13:32:10.225081+00:00",
+  "generated_at": "2026-12-17T02:01:26.959534+00:00",
   "teams": {
     "BOS": {
       "skaters": [
@@ -940,12 +940,6 @@
     "TBL": {
       "skaters": [
         {
-          "name": "Nick Abruzzese",
-          "id": 8481720,
-          "position": "C",
-          "birthDate": "1999-06-04"
-        },
-        {
           "name": "Anthony Cirelli",
           "id": 8478519,
           "position": "C",
@@ -1016,12 +1010,6 @@
           "id": 8484770,
           "position": "RW",
           "birthDate": "2006-03-30"
-        },
-        {
-          "name": "Jakob Pelletier",
-          "id": 8481592,
-          "position": "LW",
-          "birthDate": "2001-03-07"
         },
         {
           "name": "Brayden Point",
@@ -1648,12 +1636,6 @@
           "birthDate": "1993-07-28"
         },
         {
-          "name": "Ben Steeves",
-          "id": 8484834,
-          "position": "LW",
-          "birthDate": "2002-05-10"
-        },
-        {
           "name": "Declan Chisholm",
           "id": 8480990,
           "position": "D",
@@ -1664,12 +1646,6 @@
           "id": 8475455,
           "position": "D",
           "birthDate": "1990-11-13"
-        },
-        {
-          "name": "Ethan Edwards",
-          "id": 8482194,
-          "position": "D",
-          "birthDate": "2002-06-06"
         },
         {
           "name": "Dougie Hamilton",
@@ -2722,6 +2698,12 @@
     "COL": {
       "skaters": [
         {
+          "name": "Matthew DiMarsico",
+          "id": 8486151,
+          "position": "C",
+          "birthDate": "2004-01-07"
+        },
+        {
           "name": "T.J. Hughes",
           "id": 8486171,
           "position": "RW",
@@ -3446,12 +3428,6 @@
           "id": 8476892,
           "position": "D",
           "birthDate": "1993-05-12"
-        },
-        {
-          "name": "Calle Rosen",
-          "id": 8480157,
-          "position": "D",
-          "birthDate": "1994-02-02"
         },
         {
           "name": "Tyler Tucker",
@@ -4180,6 +4156,12 @@
           "birthDate": "2001-06-24"
         },
         {
+          "name": "Matt Savoie",
+          "id": 8483512,
+          "position": "C",
+          "birthDate": "2004-01-01"
+        },
+        {
           "name": "Evan Bouchard",
           "id": 8480803,
           "position": "D",
@@ -4208,12 +4190,6 @@
           "id": 8476473,
           "position": "D",
           "birthDate": "1993-03-26"
-        },
-        {
-          "name": "Alec Regula",
-          "id": 8480831,
-          "position": "D",
-          "birthDate": "2000-08-06"
         },
         {
           "name": "Ryan Shea",
