@@ -1,6 +1,6 @@
 {
   "source": "daily_faceoff",
-  "updated_at": "2026-12-17T01:52:30.827Z",
+  "updated_at": "2026-12-17T02:46:52.859Z",
   "teams": {
     "ANA": {
       "pp1": [
@@ -526,20 +526,20 @@
     },
     "VGK": {
       "pp1": [
-        "Tomas Hertl",
-        "Jack Eichel",
         "Mark Stone",
-        "Mitch Marner",
-        "Shea Theodore"
+        "Tomas Hertl",
+        "Trevor Connelly",
+        "Jack Eichel",
+        "Mitch Marner"
       ],
       "pp2": [
         "Ivan Barbashev",
+        "William Karlsson",
         "Braeden Bowman",
-        "Trevor Connelly",
         "Rasmus Andersson",
-        "Noah Hanifin"
+        "Shea Theodore"
       ],
-      "updated_at": "2026-12-16T19:37:23.535Z",
+      "updated_at": "2026-12-17T02:46:52.859Z",
       "source": "SinBin Vegas"
     },
     "WSH": {
