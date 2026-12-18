@@ -1,6 +1,6 @@
 {
   "source": "daily_faceoff",
-  "updated_at": "2026-12-18T00:11:34.524Z",
+  "updated_at": "2026-12-18T01:34:50.731Z",
   "teams": {
     "ANA": {
       "pp1": [
@@ -455,14 +455,14 @@
     "TBL": {
       "pp1": [
         "Jake Guentzel",
-        "Anthony Cirelli",
+        "Sam O'Reilly",
         "Nikita Kucherov",
         "Brayden Point",
         "John Carlson"
       ],
       "pp2": [
         "Yanni Gourde",
-        "Sam O'Reilly",
+        "Anthony Cirelli",
         "Gage Goncalves",
         "Charle-Edouard D'Astous",
         "Victor Hedman"
@@ -503,8 +503,8 @@
         "John Marino",
         "Dmitri Simashev"
       ],
-      "updated_at": "2026-12-17T18:30:35.156Z",
-      "source": "Cole Bagley"
+      "updated_at": "2026-12-18T01:34:50.731Z",
+      "source": "Utah Mammoth"
     },
     "VAN": {
       "pp1": [

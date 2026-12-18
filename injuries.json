@@ -145,12 +145,6 @@
   },
   {
     "team": "DET",
-    "player": "Sam Montembeault",
-    "status": "ir",
-    "injured": true
-  },
-  {
-    "team": "DET",
     "player": "Mason Appleton",
     "status": "out",
     "injured": true
@@ -471,12 +465,6 @@
     "team": "UTA",
     "player": "Michael Carcone",
     "status": "out",
-    "injured": true
-  },
-  {
-    "team": "UTA",
-    "player": "Mikhail Sergachev",
-    "status": "dtd",
     "injured": true
   },
   {
