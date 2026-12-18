@@ -321,7 +321,7 @@
       "power_play_goals": 0,
       "short_handed_goals": 0,
       "game_winning_goals": 0,
-      "xgf_pg": 0.1571910661610622,
+      "xgf_pg": 0.156331195946224,
       "pbp_goals": 2,
       "pbp_assists": 6,
       "pbp_shots": 30
@@ -5329,12 +5329,12 @@
       "goals": 11,
       "assists": 14,
       "points": 25,
-      "shots": 66,
+      "shots": 67,
       "gpg": 0.3235294117647059,
       "apg": 0.4117647058823529,
       "ppg": 0.7352941176470589,
-      "sogpg": 1.9411764705882353,
-      "sh_pct": 0.16666666666666666,
+      "sogpg": 1.9705882352941178,
+      "sh_pct": 0.16417910447761194,
       "plus_minus": 20,
       "pim": 12,
       "toi_pg": 22.857353333333336,
@@ -5346,7 +5346,7 @@
       "xgf_pg": 0.16342177640573438,
       "pbp_goals": 11,
       "pbp_assists": 14,
-      "pbp_shots": 66
+      "pbp_shots": 67
     },
     {
       "name": "Noah Juulsen",
@@ -22311,5 +22311,5 @@
       "pbp_shots": 32
     }
   ],
-  "updated_at": "2026-12-17T08:25:13Z"
+  "updated_at": "2026-12-18T01:04:11Z"
 }

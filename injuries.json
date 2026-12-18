@@ -72,12 +72,6 @@
     "injured": true
   },
   {
-    "team": "CGY",
-    "player": "Jonathan Huberdeau",
-    "status": "dtd",
-    "injured": true
-  },
-  {
     "team": "CHI",
     "player": "Bowen Byram",
     "status": "ir",
@@ -372,6 +366,12 @@
     "injured": true
   },
   {
+    "team": "PIT",
+    "player": "Blake Lizotte",
+    "status": "dtd",
+    "injured": true
+  },
+  {
     "team": "SJS",
     "player": "Igor Chernyshov",
     "status": "ir",
@@ -408,12 +408,6 @@
     "injured": true
   },
   {
-    "team": "STL",
-    "player": "Robert Thomas",
-    "status": "dtd",
-    "injured": true
-  },
-  {
     "team": "TBL",
     "player": "Brandon Hagel",
     "status": "ir",
@@ -439,14 +433,8 @@
   },
   {
     "team": "TBL",
-    "player": "Nikita Kucherov",
-    "status": "dtd",
-    "injured": true
-  },
-  {
-    "team": "TBL",
     "player": "Andrei Vasilevskiy",
-    "status": "none",
+    "status": "dtd",
     "injured": true
   },
   {
@@ -516,6 +504,12 @@
     "injured": true
   },
   {
+    "team": "VAN",
+    "player": "Elias Pettersson",
+    "status": "dtd",
+    "injured": true
+  },
+  {
     "team": "VGK",
     "player": "Brett Howden",
     "status": "ir",
@@ -535,7 +529,7 @@
   },
   {
     "team": "WSH",
-    "player": "Jordan Kyrou",
+    "player": "Boone Jenner",
     "status": "out",
     "injured": true
   },

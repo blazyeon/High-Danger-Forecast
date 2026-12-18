@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T08:26:45.517625+00:00",
+  "generated_at": "2026-12-18T01:06:01.343907+00:00",
   "teams": {
     "BOS": {
       "skaters": [
@@ -1084,6 +1084,12 @@
           "id": 8483710,
           "position": "G",
           "birthDate": "2001-08-19"
+        },
+        {
+          "name": "Mads Sogaard",
+          "id": 8481544,
+          "position": "G",
+          "birthDate": "2000-12-13"
         },
         {
           "name": "Andrei Vasilevskiy",
@@ -2212,12 +2218,6 @@
     "PIT": {
       "skaters": [
         {
-          "name": "Justin Brazeau",
-          "id": 8479638,
-          "position": "RW",
-          "birthDate": "1998-02-02"
-        },
-        {
           "name": "Atley Calvert",
           "id": 8483833,
           "position": "C",
@@ -2697,12 +2697,6 @@
     },
     "COL": {
       "skaters": [
-        {
-          "name": "Matthew DiMarsico",
-          "id": 8486151,
-          "position": "C",
-          "birthDate": "2004-01-07"
-        },
         {
           "name": "T.J. Hughes",
           "id": 8486171,
@@ -3430,6 +3424,12 @@
           "birthDate": "1993-05-12"
         },
         {
+          "name": "Calle Rosen",
+          "id": 8480157,
+          "position": "D",
+          "birthDate": "1994-02-02"
+        },
+        {
           "name": "Tyler Tucker",
           "id": 8481006,
           "position": "D",
@@ -3808,6 +3808,12 @@
           "birthDate": "1996-08-07"
         },
         {
+          "name": "Nico Myatovic",
+          "id": 8484201,
+          "position": "LW",
+          "birthDate": "2004-12-01"
+        },
+        {
           "name": "Nikita Nesterenko",
           "id": 8481754,
           "position": "C",
@@ -4065,6 +4071,12 @@
     },
     "EDM": {
       "skaters": [
+        {
+          "name": "Justin Brazeau",
+          "id": 8479638,
+          "position": "RW",
+          "birthDate": "1998-02-02"
+        },
         {
           "name": "Colton Dach",
           "id": 8482703,
