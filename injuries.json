@@ -55,6 +55,12 @@
   },
   {
     "team": "BUF",
+    "player": "Jason Zucker",
+    "status": "dtd",
+    "injured": true
+  },
+  {
+    "team": "BUF",
     "player": "Noah Ostlund",
     "status": "dtd",
     "injured": true
@@ -266,6 +272,18 @@
   {
     "team": "NYI",
     "player": "Tony DeAngelo",
+    "status": "dtd",
+    "injured": true
+  },
+  {
+    "team": "NYI",
+    "player": "Bo Horvat",
+    "status": "dtd",
+    "injured": true
+  },
+  {
+    "team": "NYI",
+    "player": "Mitchell Chaffee",
     "status": "dtd",
     "injured": true
   },
