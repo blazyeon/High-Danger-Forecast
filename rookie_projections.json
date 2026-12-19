@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:11:12.146752+00:00",
+  "generated_at": "2026-12-19T00:58:57.147399+00:00",
   "players": {
     "marcdelgaizo": {
       "points_pg": 0.32,
@@ -22,6 +22,17 @@
       "source_games": 24,
       "name": "Ryan Chesley",
       "team": "WSH"
+    },
+    "fabianlysell": {
+      "points_pg": 0.3242,
+      "goals_pg": 0.1312,
+      "assists_pg": 0.193,
+      "shots_pg": 1.4581,
+      "source_league": "AHL",
+      "source_season": 20252026,
+      "source_games": 57,
+      "name": "Fabian Lysell",
+      "team": "COL"
     },
     "callerosen": {
       "points_pg": 0.2236,

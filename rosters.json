@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:11:12.142570+00:00",
+  "generated_at": "2026-12-19T00:58:57.143039+00:00",
   "teams": {
     "BOS": {
       "skaters": [
@@ -82,12 +82,6 @@
           "birthDate": "2004-03-10"
         },
         {
-          "name": "Alex Steeves",
-          "id": 8482634,
-          "position": "C",
-          "birthDate": "1999-12-10"
-        },
-        {
           "name": "Pavel Zacha",
           "id": 8478401,
           "position": "C",
@@ -122,6 +116,12 @@
           "id": 8480887,
           "position": "D",
           "birthDate": "2000-07-07"
+        },
+        {
+          "name": "Henri Jokiharju",
+          "id": 8480035,
+          "position": "D",
+          "birthDate": "1999-06-17"
         },
         {
           "name": "Hampus Lindholm",
@@ -2734,6 +2734,12 @@
           "birthDate": "1995-07-04"
         },
         {
+          "name": "Fabian Lysell",
+          "id": 8482763,
+          "position": "RW",
+          "birthDate": "2003-01-19"
+        },
+        {
           "name": "Nathan MacKinnon",
           "id": 8477492,
           "position": "C",
@@ -3380,6 +3386,12 @@
           "id": 8480281,
           "position": "RW",
           "birthDate": "1999-06-25"
+        },
+        {
+          "name": "Nathan Walker",
+          "id": 8477573,
+          "position": "LW",
+          "birthDate": "1994-02-07"
         },
         {
           "name": "Justin Barron",
@@ -4368,6 +4380,12 @@
           "birthDate": "1992-11-27"
         },
         {
+          "name": "Carter George",
+          "id": 8484857,
+          "position": "G",
+          "birthDate": "2006-05-20"
+        },
+        {
           "name": "Darcy Kuemper",
           "id": 8475311,
           "position": "G",
@@ -4556,12 +4574,6 @@
           "id": 8483442,
           "position": "RW",
           "birthDate": "2004-04-29"
-        },
-        {
-          "name": "Oscar Fisker Molgaard",
-          "id": 8484168,
-          "position": "C",
-          "birthDate": "2005-02-18"
         },
         {
           "name": "Frederick Gaudreau",
