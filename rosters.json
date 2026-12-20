@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T07:54:15.194731+00:00",
+  "generated_at": "2026-12-20T00:05:52.125904+00:00",
   "teams": {
     "BOS": {
       "skaters": [
@@ -712,12 +712,6 @@
           "birthDate": "1999-09-13"
         },
         {
-          "name": "Florian Xhekaj",
-          "id": 8484403,
-          "position": "LW",
-          "birthDate": "2004-06-27"
-        },
-        {
           "name": "Alexandre Carrier",
           "id": 8478851,
           "position": "D",
@@ -1012,6 +1006,12 @@
           "birthDate": "2006-03-30"
         },
         {
+          "name": "Jakob Pelletier",
+          "id": 8481592,
+          "position": "LW",
+          "birthDate": "2001-03-07"
+        },
+        {
           "name": "Brayden Point",
           "id": 8478010,
           "position": "C",
@@ -1184,12 +1184,6 @@
           "id": 8477425,
           "position": "LW",
           "birthDate": "1995-09-13"
-        },
-        {
-          "name": "Nick Blankenburg",
-          "id": 8483565,
-          "position": "D",
-          "birthDate": "1998-05-12"
         },
         {
           "name": "Ben Danford",
@@ -1876,12 +1870,6 @@
           "birthDate": "1995-04-10"
         },
         {
-          "name": "Anton Blidh",
-          "id": 8477320,
-          "position": "LW",
-          "birthDate": "1995-03-14"
-        },
-        {
           "name": "Jaroslav Chmelar",
           "id": 8482877,
           "position": "RW",
@@ -1898,12 +1886,6 @@
           "id": 8481604,
           "position": "RW",
           "birthDate": "2000-10-26"
-        },
-        {
-          "name": "Glenn Gawdin",
-          "id": 8478446,
-          "position": "C",
-          "birthDate": "1997-03-25"
         },
         {
           "name": "Tye Kartye",
@@ -2308,6 +2290,18 @@
           "birthDate": "2001-07-05"
         },
         {
+          "name": "Bill Zonnon",
+          "id": 8485351,
+          "position": "RW",
+          "birthDate": "2006-10-03"
+        },
+        {
+          "name": "Nick Blankenburg",
+          "id": 8483565,
+          "position": "D",
+          "birthDate": "1998-05-12"
+        },
+        {
           "name": "Declan Carlile",
           "id": 8483398,
           "position": "D",
@@ -2614,12 +2608,6 @@
           "birthDate": "2004-01-14"
         },
         {
-          "name": "Landon Slaggert",
-          "id": 8482172,
-          "position": "LW",
-          "birthDate": "2002-06-25"
-        },
-        {
           "name": "Cole Smith",
           "id": 8482062,
           "position": "RW",
@@ -2732,12 +2720,6 @@
           "id": 8477476,
           "position": "LW",
           "birthDate": "1995-07-04"
-        },
-        {
-          "name": "Fabian Lysell",
-          "id": 8482763,
-          "position": "RW",
-          "birthDate": "2003-01-19"
         },
         {
           "name": "Nathan MacKinnon",
