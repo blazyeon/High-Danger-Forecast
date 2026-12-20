@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T00:05:52.130452+00:00",
+  "generated_at": "2026-12-20T08:04:02.689500+00:00",
   "players": {
     "marcdelgaizo": {
       "points_pg": 0.32,
@@ -13,13 +13,13 @@
       "team": "NYR"
     },
     "ryanchesley": {
-      "points_pg": 0.1232,
-      "goals_pg": 0.0176,
-      "assists_pg": 0.1056,
-      "shots_pg": 0.1956,
+      "points_pg": 0.1185,
+      "goals_pg": 0.0169,
+      "assists_pg": 0.1015,
+      "shots_pg": 0.188,
       "source_league": "AHL",
       "source_season": 20262027,
-      "source_games": 25,
+      "source_games": 26,
       "name": "Ryan Chesley",
       "team": "WSH"
     },

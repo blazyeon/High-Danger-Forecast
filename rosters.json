@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T00:05:52.125904+00:00",
+  "generated_at": "2026-12-20T08:04:02.684944+00:00",
   "teams": {
     "BOS": {
       "skaters": [
@@ -2512,12 +2512,6 @@
           "id": 8479292,
           "position": "G",
           "birthDate": "1993-12-18"
-        },
-        {
-          "name": "Clay Stevenson",
-          "id": 8483532,
-          "position": "G",
-          "birthDate": "1999-03-03"
         },
         {
           "name": "Logan Thompson",
