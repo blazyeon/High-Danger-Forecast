@@ -36286,9 +36286,9 @@
     },
     "2026-12-21": {
       "date": "2026-12-21",
-      "computed_at": "2026-12-21T00:46:49.479161+00:00",
+      "computed_at": "2026-12-21T08:53:22.572315+00:00",
       "source": "sharpapi",
-      "odds_fetched_at": "2026-12-21T00:46:29.818915+00:00",
+      "odds_fetched_at": "2026-12-21T08:53:02.937819+00:00",
       "warning": null,
       "no_games": false,
       "scanned": 5,
@@ -36302,7 +36302,7 @@
           "home_name": "Canucks",
           "away_name": "Mammoth",
           "start_time": "2026-12-22T02:00:00Z",
-          "best_edge": 0.2194,
+          "best_edge": 0.2199,
           "edges": [
             {
               "market": "Total 5.0",
@@ -36311,9 +36311,9 @@
               "team": null,
               "odds": 290,
               "odds_decimal": 3.9,
-              "model_prob": 0.4635,
+              "model_prob": 0.464,
               "implied_prob": 0.2441,
-              "edge": 0.2194,
+              "edge": 0.2199,
               "book": "fanduel"
             },
             {
@@ -36323,9 +36323,9 @@
               "team": null,
               "odds": -114,
               "odds_decimal": 1.8771929824561404,
-              "model_prob": 0.714,
+              "model_prob": 0.713,
               "implied_prob": 0.5087,
-              "edge": 0.2053,
+              "edge": 0.2043,
               "book": "fanduel"
             },
             {
@@ -36347,9 +36347,9 @@
               "team": null,
               "odds": 630,
               "odds_decimal": 7.3,
-              "model_prob": 0.3145,
+              "model_prob": 0.314,
               "implied_prob": 0.1305,
-              "edge": 0.184,
+              "edge": 0.1835,
               "book": "fanduel"
             },
             {
@@ -36371,9 +36371,9 @@
               "team": null,
               "odds": 1800,
               "odds_decimal": 19.0,
-              "model_prob": 0.1785,
+              "model_prob": 0.179,
               "implied_prob": 0.0506,
-              "edge": 0.1279,
+              "edge": 0.1284,
               "book": "fanduel"
             },
             {
@@ -36395,9 +36395,9 @@
               "team": "UTA",
               "odds": -278,
               "odds_decimal": 1.3597122302158273,
-              "model_prob": 0.732,
+              "model_prob": 0.733,
               "implied_prob": 0.705,
-              "edge": 0.027,
+              "edge": 0.028,
               "book": "draftkings"
             },
             {
@@ -36407,9 +36407,9 @@
               "team": "UTA",
               "odds": -114,
               "odds_decimal": 1.8771929824561404,
-              "model_prob": 0.528,
+              "model_prob": 0.527,
               "implied_prob": 0.5087,
-              "edge": 0.0193,
+              "edge": 0.0183,
               "book": "fanduel"
             }
           ]
@@ -36420,18 +36420,18 @@
           "home_name": "Maple Leafs",
           "away_name": "Capitals",
           "start_time": "2026-12-21T19:00:00Z",
-          "best_edge": 0.1614,
+          "best_edge": 0.1512,
           "edges": [
             {
               "market": "Total 5.0",
               "side": "Under",
               "pick": "Under",
               "team": null,
-              "odds": 285,
-              "odds_decimal": 3.85,
-              "model_prob": 0.409,
-              "implied_prob": 0.2476,
-              "edge": 0.1614,
+              "odds": 270,
+              "odds_decimal": 3.7,
+              "model_prob": 0.4085,
+              "implied_prob": 0.2573,
+              "edge": 0.1512,
               "book": "fanduel"
             },
             {
@@ -36439,11 +36439,11 @@
               "side": "Under",
               "pick": "Under",
               "team": null,
-              "odds": 590,
-              "odds_decimal": 6.9,
+              "odds": 570,
+              "odds_decimal": 6.7,
               "model_prob": 0.264,
-              "implied_prob": 0.1381,
-              "edge": 0.1259,
+              "implied_prob": 0.1422,
+              "edge": 0.1218,
               "book": "fanduel"
             },
             {
@@ -36459,18 +36459,6 @@
               "book": "fanduel"
             },
             {
-              "market": "Total 6.0",
-              "side": "Under",
-              "pick": "Under",
-              "team": null,
-              "odds": 108,
-              "odds_decimal": 2.08,
-              "model_prob": 0.5515,
-              "implied_prob": 0.458,
-              "edge": 0.0935,
-              "book": "fanduel"
-            },
-            {
               "market": "Total 3.0",
               "side": "Under",
               "pick": "Under",
@@ -36480,6 +36468,18 @@
               "model_prob": 0.1405,
               "implied_prob": 0.0506,
               "edge": 0.0899,
+              "book": "fanduel"
+            },
+            {
+              "market": "Total 6.0",
+              "side": "Under",
+              "pick": "Under",
+              "team": null,
+              "odds": 106,
+              "odds_decimal": 2.06,
+              "model_prob": 0.551,
+              "implied_prob": 0.462,
+              "edge": 0.089,
               "book": "fanduel"
             },
             {
@@ -36513,9 +36513,9 @@
               "team": null,
               "odds": -430,
               "odds_decimal": 1.2325581395348837,
-              "model_prob": 0.781,
+              "model_prob": 0.7815,
               "implied_prob": 0.7731,
-              "edge": 0.0079,
+              "edge": 0.0084,
               "book": "fanduel"
             },
             {
@@ -36533,153 +36533,23 @@
           ]
         },
         {
-          "home": "PHI",
-          "away": "CBJ",
-          "home_name": "Flyers",
-          "away_name": "Blue Jackets",
-          "start_time": "2026-12-22T00:00:00Z",
-          "best_edge": 0.1053,
-          "edges": [
-            {
-              "market": "Total 7.0",
-              "side": "Over",
-              "pick": "Over",
-              "team": null,
-              "odds": 235,
-              "odds_decimal": 3.35,
-              "model_prob": 0.39,
-              "implied_prob": 0.2847,
-              "edge": 0.1053,
-              "book": "fanduel"
-            },
-            {
-              "market": "Puck Line (1.5)",
-              "side": "Philadelphia Flyers",
-              "pick": "Philadelphia Flyers",
-              "team": "PHI",
-              "odds": -260,
-              "odds_decimal": 1.3846153846153846,
-              "model_prob": 0.786,
-              "implied_prob": 0.6878,
-              "edge": 0.0982,
-              "book": "fanduel"
-            },
-            {
-              "market": "Total 8.0",
-              "side": "Over",
-              "pick": "Over",
-              "team": null,
-              "odds": 440,
-              "odds_decimal": 5.4,
-              "model_prob": 0.268,
-              "implied_prob": 0.1761,
-              "edge": 0.0919,
-              "book": "fanduel"
-            },
-            {
-              "market": "Total 5.5",
-              "side": "Over",
-              "pick": "Over",
-              "team": null,
-              "odds": -124,
-              "odds_decimal": 1.8064516129032258,
-              "model_prob": 0.585,
-              "implied_prob": 0.5279,
-              "edge": 0.0571,
-              "book": "fanduel"
-            },
-            {
-              "market": "Total 3.0",
-              "side": "Under",
-              "pick": "Under",
-              "team": null,
-              "odds": 1500,
-              "odds_decimal": 16.0,
-              "model_prob": 0.115,
-              "implied_prob": 0.0599,
-              "edge": 0.0551,
-              "book": "fanduel"
-            },
-            {
-              "market": "Total 6.0",
-              "side": "Over",
-              "pick": "Over",
-              "team": null,
-              "odds": 102,
-              "odds_decimal": 2.02,
-              "model_prob": 0.5155,
-              "implied_prob": 0.4721,
-              "edge": 0.0434,
-              "book": "fanduel"
-            },
-            {
-              "market": "Total 4.0",
-              "side": "Under",
-              "pick": "Under",
-              "team": null,
-              "odds": 410,
-              "odds_decimal": 5.1,
-              "model_prob": 0.219,
-              "implied_prob": 0.1865,
-              "edge": 0.0325,
-              "book": "fanduel"
-            },
-            {
-              "market": "Moneyline",
-              "side": "Philadelphia Flyers",
-              "pick": "Philadelphia Flyers",
-              "team": "PHI",
-              "odds": 102,
-              "odds_decimal": 2.02,
-              "model_prob": 0.505,
-              "implied_prob": 0.4739,
-              "edge": 0.0311,
-              "book": "fanduel"
-            },
-            {
-              "market": "Total 5.0",
-              "side": "Under",
-              "pick": "Under",
-              "team": null,
-              "odds": 194,
-              "odds_decimal": 2.94,
-              "model_prob": 0.3515,
-              "implied_prob": 0.3239,
-              "edge": 0.0276,
-              "book": "fanduel"
-            }
-          ]
-        },
-        {
           "home": "VGK",
           "away": "CAR",
           "home_name": "Golden Knights",
           "away_name": "Hurricanes",
           "start_time": "2026-12-22T03:00:00Z",
-          "best_edge": 0.1049,
+          "best_edge": 0.1045,
           "edges": [
             {
               "market": "Puck Line (-1.5)",
               "side": "Carolina Hurricanes",
               "pick": "Carolina Hurricanes",
               "team": "CAR",
-              "odds": 152,
-              "odds_decimal": 2.52,
-              "model_prob": 0.483,
-              "implied_prob": 0.3781,
-              "edge": 0.1049,
-              "book": "fanduel"
-            },
-            {
-              "market": "Total 5.0",
-              "side": "Under",
-              "pick": "Under",
-              "team": null,
-              "odds": 270,
-              "odds_decimal": 3.7,
-              "model_prob": 0.3235,
-              "implied_prob": 0.2573,
-              "edge": 0.0662,
+              "odds": 154,
+              "odds_decimal": 2.54,
+              "model_prob": 0.479,
+              "implied_prob": 0.3745,
+              "edge": 0.1045,
               "book": "fanduel"
             },
             {
@@ -36689,9 +36559,9 @@
               "team": null,
               "odds": 320,
               "odds_decimal": 4.2,
-              "model_prob": 0.287,
+              "model_prob": 0.285,
               "implied_prob": 0.2269,
-              "edge": 0.0601,
+              "edge": 0.0581,
               "book": "fanduel"
             },
             {
@@ -36707,27 +36577,27 @@
               "book": "draftkings"
             },
             {
+              "market": "Total 5.0",
+              "side": "Under",
+              "pick": "Under",
+              "team": null,
+              "odds": 250,
+              "odds_decimal": 3.5,
+              "model_prob": 0.322,
+              "implied_prob": 0.2699,
+              "edge": 0.0521,
+              "book": "fanduel"
+            },
+            {
               "market": "Total 4.0",
               "side": "Under",
               "pick": "Under",
               "team": null,
-              "odds": 570,
-              "odds_decimal": 6.7,
-              "model_prob": 0.191,
-              "implied_prob": 0.1422,
-              "edge": 0.0488,
-              "book": "fanduel"
-            },
-            {
-              "market": "Total 6.5",
-              "side": "Under",
-              "pick": "Under",
-              "team": null,
-              "odds": -118,
-              "odds_decimal": 1.847457627118644,
-              "model_prob": 0.557,
-              "implied_prob": 0.515,
-              "edge": 0.042,
+              "odds": 540,
+              "odds_decimal": 6.4,
+              "model_prob": 0.1905,
+              "implied_prob": 0.1487,
+              "edge": 0.0418,
               "book": "fanduel"
             },
             {
@@ -36737,9 +36607,9 @@
               "team": null,
               "odds": 1800,
               "odds_decimal": 19.0,
-              "model_prob": 0.0905,
+              "model_prob": 0.091,
               "implied_prob": 0.0506,
-              "edge": 0.0399,
+              "edge": 0.0404,
               "book": "fanduel"
             },
             {
@@ -36747,11 +36617,23 @@
               "side": "Over",
               "pick": "Over",
               "team": null,
-              "odds": 168,
-              "odds_decimal": 2.6799999999999997,
-              "model_prob": 0.39,
-              "implied_prob": 0.3552,
-              "edge": 0.0348,
+              "odds": 172,
+              "odds_decimal": 2.7199999999999998,
+              "model_prob": 0.388,
+              "implied_prob": 0.3501,
+              "edge": 0.0379,
+              "book": "fanduel"
+            },
+            {
+              "market": "Total 6.5",
+              "side": "Under",
+              "pick": "Under",
+              "team": null,
+              "odds": -122,
+              "odds_decimal": 1.819672131147541,
+              "model_prob": 0.557,
+              "implied_prob": 0.5236,
+              "edge": 0.0334,
               "book": "fanduel"
             },
             {
@@ -36759,11 +36641,11 @@
               "side": "Under",
               "pick": "Under",
               "team": null,
-              "odds": 108,
-              "odds_decimal": 2.08,
-              "model_prob": 0.4765,
-              "implied_prob": 0.458,
-              "edge": 0.0185,
+              "odds": 102,
+              "odds_decimal": 2.02,
+              "model_prob": 0.4755,
+              "implied_prob": 0.4721,
+              "edge": 0.0034,
               "book": "fanduel"
             }
           ]
@@ -36877,12 +36759,130 @@
               "side": "Florida Panthers",
               "pick": "Florida Panthers",
               "team": "FLA",
-              "odds": -198,
-              "odds_decimal": 1.5050505050505052,
+              "odds": -205,
+              "odds_decimal": 1.4878048780487805,
               "model_prob": 0.56,
-              "implied_prob": 0.6369,
-              "edge": -0.0769,
+              "implied_prob": 0.6447,
+              "edge": -0.0847,
               "book": "draftkings"
+            }
+          ]
+        },
+        {
+          "home": "PHI",
+          "away": "CBJ",
+          "home_name": "Flyers",
+          "away_name": "Blue Jackets",
+          "start_time": "2026-12-22T00:00:00Z",
+          "best_edge": 0.0728,
+          "edges": [
+            {
+              "market": "Puck Line (1.5)",
+              "side": "Philadelphia Flyers",
+              "pick": "Philadelphia Flyers",
+              "team": "PHI",
+              "odds": -280,
+              "odds_decimal": 1.3571428571428572,
+              "model_prob": 0.775,
+              "implied_prob": 0.7022,
+              "edge": 0.0728,
+              "book": "fanduel"
+            },
+            {
+              "market": "Total 7.0",
+              "side": "Over",
+              "pick": "Over",
+              "team": null,
+              "odds": 235,
+              "odds_decimal": 3.35,
+              "model_prob": 0.3545,
+              "implied_prob": 0.2847,
+              "edge": 0.0698,
+              "book": "fanduel"
+            },
+            {
+              "market": "Total 8.0",
+              "side": "Over",
+              "pick": "Over",
+              "team": null,
+              "odds": 440,
+              "odds_decimal": 5.4,
+              "model_prob": 0.2455,
+              "implied_prob": 0.1761,
+              "edge": 0.0694,
+              "book": "fanduel"
+            },
+            {
+              "market": "Total 3.0",
+              "side": "Under",
+              "pick": "Under",
+              "team": null,
+              "odds": 1600,
+              "odds_decimal": 17.0,
+              "model_prob": 0.1175,
+              "implied_prob": 0.0564,
+              "edge": 0.0611,
+              "book": "fanduel"
+            },
+            {
+              "market": "Total 5.5",
+              "side": "Over",
+              "pick": "Over",
+              "team": null,
+              "odds": -130,
+              "odds_decimal": 1.7692307692307692,
+              "model_prob": 0.583,
+              "implied_prob": 0.538,
+              "edge": 0.045,
+              "book": "fanduel"
+            },
+            {
+              "market": "Total 4.0",
+              "side": "Under",
+              "pick": "Under",
+              "team": null,
+              "odds": 440,
+              "odds_decimal": 5.4,
+              "model_prob": 0.2175,
+              "implied_prob": 0.1761,
+              "edge": 0.0414,
+              "book": "fanduel"
+            },
+            {
+              "market": "Total 5.0",
+              "side": "Under",
+              "pick": "Under",
+              "team": null,
+              "odds": 205,
+              "odds_decimal": 3.05,
+              "model_prob": 0.348,
+              "implied_prob": 0.3122,
+              "edge": 0.0358,
+              "book": "fanduel"
+            },
+            {
+              "market": "Total 6.0",
+              "side": "Over",
+              "pick": "Over",
+              "team": null,
+              "odds": -102,
+              "odds_decimal": 1.9803921568627452,
+              "model_prob": 0.4975,
+              "implied_prob": 0.4807,
+              "edge": 0.0168,
+              "book": "fanduel"
+            },
+            {
+              "market": "Moneyline",
+              "side": "Columbus Blue Jackets",
+              "pick": "Columbus Blue Jackets",
+              "team": "CBJ",
+              "odds": -111,
+              "odds_decimal": 1.900900900900901,
+              "model_prob": 0.51,
+              "implied_prob": 0.5033,
+              "edge": 0.0067,
+              "book": "fanduel"
             }
           ]
         }

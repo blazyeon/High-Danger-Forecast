@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T00:47:34.329116+00:00",
+  "generated_at": "2026-12-21T08:54:08.476650+00:00",
   "teams": {
     "BOS": {
       "skaters": [
@@ -4216,12 +4216,6 @@
           "id": 8482221,
           "position": "G",
           "birthDate": "2001-12-27"
-        },
-        {
-          "name": "Matt Tomkins",
-          "id": 8477035,
-          "position": "G",
-          "birthDate": "1994-06-19"
         }
       ]
     },
