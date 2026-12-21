@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:04:02.684944+00:00",
+  "generated_at": "2026-12-21T00:47:34.329116+00:00",
   "teams": {
     "BOS": {
       "skaters": [
@@ -110,12 +110,6 @@
           "id": 8477365,
           "position": "D",
           "birthDate": "1995-04-28"
-        },
-        {
-          "name": "Jordan Harris",
-          "id": 8480887,
-          "position": "D",
-          "birthDate": "2000-07-07"
         },
         {
           "name": "Henri Jokiharju",
@@ -230,6 +224,12 @@
           "id": 8483500,
           "position": "C",
           "birthDate": "2004-03-11"
+        },
+        {
+          "name": "Jason Polin",
+          "id": 8484255,
+          "position": "RW",
+          "birthDate": "1999-06-17"
         },
         {
           "name": "Jack Quinn",
@@ -722,12 +722,6 @@
           "id": 8480865,
           "position": "D",
           "birthDate": "2000-01-07"
-        },
-        {
-          "name": "Adam Engstrom",
-          "id": 8483686,
-          "position": "D",
-          "birthDate": "2003-11-17"
         },
         {
           "name": "Kaiden Guhle",
@@ -1588,12 +1582,6 @@
           "birthDate": "2001-03-15"
         },
         {
-          "name": "Lenni Hameenaho",
-          "id": 8484177,
-          "position": "RW",
-          "birthDate": "2004-11-07"
-        },
-        {
           "name": "Nico Hischier",
           "id": 8480002,
           "position": "C",
@@ -1766,6 +1754,12 @@
           "id": 8481711,
           "position": "LW",
           "birthDate": "2000-10-14"
+        },
+        {
+          "name": "Kyle MacLean",
+          "id": 8481237,
+          "position": "C",
+          "birthDate": "1999-04-29"
         },
         {
           "name": "Jean-Gabriel Pageau",
@@ -2332,12 +2326,6 @@
           "birthDate": "1987-04-24"
         },
         {
-          "name": "Ilya Solovyov",
-          "id": 8482470,
-          "position": "D",
-          "birthDate": "2000-07-20"
-        },
-        {
           "name": "Spencer Stastney",
           "id": 8481056,
           "position": "D",
@@ -2866,6 +2854,12 @@
           "birthDate": "1996-11-17"
         },
         {
+          "name": "Dylan Hryckowian",
+          "id": 8486130,
+          "position": "RW",
+          "birthDate": "2004-05-19"
+        },
+        {
           "name": "Justin Hryckowian",
           "id": 8484829,
           "position": "C",
@@ -2912,6 +2906,12 @@
           "id": 8475794,
           "position": "C",
           "birthDate": "1992-01-31"
+        },
+        {
+          "name": "Matthew Seminoff",
+          "id": 8483514,
+          "position": "RW",
+          "birthDate": "2003-12-27"
         },
         {
           "name": "Sam Steel",
@@ -3664,12 +3664,6 @@
           "birthDate": "1999-08-16"
         },
         {
-          "name": "Brayden Yager",
-          "id": 8484242,
-          "position": "C",
-          "birthDate": "2005-01-03"
-        },
-        {
           "name": "Tyrel Bauer",
           "id": 8482459,
           "position": "D",
@@ -3730,6 +3724,12 @@
           "id": 8482076,
           "position": "G",
           "birthDate": "2000-12-22"
+        },
+        {
+          "name": "Isaac Poulter",
+          "id": 8483659,
+          "position": "G",
+          "birthDate": "2001-09-12"
         },
         {
           "name": "Stuart Skinner",
@@ -4216,6 +4216,12 @@
           "id": 8482221,
           "position": "G",
           "birthDate": "2001-12-27"
+        },
+        {
+          "name": "Matt Tomkins",
+          "id": 8477035,
+          "position": "G",
+          "birthDate": "1994-06-19"
         }
       ]
     },
@@ -4510,6 +4516,12 @@
           "id": 8482137,
           "position": "G",
           "birthDate": "2002-06-16"
+        },
+        {
+          "name": "Eric Comrie",
+          "id": 8477480,
+          "position": "G",
+          "birthDate": "1995-07-06"
         },
         {
           "name": "Alex Nedeljkovic",
