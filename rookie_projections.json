@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T08:54:08.479849+00:00",
+  "generated_at": "2026-12-22T02:58:13.232262+00:00",
   "players": {
     "marcdelgaizo": {
       "points_pg": 0.32,
@@ -23,16 +23,27 @@
       "name": "Ryan Chesley",
       "team": "WSH"
     },
-    "callerosen": {
-      "points_pg": 0.2236,
-      "goals_pg": 0.0577,
-      "assists_pg": 0.1659,
-      "shots_pg": 0.6412,
-      "source_league": "AHL",
+    "charliestramel": {
+      "points_pg": 0.4876,
+      "goals_pg": 0.2105,
+      "assists_pg": 0.277,
+      "shots_pg": 2.3393,
+      "source_league": "NCAA",
       "source_season": 20252026,
-      "source_games": 61,
-      "name": "Calle Rosen",
-      "team": "STL"
+      "source_games": 37,
+      "name": "Charlie Stramel",
+      "team": "MIN"
+    },
+    "lucaswahlin": {
+      "points_pg": 0.4442,
+      "goals_pg": 0.2392,
+      "assists_pg": 0.205,
+      "shots_pg": 2.6574,
+      "source_league": "NCAA",
+      "source_season": 20252026,
+      "source_games": 36,
+      "name": "Lucas Wahlin",
+      "team": "WPG"
     }
   }
 }

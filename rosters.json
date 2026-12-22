@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T08:54:08.476650+00:00",
+  "generated_at": "2026-12-22T02:58:13.228487+00:00",
   "teams": {
     "BOS": {
       "skaters": [
@@ -110,6 +110,12 @@
           "id": 8477365,
           "position": "D",
           "birthDate": "1995-04-28"
+        },
+        {
+          "name": "Jordan Harris",
+          "id": 8480887,
+          "position": "D",
+          "birthDate": "2000-07-07"
         },
         {
           "name": "Henri Jokiharju",
@@ -868,12 +874,6 @@
           "birthDate": "1997-01-30"
         },
         {
-          "name": "Jorian Donovan",
-          "id": 8483435,
-          "position": "D",
-          "birthDate": "2004-04-05"
-        },
-        {
           "name": "Tyler Kleven",
           "id": 8482095,
           "position": "D",
@@ -1078,12 +1078,6 @@
           "id": 8483710,
           "position": "G",
           "birthDate": "2001-08-19"
-        },
-        {
-          "name": "Mads Sogaard",
-          "id": 8481544,
-          "position": "G",
-          "birthDate": "2000-12-13"
         },
         {
           "name": "Andrei Vasilevskiy",
@@ -3022,12 +3016,6 @@
           "birthDate": "1987-10-31"
         },
         {
-          "name": "Dylan Gambrell",
-          "id": 8479580,
-          "position": "C",
-          "birthDate": "1996-08-26"
-        },
-        {
           "name": "Ryan Hartman",
           "id": 8477451,
           "position": "RW",
@@ -3050,6 +3038,12 @@
           "id": 8485702,
           "position": "RW",
           "birthDate": "2000-10-07"
+        },
+        {
+          "name": "Charlie Stramel",
+          "id": 8484231,
+          "position": "C",
+          "birthDate": "2004-10-15"
         },
         {
           "name": "Nico Sturm",
@@ -3406,12 +3400,6 @@
           "birthDate": "1993-05-12"
         },
         {
-          "name": "Calle Rosen",
-          "id": 8480157,
-          "position": "D",
-          "birthDate": "1994-02-02"
-        },
-        {
           "name": "Tyler Tucker",
           "id": 8481006,
           "position": "D",
@@ -3664,10 +3652,10 @@
           "birthDate": "1999-08-16"
         },
         {
-          "name": "Tyrel Bauer",
-          "id": 8482459,
-          "position": "D",
-          "birthDate": "2002-03-23"
+          "name": "Lucas Wahlin",
+          "id": 8486141,
+          "position": "RW",
+          "birthDate": "2001-05-03"
         },
         {
           "name": "Dylan DeMelo",
@@ -3726,10 +3714,10 @@
           "birthDate": "2000-12-22"
         },
         {
-          "name": "Isaac Poulter",
-          "id": 8483659,
+          "name": "Domenic DiVincentiis",
+          "id": 8483711,
           "position": "G",
-          "birthDate": "2001-09-12"
+          "birthDate": "2004-03-04"
         },
         {
           "name": "Stuart Skinner",
