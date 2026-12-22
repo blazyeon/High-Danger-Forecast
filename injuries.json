@@ -562,5 +562,17 @@
     "player": "Nico Daws",
     "status": "dtd",
     "injured": true
+  },
+  {
+    "team": "WPG",
+    "player": "Kyle Connor",
+    "status": "dtd",
+    "injured": true
+  },
+  {
+    "team": "WPG",
+    "player": "Elias Salomonsson",
+    "status": "dtd",
+    "injured": true
   }
 ]

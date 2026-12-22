@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T02:58:13.228487+00:00",
+  "generated_at": "2026-12-22T08:54:12.648313+00:00",
   "teams": {
     "BOS": {
       "skaters": [
@@ -4646,6 +4646,12 @@
           "id": 8477986,
           "position": "D",
           "birthDate": "1994-04-11"
+        },
+        {
+          "name": "Ville Ottavainen",
+          "id": 8482866,
+          "position": "D",
+          "birthDate": "2002-08-12"
         }
       ],
       "goalies": [
