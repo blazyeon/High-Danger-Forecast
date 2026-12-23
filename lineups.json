@@ -1,6 +1,6 @@
 {
   "source": "daily_faceoff",
-  "updated_at": "2026-12-23T00:45:10.937Z",
+  "updated_at": "2026-12-23T05:18:58.070Z",
   "teams": {
     "ANA": {
       "pp1": [
@@ -17,7 +17,7 @@
         "Stian Solberg",
         "Tristan Luneau"
       ],
-      "updated_at": "2026-12-22T17:45:24.083Z",
+      "updated_at": "2026-12-23T02:25:28.294Z",
       "source": "Zach Cavanagh"
     },
     "BOS": {
@@ -400,7 +400,7 @@
     },
     "SJS": {
       "pp1": [
-        "Ivar Stenberg",
+        "Michael Misa",
         "Alexander Wennberg",
         "Will Smith",
         "Macklin Celebrini",
@@ -408,13 +408,13 @@
       ],
       "pp2": [
         "Kiefer Sherwood",
-        "Michael Misa",
+        "Adam Gaudette",
         "Mason Marchment",
         "Dmitry Orlov",
         "Tyler Toffoli"
       ],
-      "updated_at": "2026-12-20T02:43:30.355Z",
-      "source": "Sheng Peng"
+      "updated_at": "2026-12-23T05:18:06.908Z",
+      "source": "San Jose Sharks"
     },
     "SEA": {
       "pp1": [
@@ -431,8 +431,8 @@
         "Jagger Firkus",
         "Brandon Montour"
       ],
-      "updated_at": "2026-12-21T15:43:55.841Z",
-      "source": "Last Game (2026-12-20)"
+      "updated_at": "2026-12-23T05:18:58.070Z",
+      "source": "Seattle Kraken"
     },
     "STL": {
       "pp1": [
@@ -536,11 +536,11 @@
         "Ivan Barbashev",
         "William Karlsson",
         "Braeden Bowman",
-        "Rasmus Andersson",
+        "Noah Hanifin",
         "Shea Theodore"
       ],
-      "updated_at": "2026-12-22T15:19:48.746Z",
-      "source": "Last Game (2026-12-21)"
+      "updated_at": "2026-12-23T02:44:09.332Z",
+      "source": "Danny Webster"
     },
     "WSH": {
       "pp1": [
