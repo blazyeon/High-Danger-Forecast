@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T08:54:12.648313+00:00",
+  "generated_at": "2026-12-23T01:51:26.440491+00:00",
   "teams": {
     "BOS": {
       "skaters": [
@@ -1000,12 +1000,6 @@
           "birthDate": "2006-03-30"
         },
         {
-          "name": "Jakob Pelletier",
-          "id": 8481592,
-          "position": "LW",
-          "birthDate": "2001-03-07"
-        },
-        {
           "name": "Brayden Point",
           "id": 8478010,
           "position": "C",
@@ -1836,6 +1830,12 @@
       ],
       "goalies": [
         {
+          "name": "Joshua Kotai",
+          "id": 8486136,
+          "position": "G",
+          "birthDate": "2003-03-13"
+        },
+        {
           "name": "Ilya Sorokin",
           "id": 8478009,
           "position": "G",
@@ -2320,6 +2320,12 @@
           "birthDate": "1987-04-24"
         },
         {
+          "name": "Chase Pietila",
+          "id": 8485019,
+          "position": "D",
+          "birthDate": "2004-03-03"
+        },
+        {
           "name": "Spencer Stastney",
           "id": 8481056,
           "position": "D",
@@ -2432,12 +2438,6 @@
           "id": 8476880,
           "position": "RW",
           "birthDate": "1994-03-29"
-        },
-        {
-          "name": "Ryan Chesley",
-          "id": 8483430,
-          "position": "D",
-          "birthDate": "2004-02-27"
         },
         {
           "name": "Jakob Chychrun",

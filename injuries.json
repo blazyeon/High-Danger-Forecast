@@ -62,6 +62,18 @@
   {
     "team": "BUF",
     "player": "Noah Ostlund",
+    "status": "out",
+    "injured": true
+  },
+  {
+    "team": "BUF",
+    "player": "Jiri Kulich",
+    "status": "dtd",
+    "injured": true
+  },
+  {
+    "team": "BUF",
+    "player": "Ukko-Pekka Luukkonen",
     "status": "dtd",
     "injured": true
   },
@@ -108,6 +120,12 @@
     "injured": true
   },
   {
+    "team": "CBJ",
+    "player": "Adam Fantilli",
+    "status": "dtd",
+    "injured": true
+  },
+  {
     "team": "COL",
     "player": "Josh Manson",
     "status": "ir",
@@ -147,12 +165,6 @@
     "team": "DAL",
     "player": "Radek Faksa",
     "status": "ir",
-    "injured": true
-  },
-  {
-    "team": "DAL",
-    "player": "Tyler Myers",
-    "status": "dtd",
     "injured": true
   },
   {
@@ -204,6 +216,12 @@
     "injured": true
   },
   {
+    "team": "LAK",
+    "player": "Kevin Fiala",
+    "status": "dtd",
+    "injured": true
+  },
+  {
     "team": "MIN",
     "player": "Yakov Trenin",
     "status": "out",
@@ -211,14 +229,8 @@
   },
   {
     "team": "MTL",
-    "player": "Chris Kreider",
-    "status": "ir",
-    "injured": true
-  },
-  {
-    "team": "MTL",
     "player": "Ivan Demidov",
-    "status": "dtd",
+    "status": "out",
     "injured": true
   },
   {
@@ -255,12 +267,6 @@
     "team": "NYI",
     "player": "Anthony Duclair",
     "status": "out",
-    "injured": true
-  },
-  {
-    "team": "NYI",
-    "player": "Tony DeAngelo",
-    "status": "dtd",
     "injured": true
   },
   {
@@ -384,6 +390,12 @@
     "injured": true
   },
   {
+    "team": "PIT",
+    "player": "Samuel Girard",
+    "status": "dtd",
+    "injured": true
+  },
+  {
     "team": "SJS",
     "player": "Igor Chernyshov",
     "status": "ir",
@@ -441,12 +453,6 @@
     "team": "TBL",
     "player": "Conor Geekie",
     "status": "ir",
-    "injured": true
-  },
-  {
-    "team": "TBL",
-    "player": "Andrei Vasilevskiy",
-    "status": "dtd",
     "injured": true
   },
   {
@@ -560,12 +566,6 @@
   {
     "team": "WPG",
     "player": "Nico Daws",
-    "status": "dtd",
-    "injured": true
-  },
-  {
-    "team": "WPG",
-    "player": "Kyle Connor",
     "status": "dtd",
     "injured": true
   },

@@ -1,0 +1,1949 @@
+{
+  "date": "2026-12-26",
+  "computed_at": "2026-12-23T01:56:27.571254+00:00",
+  "games": [
+    {
+      "home": "FLA",
+      "away": "TBL",
+      "home_name": "Panthers",
+      "away_name": "Lightning",
+      "start_time": "2026-12-26T23:00:00Z",
+      "best_edge": 0.0,
+      "edges": [],
+      "sim": {
+        "mu_home": 3.5398717004637765,
+        "mu_away": 2.514023082125702,
+        "home_elo_adj": 1540.7359333345144,
+        "away_elo_adj": 1530.6383527557405,
+        "home_win_pct": 55.3,
+        "away_win_pct": 44.7,
+        "home_win_2plus_pct": 45.9,
+        "away_win_2plus_pct": 18.4,
+        "exp_home_goals": 3.6105,
+        "exp_away_goals": 2.5562,
+        "median_home_goals": 3,
+        "median_away_goals": 2,
+        "mode_home_goals": 3,
+        "mode_away_goals": 1,
+        "most_likely_total": 4,
+        "mode_pair": [
+          3,
+          1
+        ],
+        "display_pair": [
+          3,
+          1
+        ],
+        "sims": 10000,
+        "exp_home_shots": 27.50750750750751,
+        "exp_away_shots": 27.933783783783788,
+        "totals_distribution": {
+          "0": 43,
+          "1": 237,
+          "2": 569,
+          "3": 849,
+          "4": 1368,
+          "5": 1330,
+          "6": 1502,
+          "7": 1164,
+          "8": 1018,
+          "9": 643,
+          "10": 549,
+          "11": 276,
+          "12": 192,
+          "13": 106,
+          "14": 72,
+          "15": 43,
+          "16": 19,
+          "17": 7,
+          "18": 4,
+          "19": 5,
+          "20": 3,
+          "21": 1
+        },
+        "regulation_games_pct": 86.6,
+        "reg_home_win_pct": 58.9,
+        "reg_away_win_pct": 27.7,
+        "ot_games_pct": 8.0,
+        "so_games_pct": 5.4,
+        "confidence": 0.773,
+        "home_goalie": "J. Markstrom",
+        "away_goalie": "A. Vasilevskiy",
+        "breakdown": {
+          "HOME": {
+            "Base xGF": 2.535,
+            "xGA adjustment": 0.728,
+            "Special teams (PP/PK)": 0.0,
+            "Goalie adj (mult-1)": -0.0184,
+            "Recent form adj": 0.0471,
+            "Lineup delta": 0.0,
+            "Momentum adj (mult-1)": 0.0024,
+            "Rest/Travel adj (mult-1)": 0.0,
+            "Score-effects adj (mult-1)": 0.0,
+            "Final mu": 3.54
+          },
+          "AWAY": {
+            "Base xGF": 2.538,
+            "xGA adjustment": 0.796,
+            "Special teams (PP/PK)": 0.0,
+            "Goalie adj (mult-1)": -0.0437,
+            "Recent form adj": -0.0228,
+            "Lineup delta": 0.0,
+            "Momentum adj (mult-1)": -0.0007,
+            "Rest/Travel adj (mult-1)": 0.0,
+            "Score-effects adj (mult-1)": 0.0,
+            "Final mu": 2.514
+          }
+        },
+        "home_injuries": {
+          "offense_impact": 0.0,
+          "defense_impact": 0,
+          "n_injuries": 0,
+          "players": [],
+          "top_defensive_injuries": []
+        },
+        "away_injuries": {
+          "offense_impact": -0.15771812080536915,
+          "defense_impact": 0.0,
+          "n_injuries": 5,
+          "players": [
+            {
+              "name": "Brandon Hagel",
+              "points": 25,
+              "gp": 22,
+              "team_points": 298.0,
+              "contribution_pct": 0.08389261744966443,
+              "impact_pct": -0.08389261744966443,
+              "defensive_score": 0.0,
+              "defensive_percentile": 50.0,
+              "position": "LW",
+              "status": "ir"
+            },
+            {
+              "name": "Pontus Holmberg",
+              "points": 13,
+              "gp": 24,
+              "team_points": 298.0,
+              "contribution_pct": 0.0436241610738255,
+              "impact_pct": -0.0436241610738255,
+              "defensive_score": 0.0,
+              "defensive_percentile": 50.0,
+              "position": "RW",
+              "status": "ir"
+            },
+            {
+              "name": "Conor Geekie",
+              "points": 5,
+              "gp": 20,
+              "team_points": 298.0,
+              "contribution_pct": 0.016778523489932886,
+              "impact_pct": -0.016778523489932886,
+              "defensive_score": 0.0,
+              "defensive_percentile": 50.0,
+              "position": "C",
+              "status": "ir"
+            },
+            {
+              "name": "Yanni Gourde",
+              "points": 4,
+              "gp": 17,
+              "team_points": 298.0,
+              "contribution_pct": 0.013422818791946308,
+              "impact_pct": -0.013422818791946308,
+              "defensive_score": 0.0,
+              "defensive_percentile": 50.0,
+              "position": "C",
+              "status": "dtd"
+            },
+            {
+              "name": "Emil Lilleberg",
+              "points": 0,
+              "gp": 13,
+              "team_points": 298.0,
+              "contribution_pct": 0.0,
+              "impact_pct": -0.0,
+              "defensive_score": 0.0,
+              "defensive_percentile": 50.0,
+              "position": "D",
+              "status": "ir"
+            }
+          ],
+          "top_defensive_injuries": []
+        }
+      }
+    },
+    {
+      "home": "BOS",
+      "away": "NYI",
+      "home_name": "Bruins",
+      "away_name": "Islanders",
+      "start_time": "2026-12-27T00:00:00Z",
+      "best_edge": 0.0,
+      "edges": [],
+      "sim": {
+        "mu_home": 2.767918911279383,
+        "mu_away": 2.7707828495343225,
+        "home_elo_adj": 1508.8080751123773,
+        "away_elo_adj": 1485.5844151321705,
+        "home_win_pct": 48.6,
+        "away_win_pct": 51.4,
+        "home_win_2plus_pct": 28.7,
+        "away_win_2plus_pct": 28.5,
+        "exp_home_goals": 2.812,
+        "exp_away_goals": 2.8005,
+        "median_home_goals": 3,
+        "median_away_goals": 3,
+        "mode_home_goals": 3,
+        "mode_away_goals": 1,
+        "most_likely_total": 4,
+        "mode_pair": [
+          3,
+          1
+        ],
+        "display_pair": [
+          3,
+          1
+        ],
+        "sims": 10000,
+        "exp_home_shots": 28.37222222222222,
+        "exp_away_shots": 28.055555555555557,
+        "totals_distribution": {
+          "0": 46,
+          "1": 267,
+          "2": 679,
+          "3": 1000,
+          "4": 1631,
+          "5": 1440,
+          "6": 1650,
+          "7": 1102,
+          "8": 971,
+          "9": 494,
+          "10": 354,
+          "11": 158,
+          "12": 110,
+          "13": 57,
+          "14": 20,
+          "15": 12,
+          "16": 4,
+          "17": 5
+        },
+        "regulation_games_pct": 83.2,
+        "reg_home_win_pct": 42.4,
+        "reg_away_win_pct": 40.8,
+        "ot_games_pct": 10.1,
+        "so_games_pct": 6.7,
+        "confidence": 0.801,
+        "home_goalie": "M. DiPietro",
+        "away_goalie": "J. Kotai",
+        "breakdown": {
+          "HOME": {
+            "Base xGF": 2.372,
+            "xGA adjustment": 0.895,
+            "Special teams (PP/PK)": 0.0,
+            "Goalie adj (mult-1)": -0.0429,
+            "Recent form adj": -0.0362,
+            "Lineup delta": 0.0,
+            "Momentum adj (mult-1)": -0.0029,
+            "Rest/Travel adj (mult-1)": 0.0,
+            "Score-effects adj (mult-1)": 0.0,
+            "Final mu": 2.768
+          },
+          "AWAY": {
+            "Base xGF": 2.382,
+            "xGA adjustment": 0.854,
+            "Special teams (PP/PK)": 0.0,
+            "Goalie adj (mult-1)": -0.0869,
+            "Recent form adj": 0.005,
+            "Lineup delta": 0.0,
+            "Momentum adj (mult-1)": -0.0006,
+            "Rest/Travel adj (mult-1)": 0.0,
+            "Score-effects adj (mult-1)": 0.0,
+            "Final mu": 2.771
+          }
+        },
+        "home_injuries": {
+          "offense_impact": -0.13580246913580246,
+          "defense_impact": 0.14856781,
+          "n_injuries": 4,
+          "players": [
+            {
+              "name": "Elias Lindholm",
+              "points": 22,
+              "gp": 26,
+              "team_points": 324.0,
+              "contribution_pct": 0.06790123456790123,
+              "impact_pct": -0.06790123456790123,
+              "defensive_score": 0.0,
+              "defensive_percentile": 50.0,
+              "position": "C",
+              "status": "ir"
+            },
+            {
+              "name": "Nikita Zadorov",
+              "points": 9,
+              "gp": 29,
+              "team_points": 324.0,
+              "contribution_pct": 0.027777777777777776,
+              "impact_pct": -0.027777777777777776,
+              "defensive_score": 0.203,
+              "defensive_percentile": 59.4,
+              "position": "D",
+              "status": "ir"
+            },
+            {
+              "name": "Will Borgen",
+              "points": 7,
+              "gp": 33,
+              "team_points": 324.0,
+              "contribution_pct": 0.021604938271604937,
+              "impact_pct": -0.021604938271604937,
+              "defensive_score": 0.123,
+              "defensive_percentile": 56.0,
+              "position": "D",
+              "status": "dtd"
+            },
+            {
+              "name": "Hampus Lindholm",
+              "points": 6,
+              "gp": 31,
+              "team_points": 324.0,
+              "contribution_pct": 0.018518518518518517,
+              "impact_pct": -0.018518518518518517,
+              "defensive_score": 2.308,
+              "defensive_percentile": 98.5,
+              "position": "D",
+              "status": "dtd"
+            }
+          ],
+          "top_defensive_injuries": [
+            {
+              "name": "Hampus Lindholm",
+              "position": "D",
+              "defensive_score": 2.308,
+              "defensive_percentile": 98.5,
+              "delta_xg_pct": 0.11,
+              "onice_xga60": 2.215,
+              "blocks60": 2.86,
+              "icetime_hours": 8.7,
+              "status": "dtd"
+            }
+          ]
+        },
+        "away_injuries": {
+          "offense_impact": -0.21481481481481482,
+          "defense_impact": 0.009167592,
+          "n_injuries": 6,
+          "players": [
+            {
+              "name": "Bo Horvat",
+              "points": 29,
+              "gp": 35,
+              "team_points": 270.0,
+              "contribution_pct": 0.10740740740740741,
+              "impact_pct": -0.10740740740740741,
+              "defensive_score": -0.326,
+              "defensive_percentile": 38.1,
+              "position": "C",
+              "status": "dtd"
+            },
+            {
+              "name": "Anthony Duclair",
+              "points": 11,
+              "gp": 26,
+              "team_points": 270.0,
+              "contribution_pct": 0.040740740740740744,
+              "impact_pct": -0.040740740740740744,
+              "defensive_score": 0.0,
+              "defensive_percentile": 50.0,
+              "position": "LW",
+              "status": "out"
+            },
+            {
+              "name": "Kyle Palmieri",
+              "points": 9,
+              "gp": 23,
+              "team_points": 270.0,
+              "contribution_pct": 0.03333333333333333,
+              "impact_pct": -0.03333333333333333,
+              "defensive_score": 0.0,
+              "defensive_percentile": 50.0,
+              "position": "C",
+              "status": "ir"
+            },
+            {
+              "name": "Mitchell Chaffee",
+              "points": 5,
+              "gp": 20,
+              "team_points": 270.0,
+              "contribution_pct": 0.018518518518518517,
+              "impact_pct": -0.018518518518518517,
+              "defensive_score": 0.0,
+              "defensive_percentile": 50.0,
+              "position": "RW",
+              "status": "dtd"
+            },
+            {
+              "name": "Ryan Pulock",
+              "points": 4,
+              "gp": 17,
+              "team_points": 270.0,
+              "contribution_pct": 0.014814814814814815,
+              "impact_pct": -0.014814814814814815,
+              "defensive_score": -0.697,
+              "defensive_percentile": 24.9,
+              "position": "D",
+              "status": "ir"
+            },
+            {
+              "name": "Alexander Romanov",
+              "points": 0,
+              "gp": 3,
+              "team_points": 270.0,
+              "contribution_pct": 0.0,
+              "impact_pct": -0.0,
+              "defensive_score": 0.0,
+              "defensive_percentile": 50.0,
+              "position": "D",
+              "status": "ir"
+            }
+          ],
+          "top_defensive_injuries": []
+        }
+      }
+    },
+    {
+      "home": "BUF",
+      "away": "NJD",
+      "home_name": "Sabres",
+      "away_name": "Devils",
+      "start_time": "2026-12-27T00:00:00Z",
+      "best_edge": 0.0,
+      "edges": [],
+      "sim": {
+        "mu_home": 2.865896315441773,
+        "mu_away": 3.6356879851195463,
+        "home_elo_adj": 1482.9647846424905,
+        "away_elo_adj": 1585.6320194191253,
+        "home_win_pct": 37.8,
+        "away_win_pct": 62.2,
+        "home_win_2plus_pct": 23.8,
+        "away_win_2plus_pct": 39.8,
+        "exp_home_goals": 2.9304,
+        "exp_away_goals": 3.7112,
+        "median_home_goals": 3,
+        "median_away_goals": 3,
+        "mode_home_goals": 2,
+        "mode_away_goals": 4,
+        "most_likely_total": 6,
+        "mode_pair": [
+          2,
+          4
+        ],
+        "display_pair": [
+          2,
+          4
+        ],
+        "sims": 10000,
+        "exp_home_shots": 26.820720720720722,
+        "exp_away_shots": 30.029429429429428,
+        "totals_distribution": {
+          "0": 45,
+          "1": 154,
+          "2": 436,
+          "3": 684,
+          "4": 1260,
+          "5": 1221,
+          "6": 1511,
+          "7": 1166,
+          "8": 1098,
+          "9": 722,
+          "10": 641,
+          "11": 384,
+          "12": 285,
+          "13": 169,
+          "14": 91,
+          "15": 56,
+          "16": 34,
+          "17": 19,
+          "18": 15,
+          "19": 3,
+          "20": 4,
+          "22": 2
+        },
+        "regulation_games_pct": 86.1,
+        "reg_home_win_pct": 34.5,
+        "reg_away_win_pct": 51.6,
+        "ot_games_pct": 8.3,
+        "so_games_pct": 5.6,
+        "confidence": 0.759,
+        "home_goalie": "C. Ellis",
+        "away_goalie": "J. Allen",
+        "breakdown": {
+          "HOME": {
+            "Base xGF": 2.503,
+            "xGA adjustment": 0.731,
+            "Special teams (PP/PK)": 0.0,
+            "Goalie adj (mult-1)": 0.0411,
+            "Recent form adj": 0.0292,
+            "Lineup delta": 0.0,
+            "Momentum adj (mult-1)": 0.0028,
+            "Rest/Travel adj (mult-1)": 0.0,
+            "Score-effects adj (mult-1)": 0.0,
+            "Final mu": 2.866
+          },
+          "AWAY": {
+            "Base xGF": 2.726,
+            "xGA adjustment": 0.839,
+            "Special teams (PP/PK)": 0.0,
+            "Goalie adj (mult-1)": 0.0103,
+            "Recent form adj": 0.0574,
+            "Lineup delta": 0.0,
+            "Momentum adj (mult-1)": 0.0046,
+            "Rest/Travel adj (mult-1)": 0.0,
+            "Score-effects adj (mult-1)": 0.0,
+            "Final mu": 3.636
+          }
+        },
+        "home_injuries": {
+          "offense_impact": -0.16825396825396824,
+          "defense_impact": 0.043269772,
+          "n_injuries": 5,
+          "players": [
+            {
+              "name": "Mattias Samuelsson",
+              "points": 16,
+              "gp": 28,
+              "team_points": 315.0,
+              "contribution_pct": 0.050793650793650794,
+              "impact_pct": -0.050793650793650794,
+              "defensive_score": 0.526,
+              "defensive_percentile": 72.3,
+              "position": "D",
+              "status": "out"
+            },
+            {
+              "name": "Noah Ostlund",
+              "points": 15,
+              "gp": 25,
+              "team_points": 315.0,
+              "contribution_pct": 0.047619047619047616,
+              "impact_pct": -0.047619047619047616,
+              "defensive_score": 0.0,
+              "defensive_percentile": 50.0,
+              "position": "C",
+              "status": "out"
+            },
+            {
+              "name": "Jiri Kulich",
+              "points": 13,
+              "gp": 28,
+              "team_points": 315.0,
+              "contribution_pct": 0.04126984126984127,
+              "impact_pct": -0.04126984126984127,
+              "defensive_score": 0.023,
+              "defensive_percentile": 52.9,
+              "position": "C",
+              "status": "dtd"
+            },
+            {
+              "name": "Jason Zucker",
+              "points": 9,
+              "gp": 26,
+              "team_points": 315.0,
+              "contribution_pct": 0.02857142857142857,
+              "impact_pct": -0.02857142857142857,
+              "defensive_score": 0.0,
+              "defensive_percentile": 50.0,
+              "position": "LW",
+              "status": "out"
+            },
+            {
+              "name": "Matt Grzelcyk",
+              "points": 0,
+              "gp": 1,
+              "team_points": 315.0,
+              "contribution_pct": 0.0,
+              "impact_pct": -0.0,
+              "defensive_score": 0.0,
+              "defensive_percentile": 50.0,
+              "position": "D",
+              "status": "ir"
+            }
+          ],
+          "top_defensive_injuries": [
+            {
+              "name": "Mattias Samuelsson",
+              "position": "D",
+              "defensive_score": 0.526,
+              "defensive_percentile": 72.3,
+              "delta_xg_pct": 0.0,
+              "onice_xga60": 2.705,
+              "blocks60": 4.03,
+              "icetime_hours": 8.9,
+              "status": "out"
+            }
+          ]
+        },
+        "away_injuries": {
+          "offense_impact": -0.034031413612565446,
+          "defense_impact": 0.07814687999999999,
+          "n_injuries": 2,
+          "players": [
+            {
+              "name": "Brett Pesce",
+              "points": 11,
+              "gp": 28,
+              "team_points": 382.0,
+              "contribution_pct": 0.028795811518324606,
+              "impact_pct": -0.028795811518324606,
+              "defensive_score": 2.208,
+              "defensive_percentile": 97.7,
+              "position": "D",
+              "status": "ir"
+            },
+            {
+              "name": "Johnathan Kovacevic",
+              "points": 2,
+              "gp": 13,
+              "team_points": 382.0,
+              "contribution_pct": 0.005235602094240838,
+              "impact_pct": -0.005235602094240838,
+              "defensive_score": 0.0,
+              "defensive_percentile": 50.0,
+              "position": "D",
+              "status": "ir"
+            }
+          ],
+          "top_defensive_injuries": [
+            {
+              "name": "Brett Pesce",
+              "position": "D",
+              "defensive_score": 2.208,
+              "defensive_percentile": 97.7,
+              "delta_xg_pct": 0.03,
+              "onice_xga60": 1.994,
+              "blocks60": 4.58,
+              "icetime_hours": 8.7,
+              "status": "ir"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "home": "MTL",
+      "away": "TOR",
+      "home_name": "Canadiens",
+      "away_name": "Maple Leafs",
+      "start_time": "2026-12-27T00:00:00Z",
+      "best_edge": 0.0,
+      "edges": [],
+      "sim": {
+        "mu_home": 3.4625153394089536,
+        "mu_away": 2.46224512627812,
+        "home_elo_adj": 1487.4266018399583,
+        "away_elo_adj": 1541.4287885964727,
+        "home_win_pct": 52.0,
+        "away_win_pct": 48.0,
+        "home_win_2plus_pct": 44.5,
+        "away_win_2plus_pct": 16.8,
+        "exp_home_goals": 3.5433,
+        "exp_away_goals": 2.4708,
+        "median_home_goals": 3,
+        "median_away_goals": 2,
+        "mode_home_goals": 3,
+        "mode_away_goals": 1,
+        "most_likely_total": 4,
+        "mode_pair": [
+          3,
+          1
+        ],
+        "display_pair": [
+          3,
+          1
+        ],
+        "sims": 10000,
+        "exp_home_shots": 28.279658605974397,
+        "exp_away_shots": 27.15220483641536,
+        "totals_distribution": {
+          "0": 41,
+          "1": 246,
+          "2": 559,
+          "3": 898,
+          "4": 1439,
+          "5": 1357,
+          "6": 1595,
+          "7": 1189,
+          "8": 965,
+          "9": 633,
+          "10": 448,
+          "11": 265,
+          "12": 162,
+          "13": 83,
+          "14": 56,
+          "15": 30,
+          "16": 14,
+          "17": 11,
+          "18": 4,
+          "19": 3,
+          "20": 2
+        },
+        "regulation_games_pct": 85.6,
+        "reg_home_win_pct": 58.6,
+        "reg_away_win_pct": 27.0,
+        "ot_games_pct": 8.6,
+        "so_games_pct": 5.8,
+        "confidence": 0.786,
+        "home_goalie": "J. Fowler",
+        "away_goalie": "S. Bobrovsky",
+        "breakdown": {
+          "HOME": {
+            "Base xGF": 2.4,
+            "xGA adjustment": 0.803,
+            "Special teams (PP/PK)": 0.0,
+            "Goalie adj (mult-1)": 0.0355,
+            "Recent form adj": -0.0311,
+            "Lineup delta": 0.0,
+            "Momentum adj (mult-1)": 0.0006,
+            "Rest/Travel adj (mult-1)": 0.0,
+            "Score-effects adj (mult-1)": 0.0,
+            "Final mu": 3.463
+          },
+          "AWAY": {
+            "Base xGF": 2.267,
+            "xGA adjustment": 0.849,
+            "Special teams (PP/PK)": 0.0,
+            "Goalie adj (mult-1)": -0.079,
+            "Recent form adj": -0.1061,
+            "Lineup delta": 0.0,
+            "Momentum adj (mult-1)": -0.003,
+            "Rest/Travel adj (mult-1)": 0.0,
+            "Score-effects adj (mult-1)": 0.0,
+            "Final mu": 2.462
+          }
+        },
+        "home_injuries": {
+          "offense_impact": -0.006779661016949152,
+          "defense_impact": 0.0,
+          "n_injuries": 1,
+          "players": [
+            {
+              "name": "Ivan Demidov",
+              "points": 2,
+              "gp": 5,
+              "team_points": 295.0,
+              "contribution_pct": 0.006779661016949152,
+              "impact_pct": -0.006779661016949152,
+              "defensive_score": 0.0,
+              "defensive_percentile": 50.0,
+              "position": "RW",
+              "status": "out"
+            }
+          ],
+          "top_defensive_injuries": []
+        },
+        "away_injuries": {
+          "offense_impact": -0.010526315789473684,
+          "defense_impact": 0.0,
+          "n_injuries": 2,
+          "players": [
+            {
+              "name": "Chris Tanev",
+              "points": 2,
+              "gp": 16,
+              "team_points": 285.0,
+              "contribution_pct": 0.007017543859649123,
+              "impact_pct": -0.007017543859649123,
+              "defensive_score": 0.0,
+              "defensive_percentile": 50.0,
+              "position": "D",
+              "status": "ir"
+            },
+            {
+              "name": "Marshall Rifai",
+              "points": 1,
+              "gp": 2,
+              "team_points": 285.0,
+              "contribution_pct": 0.0035087719298245615,
+              "impact_pct": -0.0035087719298245615,
+              "defensive_score": 0.0,
+              "defensive_percentile": 50.0,
+              "position": "D",
+              "status": "ir"
+            }
+          ],
+          "top_defensive_injuries": []
+        }
+      }
+    },
+    {
+      "home": "CAR",
+      "away": "PIT",
+      "home_name": "Hurricanes",
+      "away_name": "Penguins",
+      "start_time": "2026-12-27T00:00:00Z",
+      "best_edge": 0.0,
+      "edges": [],
+      "sim": {
+        "mu_home": 5.056132626504248,
+        "mu_away": 1.6896870582421029,
+        "home_elo_adj": 1628.9341730563597,
+        "away_elo_adj": 1493.1347177334956,
+        "home_win_pct": 72.7,
+        "away_win_pct": 27.3,
+        "home_win_2plus_pct": 71.0,
+        "away_win_2plus_pct": 4.6,
+        "exp_home_goals": 5.1366,
+        "exp_away_goals": 1.7081,
+        "median_home_goals": 5,
+        "median_away_goals": 1,
+        "mode_home_goals": 3,
+        "mode_away_goals": 1,
+        "most_likely_total": 4,
+        "mode_pair": [
+          3,
+          1
+        ],
+        "display_pair": [
+          3,
+          1
+        ],
+        "sims": 10000,
+        "exp_home_shots": 31.72777777777778,
+        "exp_away_shots": 25.988888888888887,
+        "totals_distribution": {
+          "0": 46,
+          "1": 243,
+          "2": 486,
+          "3": 757,
+          "4": 1160,
+          "5": 1165,
+          "6": 1263,
+          "7": 1140,
+          "8": 986,
+          "9": 755,
+          "10": 608,
+          "11": 455,
+          "12": 289,
+          "13": 202,
+          "14": 142,
+          "15": 115,
+          "16": 53,
+          "17": 44,
+          "18": 35,
+          "19": 23,
+          "20": 12,
+          "21": 8,
+          "22": 8,
+          "23": 4,
+          "24": 1
+        },
+        "regulation_games_pct": 91.4,
+        "reg_home_win_pct": 81.7,
+        "reg_away_win_pct": 9.7,
+        "ot_games_pct": 5.2,
+        "so_games_pct": 3.4,
+        "confidence": 0.729,
+        "home_goalie": "B. Bussi",
+        "away_goalie": "S. Murashov",
+        "breakdown": {
+          "HOME": {
+            "Base xGF": 3.056,
+            "xGA adjustment": 0.799,
+            "Special teams (PP/PK)": 0.0,
+            "Goalie adj (mult-1)": -0.0025,
+            "Recent form adj": 0.0122,
+            "Lineup delta": 0.0,
+            "Momentum adj (mult-1)": 0.0036,
+            "Rest/Travel adj (mult-1)": 0.0,
+            "Score-effects adj (mult-1)": 0.0,
+            "Final mu": 5.056
+          },
+          "AWAY": {
+            "Base xGF": 2.485,
+            "xGA adjustment": 0.684,
+            "Special teams (PP/PK)": 0.0,
+            "Goalie adj (mult-1)": -0.0539,
+            "Recent form adj": -0.03,
+            "Lineup delta": 0.0,
+            "Momentum adj (mult-1)": 0.0013,
+            "Rest/Travel adj (mult-1)": 0.0,
+            "Score-effects adj (mult-1)": 0.0,
+            "Final mu": 1.69
+          }
+        },
+        "home_injuries": {
+          "offense_impact": 0.0,
+          "defense_impact": 0.0,
+          "n_injuries": 0,
+          "players": [],
+          "top_defensive_injuries": []
+        },
+        "away_injuries": {
+          "offense_impact": -0.2682119205298013,
+          "defense_impact": 0.115252648,
+          "n_injuries": 6,
+          "players": [
+            {
+              "name": "Evgeni Malkin",
+              "points": 31,
+              "gp": 31,
+              "team_points": 302.0,
+              "contribution_pct": 0.10264900662251655,
+              "impact_pct": -0.10264900662251655,
+              "defensive_score": -0.683,
+              "defensive_percentile": 25.4,
+              "position": "C",
+              "status": "dtd"
+            },
+            {
+              "name": "Rickard Rakell",
+              "points": 19,
+              "gp": 34,
+              "team_points": 302.0,
+              "contribution_pct": 0.06291390728476821,
+              "impact_pct": -0.06291390728476821,
+              "defensive_score": -1.22,
+              "defensive_percentile": 10.1,
+              "position": "R",
+              "status": "ir"
+            },
+            {
+              "name": "Samuel Girard",
+              "points": 12,
+              "gp": 33,
+              "team_points": 302.0,
+              "contribution_pct": 0.039735099337748346,
+              "impact_pct": -0.039735099337748346,
+              "defensive_score": 1.654,
+              "defensive_percentile": 94.5,
+              "position": "D",
+              "status": "dtd"
+            },
+            {
+              "name": "Blake Lizotte",
+              "points": 10,
+              "gp": 34,
+              "team_points": 302.0,
+              "contribution_pct": 0.033112582781456956,
+              "impact_pct": -0.033112582781456956,
+              "defensive_score": 0.787,
+              "defensive_percentile": 79.9,
+              "position": "C",
+              "status": "ir"
+            },
+            {
+              "name": "Egor Chinakhov",
+              "points": 7,
+              "gp": 19,
+              "team_points": 302.0,
+              "contribution_pct": 0.023178807947019868,
+              "impact_pct": -0.023178807947019868,
+              "defensive_score": 0.0,
+              "defensive_percentile": 50.0,
+              "position": "RW",
+              "status": "ir"
+            },
+            {
+              "name": "Trevor van Riemsdyk",
+              "points": 2,
+              "gp": 17,
+              "team_points": 302.0,
+              "contribution_pct": 0.006622516556291391,
+              "impact_pct": -0.006622516556291391,
+              "defensive_score": 1.481,
+              "defensive_percentile": 92.9,
+              "position": "D",
+              "status": "dtd"
+            }
+          ],
+          "top_defensive_injuries": [
+            {
+              "name": "Samuel Girard",
+              "position": "D",
+              "defensive_score": 1.654,
+              "defensive_percentile": 94.5,
+              "delta_xg_pct": 0.05,
+              "onice_xga60": 2.474,
+              "blocks60": 4.97,
+              "icetime_hours": 9.5,
+              "status": "dtd"
+            },
+            {
+              "name": "Trevor van Riemsdyk",
+              "position": "D",
+              "defensive_score": 1.481,
+              "defensive_percentile": 92.9,
+              "delta_xg_pct": 0.03,
+              "onice_xga60": 2.36,
+              "blocks60": 5.8,
+              "icetime_hours": 4.7,
+              "status": "dtd"
+            },
+            {
+              "name": "Blake Lizotte",
+              "position": "C",
+              "defensive_score": 0.787,
+              "defensive_percentile": 79.9,
+              "delta_xg_pct": 0.05,
+              "onice_xga60": 1.897,
+              "blocks60": 3.36,
+              "icetime_hours": 6.3,
+              "status": "ir"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "home": "NSH",
+      "away": "DET",
+      "home_name": "Predators",
+      "away_name": "Red Wings",
+      "start_time": "2026-12-27T00:00:00Z",
+      "best_edge": 0.0,
+      "edges": [],
+      "sim": {
+        "mu_home": 3.4220365437840075,
+        "mu_away": 2.9474969728891134,
+        "home_elo_adj": 1496.9112641102402,
+        "away_elo_adj": 1461.0419427599757,
+        "home_win_pct": 52.6,
+        "away_win_pct": 47.4,
+        "home_win_2plus_pct": 37.1,
+        "away_win_2plus_pct": 23.8,
+        "exp_home_goals": 3.475,
+        "exp_away_goals": 2.9636,
+        "median_home_goals": 3,
+        "median_away_goals": 3,
+        "mode_home_goals": 4,
+        "mode_away_goals": 2,
+        "most_likely_total": 6,
+        "mode_pair": [
+          4,
+          2
+        ],
+        "display_pair": [
+          4,
+          2
+        ],
+        "sims": 10000,
+        "exp_home_shots": 26.822222222222223,
+        "exp_away_shots": 28.85,
+        "totals_distribution": {
+          "0": 28,
+          "1": 139,
+          "2": 393,
+          "3": 698,
+          "4": 1302,
+          "5": 1257,
+          "6": 1665,
+          "7": 1286,
+          "8": 1126,
+          "9": 783,
+          "10": 571,
+          "11": 315,
+          "12": 234,
+          "13": 97,
+          "14": 56,
+          "15": 23,
+          "16": 14,
+          "17": 8,
+          "18": 3,
+          "20": 2
+        },
+        "regulation_games_pct": 85.0,
+        "reg_home_win_pct": 49.9,
+        "reg_away_win_pct": 35.0,
+        "ot_games_pct": 9.0,
+        "so_games_pct": 6.0,
+        "confidence": 0.785,
+        "home_goalie": "J. Annunen",
+        "away_goalie": "M. Postava",
+        "breakdown": {
+          "HOME": {
+            "Base xGF": 2.492,
+            "xGA adjustment": 0.804,
+            "Special teams (PP/PK)": 0.0,
+            "Goalie adj (mult-1)": -0.1,
+            "Recent form adj": 0.0336,
+            "Lineup delta": 0.0,
+            "Momentum adj (mult-1)": 0.0011,
+            "Rest/Travel adj (mult-1)": 0.0,
+            "Score-effects adj (mult-1)": 0.0,
+            "Final mu": 3.422
+          },
+          "AWAY": {
+            "Base xGF": 2.36,
+            "xGA adjustment": 0.842,
+            "Special teams (PP/PK)": 0.0,
+            "Goalie adj (mult-1)": 0.0171,
+            "Recent form adj": -0.0048,
+            "Lineup delta": 0.0,
+            "Momentum adj (mult-1)": -0.002,
+            "Rest/Travel adj (mult-1)": 0.0,
+            "Score-effects adj (mult-1)": 0.0,
+            "Final mu": 2.947
+          }
+        },
+        "home_injuries": {
+          "offense_impact": 0.0,
+          "defense_impact": 0.0,
+          "n_injuries": 0,
+          "players": [],
+          "top_defensive_injuries": []
+        },
+        "away_injuries": {
+          "offense_impact": -0.020491803278688523,
+          "defense_impact": 0.02186175,
+          "n_injuries": 2,
+          "players": [
+            {
+              "name": "Ben Chiarot",
+              "points": 5,
+              "gp": 35,
+              "team_points": 244.0,
+              "contribution_pct": 0.020491803278688523,
+              "impact_pct": -0.020491803278688523,
+              "defensive_score": -0.151,
+              "defensive_percentile": 45.1,
+              "position": "D",
+              "status": "dtd"
+            },
+            {
+              "name": "Mason Appleton",
+              "points": 0,
+              "gp": 8,
+              "team_points": 244.0,
+              "contribution_pct": 0.0,
+              "impact_pct": -0.0,
+              "defensive_score": 0.0,
+              "defensive_percentile": 50.0,
+              "position": "C",
+              "status": "out"
+            }
+          ],
+          "top_defensive_injuries": []
+        }
+      }
+    },
+    {
+      "home": "MIN",
+      "away": "WPG",
+      "home_name": "Wild",
+      "away_name": "Jets",
+      "start_time": "2026-12-27T00:00:00Z",
+      "best_edge": 0.0,
+      "edges": [],
+      "sim": {
+        "mu_home": 3.987823650323163,
+        "mu_away": 2.61175301221065,
+        "home_elo_adj": 1533.643122462908,
+        "away_elo_adj": 1494.1112118277458,
+        "home_win_pct": 60.0,
+        "away_win_pct": 40.0,
+        "home_win_2plus_pct": 49.0,
+        "away_win_2plus_pct": 15.2,
+        "exp_home_goals": 4.0421,
+        "exp_away_goals": 2.6707,
+        "median_home_goals": 4,
+        "median_away_goals": 2,
+        "mode_home_goals": 4,
+        "mode_away_goals": 2,
+        "most_likely_total": 6,
+        "mode_pair": [
+          4,
+          2
+        ],
+        "display_pair": [
+          4,
+          2
+        ],
+        "sims": 10000,
+        "exp_home_shots": 29.421052631578945,
+        "exp_away_shots": 26.352631578947367,
+        "totals_distribution": {
+          "0": 16,
+          "1": 108,
+          "2": 343,
+          "3": 622,
+          "4": 1127,
+          "5": 1259,
+          "6": 1692,
+          "7": 1287,
+          "8": 1166,
+          "9": 788,
+          "10": 647,
+          "11": 366,
+          "12": 270,
+          "13": 132,
+          "14": 93,
+          "15": 42,
+          "16": 26,
+          "17": 9,
+          "18": 3,
+          "19": 3,
+          "20": 1
+        },
+        "regulation_games_pct": 86.8,
+        "reg_home_win_pct": 62.3,
+        "reg_away_win_pct": 24.5,
+        "ot_games_pct": 7.9,
+        "so_games_pct": 5.3,
+        "confidence": 0.782,
+        "home_goalie": "J. Wallstedt",
+        "away_goalie": "S. Skinner",
+        "breakdown": {
+          "HOME": {
+            "Base xGF": 2.572,
+            "xGA adjustment": 0.883,
+            "Special teams (PP/PK)": 0.0,
+            "Goalie adj (mult-1)": -0.0186,
+            "Recent form adj": 0.0299,
+            "Lineup delta": 0.0,
+            "Momentum adj (mult-1)": 0.001,
+            "Rest/Travel adj (mult-1)": 0.0,
+            "Score-effects adj (mult-1)": 0.0,
+            "Final mu": 3.988
+          },
+          "AWAY": {
+            "Base xGF": 2.368,
+            "xGA adjustment": 0.734,
+            "Special teams (PP/PK)": 0.0,
+            "Goalie adj (mult-1)": -0.0504,
+            "Recent form adj": 0.0627,
+            "Lineup delta": 0.0,
+            "Momentum adj (mult-1)": -0.0005,
+            "Rest/Travel adj (mult-1)": 0.0,
+            "Score-effects adj (mult-1)": 0.0,
+            "Final mu": 2.612
+          }
+        },
+        "home_injuries": {
+          "offense_impact": -0.014164305949008499,
+          "defense_impact": 0.0,
+          "n_injuries": 1,
+          "players": [
+            {
+              "name": "Yakov Trenin",
+              "points": 5,
+              "gp": 30,
+              "team_points": 353.0,
+              "contribution_pct": 0.014164305949008499,
+              "impact_pct": -0.014164305949008499,
+              "defensive_score": 0.0,
+              "defensive_percentile": 50.0,
+              "position": "C",
+              "status": "out"
+            }
+          ],
+          "top_defensive_injuries": []
+        },
+        "away_injuries": {
+          "offense_impact": -0.04193548387096774,
+          "defense_impact": 0.033739160000000004,
+          "n_injuries": 2,
+          "players": [
+            {
+              "name": "Dylan DeMelo",
+              "points": 8,
+              "gp": 20,
+              "team_points": 310.0,
+              "contribution_pct": 0.025806451612903226,
+              "impact_pct": -0.025806451612903226,
+              "defensive_score": -0.429,
+              "defensive_percentile": 35.8,
+              "position": "D",
+              "status": "ir"
+            },
+            {
+              "name": "Elias Salomonsson",
+              "points": 5,
+              "gp": 21,
+              "team_points": 310.0,
+              "contribution_pct": 0.016129032258064516,
+              "impact_pct": -0.016129032258064516,
+              "defensive_score": 0.553,
+              "defensive_percentile": 72.7,
+              "position": "D",
+              "status": "dtd"
+            }
+          ],
+          "top_defensive_injuries": [
+            {
+              "name": "Elias Salomonsson",
+              "position": "D",
+              "defensive_score": 0.553,
+              "defensive_percentile": 72.7,
+              "delta_xg_pct": 0.03,
+              "onice_xga60": 2.745,
+              "blocks60": 3.16,
+              "icetime_hours": 5.7,
+              "status": "dtd"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "home": "WSH",
+      "away": "CBJ",
+      "home_name": "Capitals",
+      "away_name": "Blue Jackets",
+      "start_time": "2026-12-27T01:00:00Z",
+      "best_edge": 0.0,
+      "edges": [],
+      "sim": {
+        "mu_home": 3.328090731488648,
+        "mu_away": 2.5356478523987733,
+        "home_elo_adj": 1528.2187798475468,
+        "away_elo_adj": 1497.682142695135,
+        "home_win_pct": 55.1,
+        "away_win_pct": 44.9,
+        "home_win_2plus_pct": 39.9,
+        "away_win_2plus_pct": 22.4,
+        "exp_home_goals": 3.3656,
+        "exp_away_goals": 2.5841,
+        "median_home_goals": 3,
+        "median_away_goals": 2,
+        "mode_home_goals": 3,
+        "mode_away_goals": 1,
+        "most_likely_total": 4,
+        "mode_pair": [
+          3,
+          1
+        ],
+        "display_pair": [
+          3,
+          1
+        ],
+        "sims": 10000,
+        "exp_home_shots": 28.855630252100838,
+        "exp_away_shots": 26.54352941176471,
+        "totals_distribution": {
+          "0": 94,
+          "1": 349,
+          "2": 751,
+          "3": 1005,
+          "4": 1459,
+          "5": 1176,
+          "6": 1392,
+          "7": 1016,
+          "8": 897,
+          "9": 575,
+          "10": 450,
+          "11": 280,
+          "12": 221,
+          "13": 128,
+          "14": 91,
+          "15": 41,
+          "16": 26,
+          "17": 20,
+          "18": 16,
+          "19": 6,
+          "20": 3,
+          "21": 1,
+          "22": 1,
+          "26": 1,
+          "28": 1
+        },
+        "regulation_games_pct": 85.2,
+        "reg_home_win_pct": 52.1,
+        "reg_away_win_pct": 33.1,
+        "ot_games_pct": 8.9,
+        "so_games_pct": 5.9,
+        "confidence": 0.762,
+        "home_goalie": "L. Thompson",
+        "away_goalie": "C. Talbot",
+        "breakdown": {
+          "HOME": {
+            "Base xGF": 2.596,
+            "xGA adjustment": 0.834,
+            "Special teams (PP/PK)": 0.0,
+            "Goalie adj (mult-1)": -0.0209,
+            "Recent form adj": 0.0146,
+            "Lineup delta": 0.0,
+            "Momentum adj (mult-1)": 0.0031,
+            "Rest/Travel adj (mult-1)": 0.0,
+            "Score-effects adj (mult-1)": 0.0,
+            "Final mu": 3.328
+          },
+          "AWAY": {
+            "Base xGF": 2.241,
+            "xGA adjustment": 0.757,
+            "Special teams (PP/PK)": 0.0,
+            "Goalie adj (mult-1)": -0.0164,
+            "Recent form adj": 0.0144,
+            "Lineup delta": 0.0,
+            "Momentum adj (mult-1)": 0.0013,
+            "Rest/Travel adj (mult-1)": 0.0,
+            "Score-effects adj (mult-1)": 0.0,
+            "Final mu": 2.536
+          }
+        },
+        "home_injuries": {
+          "offense_impact": -0.11356466876971608,
+          "defense_impact": 0.008976675,
+          "n_injuries": 2,
+          "players": [
+            {
+              "name": "Boone Jenner",
+              "points": 20,
+              "gp": 31,
+              "team_points": 317.0,
+              "contribution_pct": 0.06309148264984227,
+              "impact_pct": -0.06309148264984227,
+              "defensive_score": 0.253,
+              "defensive_percentile": 61.6,
+              "position": "C",
+              "status": "out"
+            },
+            {
+              "name": "Jakob Chychrun",
+              "points": 16,
+              "gp": 24,
+              "team_points": 317.0,
+              "contribution_pct": 0.050473186119873815,
+              "impact_pct": -0.050473186119873815,
+              "defensive_score": -0.837,
+              "defensive_percentile": 18.2,
+              "position": "D",
+              "status": "ir"
+            }
+          ],
+          "top_defensive_injuries": []
+        },
+        "away_injuries": {
+          "offense_impact": -0.09448818897637795,
+          "defense_impact": 0.004617449999999999,
+          "n_injuries": 2,
+          "players": [
+            {
+              "name": "Adam Fantilli",
+              "points": 18,
+              "gp": 35,
+              "team_points": 254.0,
+              "contribution_pct": 0.07086614173228346,
+              "impact_pct": -0.07086614173228346,
+              "defensive_score": -0.338,
+              "defensive_percentile": 37.5,
+              "position": "C",
+              "status": "dtd"
+            },
+            {
+              "name": "Mathieu Olivier",
+              "points": 6,
+              "gp": 22,
+              "team_points": 254.0,
+              "contribution_pct": 0.023622047244094488,
+              "impact_pct": -0.023622047244094488,
+              "defensive_score": 0.0,
+              "defensive_percentile": 50.0,
+              "position": "RW",
+              "status": "ir"
+            }
+          ],
+          "top_defensive_injuries": []
+        }
+      }
+    },
+    {
+      "home": "CGY",
+      "away": "VAN",
+      "home_name": "Flames",
+      "away_name": "Canucks",
+      "start_time": "2026-12-27T03:00:00Z",
+      "best_edge": 0.0,
+      "edges": [],
+      "sim": {
+        "mu_home": 3.380898421676852,
+        "mu_away": 2.1279551460954504,
+        "home_elo_adj": 1476.9266891571042,
+        "away_elo_adj": 1395.9314563356786,
+        "home_win_pct": 59.6,
+        "away_win_pct": 40.4,
+        "home_win_2plus_pct": 44.8,
+        "away_win_2plus_pct": 16.4,
+        "exp_home_goals": 3.4229,
+        "exp_away_goals": 2.1719,
+        "median_home_goals": 3,
+        "median_away_goals": 2,
+        "mode_home_goals": 3,
+        "mode_away_goals": 1,
+        "most_likely_total": 4,
+        "mode_pair": [
+          3,
+          1
+        ],
+        "display_pair": [
+          3,
+          1
+        ],
+        "sims": 10000,
+        "exp_home_shots": 28.70769230769231,
+        "exp_away_shots": 25.91268191268191,
+        "totals_distribution": {
+          "0": 103,
+          "1": 389,
+          "2": 781,
+          "3": 1134,
+          "4": 1519,
+          "5": 1370,
+          "6": 1435,
+          "7": 996,
+          "8": 804,
+          "9": 518,
+          "10": 378,
+          "11": 217,
+          "12": 125,
+          "13": 81,
+          "14": 69,
+          "15": 40,
+          "16": 16,
+          "17": 13,
+          "18": 7,
+          "19": 2,
+          "20": 1,
+          "21": 1,
+          "25": 1
+        },
+        "regulation_games_pct": 85.3,
+        "reg_home_win_pct": 58.0,
+        "reg_away_win_pct": 27.4,
+        "ot_games_pct": 8.8,
+        "so_games_pct": 5.9,
+        "confidence": 0.77,
+        "home_goalie": "D. Cooley",
+        "away_goalie": "L. Meril\u00e4inen",
+        "breakdown": {
+          "HOME": {
+            "Base xGF": 2.106,
+            "xGA adjustment": 0.863,
+            "Special teams (PP/PK)": 0.0,
+            "Goalie adj (mult-1)": 0.0213,
+            "Recent form adj": 0.0132,
+            "Lineup delta": 0.0,
+            "Momentum adj (mult-1)": -0.0028,
+            "Rest/Travel adj (mult-1)": 0.0,
+            "Score-effects adj (mult-1)": 0.0,
+            "Final mu": 3.381
+          },
+          "AWAY": {
+            "Base xGF": 1.943,
+            "xGA adjustment": 0.867,
+            "Special teams (PP/PK)": 0.0,
+            "Goalie adj (mult-1)": -0.0062,
+            "Recent form adj": -0.046,
+            "Lineup delta": 0.0,
+            "Momentum adj (mult-1)": -0.004,
+            "Rest/Travel adj (mult-1)": 0.0,
+            "Score-effects adj (mult-1)": 0.0,
+            "Final mu": 2.128
+          }
+        },
+        "home_injuries": {
+          "offense_impact": -0.0682730923694779,
+          "defense_impact": 0.09240028,
+          "n_injuries": 3,
+          "players": [
+            {
+              "name": "Zayne Parekh",
+              "points": 13,
+              "gp": 36,
+              "team_points": 249.0,
+              "contribution_pct": 0.05220883534136546,
+              "impact_pct": -0.05220883534136546,
+              "defensive_score": 1.507,
+              "defensive_percentile": 93.1,
+              "position": "D",
+              "status": "dtd"
+            },
+            {
+              "name": "Kevin Bahl",
+              "points": 2,
+              "gp": 16,
+              "team_points": 249.0,
+              "contribution_pct": 0.008032128514056224,
+              "impact_pct": -0.008032128514056224,
+              "defensive_score": 0.937,
+              "defensive_percentile": 83.2,
+              "position": "D",
+              "status": "ir"
+            },
+            {
+              "name": "Brennan Othmann",
+              "points": 2,
+              "gp": 9,
+              "team_points": 249.0,
+              "contribution_pct": 0.008032128514056224,
+              "impact_pct": -0.008032128514056224,
+              "defensive_score": 0.0,
+              "defensive_percentile": 50.0,
+              "position": "LW",
+              "status": "dtd"
+            }
+          ],
+          "top_defensive_injuries": [
+            {
+              "name": "Zayne Parekh",
+              "position": "D",
+              "defensive_score": 1.507,
+              "defensive_percentile": 93.1,
+              "delta_xg_pct": 0.09,
+              "onice_xga60": 2.575,
+              "blocks60": 4.63,
+              "icetime_hours": 9.3,
+              "status": "dtd"
+            },
+            {
+              "name": "Kevin Bahl",
+              "position": "D",
+              "defensive_score": 0.937,
+              "defensive_percentile": 83.2,
+              "delta_xg_pct": 0.07,
+              "onice_xga60": 2.555,
+              "blocks60": 2.84,
+              "icetime_hours": 4.9,
+              "status": "ir"
+            }
+          ]
+        },
+        "away_injuries": {
+          "offense_impact": -0.23636363636363636,
+          "defense_impact": -0.013503279999999998,
+          "n_injuries": 4,
+          "players": [
+            {
+              "name": "Elias Pettersson",
+              "points": 31,
+              "gp": 38,
+              "team_points": 275.0,
+              "contribution_pct": 0.11272727272727273,
+              "impact_pct": -0.11272727272727273,
+              "defensive_score": -0.605,
+              "defensive_percentile": 28.7,
+              "position": "D",
+              "status": "out"
+            },
+            {
+              "name": "Jake DeBrusk",
+              "points": 17,
+              "gp": 29,
+              "team_points": 275.0,
+              "contribution_pct": 0.06181818181818182,
+              "impact_pct": -0.06181818181818182,
+              "defensive_score": -0.664,
+              "defensive_percentile": 26.9,
+              "position": "L",
+              "status": "ir"
+            },
+            {
+              "name": "Zeev Buium",
+              "points": 10,
+              "gp": 29,
+              "team_points": 275.0,
+              "contribution_pct": 0.03636363636363636,
+              "impact_pct": -0.03636363636363636,
+              "defensive_score": -2.006,
+              "defensive_percentile": 2.1,
+              "position": "D",
+              "status": "ir"
+            },
+            {
+              "name": "Filip Chytil",
+              "points": 7,
+              "gp": 15,
+              "team_points": 275.0,
+              "contribution_pct": 0.025454545454545455,
+              "impact_pct": -0.025454545454545455,
+              "defensive_score": 0.0,
+              "defensive_percentile": 50.0,
+              "position": "C",
+              "status": "ir"
+            }
+          ],
+          "top_defensive_injuries": []
+        }
+      }
+    },
+    {
+      "home": "LAK",
+      "away": "UTA",
+      "home_name": "Kings",
+      "away_name": "Mammoth",
+      "start_time": "2026-12-27T03:00:00Z",
+      "best_edge": 0.0,
+      "edges": [],
+      "sim": {
+        "mu_home": 3.1471036834688144,
+        "mu_away": 3.214179993808211,
+        "home_elo_adj": 1528.2555039009671,
+        "away_elo_adj": 1521.795171233279,
+        "home_win_pct": 46.6,
+        "away_win_pct": 53.4,
+        "home_win_2plus_pct": 30.3,
+        "away_win_2plus_pct": 30.4,
+        "exp_home_goals": 3.2441,
+        "exp_away_goals": 3.2541,
+        "median_home_goals": 3,
+        "median_away_goals": 3,
+        "mode_home_goals": 4,
+        "mode_away_goals": 2,
+        "most_likely_total": 6,
+        "mode_pair": [
+          4,
+          2
+        ],
+        "display_pair": [
+          4,
+          2
+        ],
+        "sims": 10000,
+        "exp_home_shots": 27.596832579185516,
+        "exp_away_shots": 28.644343891402713,
+        "totals_distribution": {
+          "0": 20,
+          "1": 134,
+          "2": 387,
+          "3": 717,
+          "4": 1284,
+          "5": 1211,
+          "6": 1626,
+          "7": 1239,
+          "8": 1192,
+          "9": 786,
+          "10": 631,
+          "11": 332,
+          "12": 226,
+          "13": 97,
+          "14": 62,
+          "15": 27,
+          "16": 17,
+          "17": 7,
+          "18": 3,
+          "20": 2
+        },
+        "regulation_games_pct": 84.5,
+        "reg_home_win_pct": 42.1,
+        "reg_away_win_pct": 42.4,
+        "ot_games_pct": 9.3,
+        "so_games_pct": 6.2,
+        "confidence": 0.785,
+        "home_goalie": "A. Forsberg",
+        "away_goalie": "K. Vejmelka",
+        "breakdown": {
+          "HOME": {
+            "Base xGF": 2.41,
+            "xGA adjustment": 0.773,
+            "Special teams (PP/PK)": 0.0,
+            "Goalie adj (mult-1)": 0.005,
+            "Recent form adj": 0.0413,
+            "Lineup delta": 0.0,
+            "Momentum adj (mult-1)": -0.001,
+            "Rest/Travel adj (mult-1)": 0.0,
+            "Score-effects adj (mult-1)": 0.0,
+            "Final mu": 3.147
+          },
+          "AWAY": {
+            "Base xGF": 2.694,
+            "xGA adjustment": 0.779,
+            "Special teams (PP/PK)": 0.0,
+            "Goalie adj (mult-1)": -0.0095,
+            "Recent form adj": -0.0,
+            "Lineup delta": 0.0,
+            "Momentum adj (mult-1)": 0.0004,
+            "Rest/Travel adj (mult-1)": 0.0,
+            "Score-effects adj (mult-1)": 0.0,
+            "Final mu": 3.214
+          }
+        },
+        "home_injuries": {
+          "offense_impact": -0.034220532319391636,
+          "defense_impact": 0.0,
+          "n_injuries": 1,
+          "players": [
+            {
+              "name": "Kevin Fiala",
+              "points": 9,
+              "gp": 18,
+              "team_points": 263.0,
+              "contribution_pct": 0.034220532319391636,
+              "impact_pct": -0.034220532319391636,
+              "defensive_score": 0.0,
+              "defensive_percentile": 50.0,
+              "position": "LW",
+              "status": "dtd"
+            }
+          ],
+          "top_defensive_injuries": []
+        },
+        "away_injuries": {
+          "offense_impact": -0.00906344410876133,
+          "defense_impact": 0.0,
+          "n_injuries": 1,
+          "players": [
+            {
+              "name": "Michael Carcone",
+              "points": 3,
+              "gp": 15,
+              "team_points": 331.0,
+              "contribution_pct": 0.00906344410876133,
+              "impact_pct": -0.00906344410876133,
+              "defensive_score": 0.0,
+              "defensive_percentile": 50.0,
+              "position": "LW",
+              "status": "out"
+            }
+          ],
+          "top_defensive_injuries": []
+        }
+      }
+    },
+    {
+      "home": "SJS",
+      "away": "VGK",
+      "home_name": "Sharks",
+      "away_name": "Golden Knights",
+      "start_time": "2026-12-27T03:00:00Z",
+      "best_edge": 0.0,
+      "edges": [],
+      "sim": {
+        "mu_home": 2.9905123499833057,
+        "mu_away": 3.0853464722288644,
+        "home_elo_adj": 1482.646485213453,
+        "away_elo_adj": 1547.1749865733714,
+        "home_win_pct": 41.3,
+        "away_win_pct": 58.7,
+        "home_win_2plus_pct": 28.3,
+        "away_win_2plus_pct": 31.2,
+        "exp_home_goals": 3.0383,
+        "exp_away_goals": 3.1373,
+        "median_home_goals": 3,
+        "median_away_goals": 3,
+        "mode_home_goals": 2,
+        "mode_away_goals": 4,
+        "most_likely_total": 6,
+        "mode_pair": [
+          2,
+          4
+        ],
+        "display_pair": [
+          2,
+          4
+        ],
+        "sims": 10000,
+        "exp_home_shots": 27.454469854469856,
+        "exp_away_shots": 30.023423423423424,
+        "totals_distribution": {
+          "0": 36,
+          "1": 186,
+          "2": 468,
+          "3": 793,
+          "4": 1427,
+          "5": 1292,
+          "6": 1699,
+          "7": 1209,
+          "8": 1081,
+          "9": 673,
+          "10": 505,
+          "11": 261,
+          "12": 200,
+          "13": 68,
+          "14": 56,
+          "15": 20,
+          "16": 13,
+          "17": 7,
+          "18": 5,
+          "19": 1
+        },
+        "regulation_games_pct": 84.3,
+        "reg_home_win_pct": 40.8,
+        "reg_away_win_pct": 43.5,
+        "ot_games_pct": 9.4,
+        "so_games_pct": 6.3,
+        "confidence": 0.793,
+        "home_goalie": "Y. Askarov",
+        "away_goalie": "C. Hart",
+        "breakdown": {
+          "HOME": {
+            "Base xGF": 2.286,
+            "xGA adjustment": 0.787,
+            "Special teams (PP/PK)": 0.0,
+            "Goalie adj (mult-1)": 0.001,
+            "Recent form adj": 0.0066,
+            "Lineup delta": 0.0,
+            "Momentum adj (mult-1)": 0.0006,
+            "Rest/Travel adj (mult-1)": 0.0,
+            "Score-effects adj (mult-1)": 0.0,
+            "Final mu": 2.991
+          },
+          "AWAY": {
+            "Base xGF": 2.652,
+            "xGA adjustment": 0.949,
+            "Special teams (PP/PK)": 0.0,
+            "Goalie adj (mult-1)": -0.0157,
+            "Recent form adj": -0.0325,
+            "Lineup delta": 0.0,
+            "Momentum adj (mult-1)": 0.0024,
+            "Rest/Travel adj (mult-1)": 0.0,
+            "Score-effects adj (mult-1)": 0.0,
+            "Final mu": 3.085
+          }
+        },
+        "home_injuries": {
+          "offense_impact": -0.013513513513513514,
+          "defense_impact": 0.0,
+          "n_injuries": 1,
+          "players": [
+            {
+              "name": "Igor Chernyshov",
+              "points": 4,
+              "gp": 11,
+              "team_points": 296.0,
+              "contribution_pct": 0.013513513513513514,
+              "impact_pct": -0.013513513513513514,
+              "defensive_score": 0.0,
+              "defensive_percentile": 50.0,
+              "position": "LW",
+              "status": "ir"
+            }
+          ],
+          "top_defensive_injuries": []
+        },
+        "away_injuries": {
+          "offense_impact": -0.1,
+          "defense_impact": 0.0013443749999999999,
+          "n_injuries": 2,
+          "players": [
+            {
+              "name": "Victor Olofsson",
+              "points": 19,
+              "gp": 21,
+              "team_points": 340.0,
+              "contribution_pct": 0.05588235294117647,
+              "impact_pct": -0.05588235294117647,
+              "defensive_score": 0.0,
+              "defensive_percentile": 50.0,
+              "position": "LW",
+              "status": "dtd"
+            },
+            {
+              "name": "Brett Howden",
+              "points": 15,
+              "gp": 34,
+              "team_points": 340.0,
+              "contribution_pct": 0.04411764705882353,
+              "impact_pct": -0.04411764705882353,
+              "defensive_score": -0.761,
+              "defensive_percentile": 22.0,
+              "position": "C",
+              "status": "ir"
+            }
+          ],
+          "top_defensive_injuries": []
+        }
+      }
+    }
+  ],
+  "props": []
+}

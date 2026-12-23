@@ -118,12 +118,12 @@
       "goals": 4,
       "assists": 3,
       "points": 7,
-      "shots": 32,
+      "shots": 33,
       "gpg": 0.19047619047619047,
       "apg": 0.14285714285714285,
       "ppg": 0.3333333333333333,
-      "sogpg": 1.5238095238095237,
-      "sh_pct": 0.125,
+      "sogpg": 1.5714285714285714,
+      "sh_pct": 0.12121212121212122,
       "plus_minus": -3,
       "pim": 44,
       "toi_pg": 12.018253333333334,
@@ -135,7 +135,7 @@
       "xgf_pg": 0.18835281646841534,
       "pbp_goals": 4,
       "pbp_assists": 3,
-      "pbp_shots": 32
+      "pbp_shots": 33
     },
     {
       "name": "Troy Terry",
@@ -1941,7 +1941,7 @@
       "power_play_goals": 1,
       "short_handed_goals": 0,
       "game_winning_goals": 0,
-      "xgf_pg": 0.31499890420914134,
+      "xgf_pg": 0.31294365927603157,
       "pbp_goals": 7,
       "pbp_assists": 7,
       "pbp_shots": 77
@@ -8145,7 +8145,7 @@
       "power_play_goals": 1,
       "short_handed_goals": 1,
       "game_winning_goals": 1,
-      "xgf_pg": 0.1271770735935567,
+      "xgf_pg": 0.1258975612460669,
       "pbp_goals": 3,
       "pbp_assists": 11,
       "pbp_shots": 47
@@ -8644,12 +8644,12 @@
       "goals": 6,
       "assists": 8,
       "points": 14,
-      "shots": 58,
+      "shots": 57,
       "gpg": 0.17647058823529413,
       "apg": 0.23529411764705882,
       "ppg": 0.4117647058823529,
-      "sogpg": 1.7058823529411764,
-      "sh_pct": 0.10344827586206896,
+      "sogpg": 1.6764705882352942,
+      "sh_pct": 0.10526315789473684,
       "plus_minus": -2,
       "pim": 22,
       "toi_pg": 15.582843333333333,
@@ -8658,10 +8658,10 @@
       "power_play_goals": 1,
       "short_handed_goals": 0,
       "game_winning_goals": 2,
-      "xgf_pg": 0.22479700288141705,
+      "xgf_pg": 0.2217985370379561,
       "pbp_goals": 6,
       "pbp_assists": 8,
-      "pbp_shots": 58
+      "pbp_shots": 57
     },
     {
       "name": "Mats Zuccarello",
@@ -9009,7 +9009,7 @@
       "power_play_goals": 0,
       "short_handed_goals": 0,
       "game_winning_goals": 1,
-      "xgf_pg": 0.16062726615847456,
+      "xgf_pg": 0.16026447732669152,
       "pbp_goals": 4,
       "pbp_assists": 4,
       "pbp_shots": 28
@@ -9130,12 +9130,12 @@
       "goals": 3,
       "assists": 16,
       "points": 19,
-      "shots": 62,
+      "shots": 63,
       "gpg": 0.08823529411764706,
       "apg": 0.47058823529411764,
       "ppg": 0.5588235294117647,
-      "sogpg": 1.8235294117647058,
-      "sh_pct": 0.04838709677419355,
+      "sogpg": 1.8529411764705883,
+      "sh_pct": 0.047619047619047616,
       "plus_minus": -6,
       "pim": 29,
       "toi_pg": 20.470098333333333,
@@ -9144,10 +9144,10 @@
       "power_play_goals": 0,
       "short_handed_goals": 0,
       "game_winning_goals": 1,
-      "xgf_pg": 0.1127843034277341,
+      "xgf_pg": 0.11343298197768042,
       "pbp_goals": 3,
       "pbp_assists": 16,
-      "pbp_shots": 62
+      "pbp_shots": 63
     },
     {
       "name": "Taylor Ward",
@@ -11466,7 +11466,7 @@
       "power_play_goals": 5,
       "short_handed_goals": 0,
       "game_winning_goals": 3,
-      "xgf_pg": 0.3951151437154359,
+      "xgf_pg": 0.3975886115017552,
       "pbp_goals": 14,
       "pbp_assists": 28,
       "pbp_shots": 108
@@ -12435,7 +12435,7 @@
       "power_play_goals": 0,
       "short_handed_goals": 0,
       "game_winning_goals": 0,
-      "xgf_pg": 0.18954335710289277,
+      "xgf_pg": 0.1899208074018993,
       "pbp_goals": 4,
       "pbp_assists": 11,
       "pbp_shots": 40
@@ -12516,7 +12516,7 @@
       "power_play_goals": 0,
       "short_handed_goals": 0,
       "game_winning_goals": 0,
-      "xgf_pg": 0.06705029374577552,
+      "xgf_pg": 0.06697755443992634,
       "pbp_goals": 1,
       "pbp_assists": 6,
       "pbp_shots": 22
@@ -12597,7 +12597,7 @@
       "power_play_goals": 1,
       "short_handed_goals": 0,
       "game_winning_goals": 3,
-      "xgf_pg": 0.3153073357080628,
+      "xgf_pg": 0.31112996050423586,
       "pbp_goals": 11,
       "pbp_assists": 22,
       "pbp_shots": 126
@@ -15909,7 +15909,7 @@
       "power_play_goals": 3,
       "short_handed_goals": 0,
       "game_winning_goals": 0,
-      "xgf_pg": 0.28665197542193505,
+      "xgf_pg": 0.2865927652092728,
       "pbp_goals": 7,
       "pbp_assists": 7,
       "pbp_shots": 81
@@ -17431,12 +17431,12 @@
       "goals": 3,
       "assists": 6,
       "points": 9,
-      "shots": 36,
+      "shots": 37,
       "gpg": 0.1111111111111111,
       "apg": 0.2222222222222222,
       "ppg": 0.3333333333333333,
-      "sogpg": 1.3333333333333333,
-      "sh_pct": 0.08333333333333333,
+      "sogpg": 1.3703703703703705,
+      "sh_pct": 0.08108108108108109,
       "plus_minus": 8,
       "pim": 6,
       "toi_pg": 13.882098333333333,
@@ -17448,7 +17448,7 @@
       "xgf_pg": 0.2408790016502149,
       "pbp_goals": 3,
       "pbp_assists": 6,
-      "pbp_shots": 36
+      "pbp_shots": 37
     },
     {
       "name": "Jimmy Snuggerud",
@@ -18795,7 +18795,7 @@
       "power_play_goals": 0,
       "short_handed_goals": 0,
       "game_winning_goals": 0,
-      "xgf_pg": 0.17783631016684298,
+      "xgf_pg": 0.17662318826811743,
       "pbp_goals": 2,
       "pbp_assists": 4,
       "pbp_shots": 37
@@ -19169,7 +19169,7 @@
       "pim": 19,
       "toi_pg": 18.799145,
       "ppg_raw": 1127.9487,
-      "faceoff_pct": 60.252399999999994,
+      "faceoff_pct": 60.4101,
       "power_play_goals": 3,
       "short_handed_goals": 2,
       "game_winning_goals": 2,
@@ -20222,7 +20222,7 @@
       "pim": 18,
       "toi_pg": 16.865315000000002,
       "ppg_raw": 1011.9189000000001,
-      "faceoff_pct": 52.530100000000004,
+      "faceoff_pct": 52.2892,
       "power_play_goals": 1,
       "short_handed_goals": 0,
       "game_winning_goals": 1,
@@ -22143,7 +22143,7 @@
       "power_play_goals": 0,
       "short_handed_goals": 0,
       "game_winning_goals": 0,
-      "xgf_pg": 0.03585033030862403,
+      "xgf_pg": 0.033735288569018286,
       "pbp_goals": 0,
       "pbp_assists": 7,
       "pbp_shots": 7
@@ -22419,5 +22419,5 @@
       "pbp_shots": 35
     }
   ],
-  "updated_at": "2026-12-22T08:52:12Z"
+  "updated_at": "2026-12-23T01:48:34Z"
 }
