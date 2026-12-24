@@ -168,6 +168,12 @@
     "injured": true
   },
   {
+    "team": "DAL",
+    "player": "Jason Robertson",
+    "status": "dtd",
+    "injured": true
+  },
+  {
     "team": "DET",
     "player": "Ben Chiarot",
     "status": "dtd",

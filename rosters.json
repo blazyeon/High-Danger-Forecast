@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T08:51:13.258371+00:00",
+  "generated_at": "2026-12-24T01:55:35.394251+00:00",
   "teams": {
     "BOS": {
       "skaters": [
@@ -3040,12 +3040,6 @@
           "birthDate": "2000-10-07"
         },
         {
-          "name": "Charlie Stramel",
-          "id": 8484231,
-          "position": "C",
-          "birthDate": "2004-10-15"
-        },
-        {
           "name": "Nico Sturm",
           "id": 8481477,
           "position": "C",
@@ -3650,12 +3644,6 @@
           "id": 8480014,
           "position": "C",
           "birthDate": "1999-08-16"
-        },
-        {
-          "name": "Lucas Wahlin",
-          "id": 8486141,
-          "position": "RW",
-          "birthDate": "2001-05-03"
         },
         {
           "name": "Dylan DeMelo",

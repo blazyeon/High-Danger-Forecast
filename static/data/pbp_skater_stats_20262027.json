@@ -3086,12 +3086,12 @@
       "position": "D",
       "gp": 36,
       "goals": 9,
-      "assists": 24,
-      "points": 33,
+      "assists": 25,
+      "points": 34,
       "shots": 119,
       "gpg": 0.25,
-      "apg": 0.6666666666666666,
-      "ppg": 0.9166666666666666,
+      "apg": 0.6944444444444444,
+      "ppg": 0.9444444444444444,
       "sogpg": 3.3055555555555554,
       "sh_pct": 0.07563025210084033,
       "plus_minus": 17,
@@ -3104,7 +3104,7 @@
       "game_winning_goals": 2,
       "xgf_pg": 0.25214417591371974,
       "pbp_goals": 9,
-      "pbp_assists": 24,
+      "pbp_assists": 25,
       "pbp_shots": 119
     },
     {
@@ -22446,5 +22446,5 @@
       "pbp_shots": 35
     }
   ],
-  "updated_at": "2026-12-23T08:48:18Z"
+  "updated_at": "2026-12-24T01:53:49Z"
 }
