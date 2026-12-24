@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "computed_at": "2026-12-24T01:58:53.633560+00:00",
+  "computed_at": "2026-12-24T08:56:20.295728+00:00",
   "games": [
     {
       "home": "FLA",
@@ -191,18 +191,18 @@
       "home_name": "Bruins",
       "away_name": "Islanders",
       "start_time": "2026-12-27T00:00:00Z",
-      "best_edge": 0.149,
+      "best_edge": 0.1592,
       "edges": [
         {
           "market": "Total 6.5",
           "side": "Under",
           "pick": "Under",
           "team": null,
-          "odds": -130,
-          "odds_decimal": 1.7692307692307692,
+          "odds": -125,
+          "odds_decimal": 1.8,
           "model_prob": 0.6917,
-          "implied_prob": 0.5427,
-          "edge": 0.149,
+          "implied_prob": 0.5325,
+          "edge": 0.1592,
           "book": "draftkings"
         },
         {
@@ -1113,18 +1113,18 @@
       "home_name": "Predators",
       "away_name": "Red Wings",
       "start_time": "2026-12-27T00:00:00Z",
-      "best_edge": 0.0694,
+      "best_edge": 0.0781,
       "edges": [
         {
           "market": "Total 5.5",
           "side": "Over",
           "pick": "Over",
           "team": null,
-          "odds": -135,
-          "odds_decimal": 1.7407407407407407,
+          "odds": -130,
+          "odds_decimal": 1.7692307692307692,
           "model_prob": 0.6208,
-          "implied_prob": 0.5514,
-          "edge": 0.0694,
+          "implied_prob": 0.5427,
+          "edge": 0.0781,
           "book": "draftkings"
         }
       ],

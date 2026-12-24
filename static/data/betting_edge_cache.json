@@ -38204,9 +38204,9 @@
     },
     "2026-12-26": {
       "date": "2026-12-26",
-      "computed_at": "2026-12-24T01:54:53.704730+00:00",
+      "computed_at": "2026-12-24T08:52:04.152133+00:00",
       "source": "sharpapi",
-      "odds_fetched_at": "2026-12-24T01:54:09.867514+00:00",
+      "odds_fetched_at": "2026-12-24T08:51:11.629412+00:00",
       "warning": null,
       "no_games": false,
       "scanned": 11,
@@ -38307,6 +38307,52 @@
           ]
         },
         {
+          "home": "BOS",
+          "away": "NYI",
+          "home_name": "Bruins",
+          "away_name": "Islanders",
+          "start_time": "2026-12-27T00:00:00Z",
+          "best_edge": 0.1505,
+          "edges": [
+            {
+              "market": "Total 6.5",
+              "side": "Under",
+              "pick": "Under",
+              "team": null,
+              "odds": -125,
+              "odds_decimal": 1.8,
+              "model_prob": 0.683,
+              "implied_prob": 0.5325,
+              "edge": 0.1505,
+              "book": "draftkings"
+            },
+            {
+              "market": "Puck Line (1.5)",
+              "side": "NY Islanders",
+              "pick": "NY Islanders",
+              "team": "NYI",
+              "odds": -225,
+              "odds_decimal": 1.4444444444444444,
+              "model_prob": 0.743,
+              "implied_prob": 0.6636,
+              "edge": 0.0794,
+              "book": "draftkings"
+            },
+            {
+              "market": "Moneyline",
+              "side": "New York Islanders",
+              "pick": "New York Islanders",
+              "team": "NYI",
+              "odds": 105,
+              "odds_decimal": 2.05,
+              "model_prob": 0.536,
+              "implied_prob": 0.4675,
+              "edge": 0.0685,
+              "book": "draftkings"
+            }
+          ]
+        },
+        {
           "home": "CGY",
           "away": "VAN",
           "home_name": "Flames",
@@ -38377,12 +38423,12 @@
               "side": "Florida Panthers",
               "pick": "Florida Panthers",
               "team": "FLA",
-              "odds": -122,
-              "odds_decimal": 1.819672131147541,
+              "odds": -125,
+              "odds_decimal": 1.8,
               "model_prob": 0.554,
-              "implied_prob": 0.5261,
-              "edge": 0.0279,
-              "book": "fanduel"
+              "implied_prob": 0.5325,
+              "edge": 0.0215,
+              "book": "draftkings"
             },
             {
               "market": "Total 5.5",
@@ -38394,52 +38440,6 @@
               "model_prob": 0.539,
               "implied_prob": 0.5325,
               "edge": 0.0065,
-              "book": "draftkings"
-            }
-          ]
-        },
-        {
-          "home": "BOS",
-          "away": "NYI",
-          "home_name": "Bruins",
-          "away_name": "Islanders",
-          "start_time": "2026-12-27T00:00:00Z",
-          "best_edge": 0.1403,
-          "edges": [
-            {
-              "market": "Total 6.5",
-              "side": "Under",
-              "pick": "Under",
-              "team": null,
-              "odds": -130,
-              "odds_decimal": 1.7692307692307692,
-              "model_prob": 0.683,
-              "implied_prob": 0.5427,
-              "edge": 0.1403,
-              "book": "draftkings"
-            },
-            {
-              "market": "Puck Line (1.5)",
-              "side": "NY Islanders",
-              "pick": "NY Islanders",
-              "team": "NYI",
-              "odds": -225,
-              "odds_decimal": 1.4444444444444444,
-              "model_prob": 0.743,
-              "implied_prob": 0.6636,
-              "edge": 0.0794,
-              "book": "draftkings"
-            },
-            {
-              "market": "Moneyline",
-              "side": "New York Islanders",
-              "pick": "New York Islanders",
-              "team": "NYI",
-              "odds": 105,
-              "odds_decimal": 2.05,
-              "model_prob": 0.536,
-              "implied_prob": 0.4675,
-              "edge": 0.0685,
               "book": "draftkings"
             }
           ]
@@ -38629,6 +38629,52 @@
           ]
         },
         {
+          "home": "NSH",
+          "away": "DET",
+          "home_name": "Predators",
+          "away_name": "Red Wings",
+          "start_time": "2026-12-27T00:00:00Z",
+          "best_edge": 0.0533,
+          "edges": [
+            {
+              "market": "Total 5.5",
+              "side": "Over",
+              "pick": "Over",
+              "team": null,
+              "odds": -130,
+              "odds_decimal": 1.7692307692307692,
+              "model_prob": 0.596,
+              "implied_prob": 0.5427,
+              "edge": 0.0533,
+              "book": "draftkings"
+            },
+            {
+              "market": "Puck Line (1.5)",
+              "side": "DET Red Wings",
+              "pick": "DET Red Wings",
+              "team": "DET",
+              "odds": -198,
+              "odds_decimal": 1.5050505050505052,
+              "model_prob": 0.637,
+              "implied_prob": 0.6369,
+              "edge": 0.0001,
+              "book": "draftkings"
+            },
+            {
+              "market": "Moneyline",
+              "side": "Nashville Predators",
+              "pick": "Nashville Predators",
+              "team": "NSH",
+              "odds": -162,
+              "odds_decimal": 1.617283950617284,
+              "model_prob": 0.526,
+              "implied_prob": 0.5934,
+              "edge": -0.0674,
+              "book": "draftkings"
+            }
+          ]
+        },
+        {
           "home": "LAK",
           "away": "UTA",
           "home_name": "Kings",
@@ -38670,52 +38716,6 @@
               "model_prob": 0.355,
               "implied_prob": 0.3146,
               "edge": 0.0404,
-              "book": "draftkings"
-            }
-          ]
-        },
-        {
-          "home": "NSH",
-          "away": "DET",
-          "home_name": "Predators",
-          "away_name": "Red Wings",
-          "start_time": "2026-12-27T00:00:00Z",
-          "best_edge": 0.0446,
-          "edges": [
-            {
-              "market": "Total 5.5",
-              "side": "Over",
-              "pick": "Over",
-              "team": null,
-              "odds": -135,
-              "odds_decimal": 1.7407407407407407,
-              "model_prob": 0.596,
-              "implied_prob": 0.5514,
-              "edge": 0.0446,
-              "book": "draftkings"
-            },
-            {
-              "market": "Puck Line (1.5)",
-              "side": "DET Red Wings",
-              "pick": "DET Red Wings",
-              "team": "DET",
-              "odds": -198,
-              "odds_decimal": 1.5050505050505052,
-              "model_prob": 0.637,
-              "implied_prob": 0.6369,
-              "edge": 0.0001,
-              "book": "draftkings"
-            },
-            {
-              "market": "Moneyline",
-              "side": "Nashville Predators",
-              "pick": "Nashville Predators",
-              "team": "NSH",
-              "odds": -162,
-              "odds_decimal": 1.617283950617284,
-              "model_prob": 0.526,
-              "implied_prob": 0.5934,
-              "edge": -0.0674,
               "book": "draftkings"
             }
           ]
