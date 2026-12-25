@@ -2,7 +2,7 @@
   "season": 2026,
   "n_joined": 49732,
   "n_valid": 49732,
-  "correlation_ours_vs_mp": 0.5865601847206936,
+  "correlation_ours_vs_mp": 0.5865601847206938,
   "auc_ours": 0.704336153368641,
   "auc_mp": 0.7864574141740712,
   "brier_ours": 0.06705373450644417,
