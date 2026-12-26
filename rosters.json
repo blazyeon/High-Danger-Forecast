@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T09:02:47.586779+00:00",
+  "generated_at": "2026-12-26T01:48:11.793959+00:00",
   "teams": {
     "BOS": {
       "skaters": [
@@ -3592,6 +3592,12 @@
           "birthDate": "1996-12-09"
         },
         {
+          "name": "Noah Gregor",
+          "id": 8479393,
+          "position": "LW",
+          "birthDate": "1998-07-28"
+        },
+        {
           "name": "Alex Iafallo",
           "id": 8480113,
           "position": "LW",
@@ -3644,6 +3650,12 @@
           "id": 8480014,
           "position": "C",
           "birthDate": "1999-08-16"
+        },
+        {
+          "name": "Tyrel Bauer",
+          "id": 8482459,
+          "position": "D",
+          "birthDate": "2002-03-23"
         },
         {
           "name": "Dylan DeMelo",

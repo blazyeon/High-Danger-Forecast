@@ -38204,9 +38204,9 @@
     },
     "2026-12-26": {
       "date": "2026-12-26",
-      "computed_at": "2026-12-25T09:02:04.484981+00:00",
+      "computed_at": "2026-12-26T01:47:24.521244+00:00",
       "source": "sharpapi",
-      "odds_fetched_at": "2026-12-25T09:01:18.702432+00:00",
+      "odds_fetched_at": "2026-12-26T01:46:33.927335+00:00",
       "warning": null,
       "no_games": false,
       "scanned": 11,
@@ -38214,6 +38214,124 @@
       "with_edges": 11,
       "dropped": 0,
       "games": [
+        {
+          "home": "CGY",
+          "away": "VAN",
+          "home_name": "Flames",
+          "away_name": "Canucks",
+          "start_time": "2026-12-27T03:00:00Z",
+          "best_edge": 0.2039,
+          "edges": [
+            {
+              "market": "Total 5.0",
+              "side": "Under",
+              "pick": "Under",
+              "team": null,
+              "odds": 285,
+              "odds_decimal": 3.85,
+              "model_prob": 0.4515,
+              "implied_prob": 0.2476,
+              "edge": 0.2039,
+              "book": "fanduel"
+            },
+            {
+              "market": "Total 4.0",
+              "side": "Under",
+              "pick": "Under",
+              "team": null,
+              "odds": 570,
+              "odds_decimal": 6.7,
+              "model_prob": 0.3065,
+              "implied_prob": 0.1422,
+              "edge": 0.1643,
+              "book": "fanduel"
+            },
+            {
+              "market": "Total 6.5",
+              "side": "Under",
+              "pick": "Under",
+              "team": null,
+              "odds": -115,
+              "odds_decimal": 1.8695652173913042,
+              "model_prob": 0.658,
+              "implied_prob": 0.5108,
+              "edge": 0.1472,
+              "book": "fanduel"
+            },
+            {
+              "market": "Total 6.0",
+              "side": "Under",
+              "pick": "Under",
+              "team": null,
+              "odds": 114,
+              "odds_decimal": 2.1399999999999997,
+              "model_prob": 0.586,
+              "implied_prob": 0.4448,
+              "edge": 0.1412,
+              "book": "fanduel"
+            },
+            {
+              "market": "Total 3.0",
+              "side": "Under",
+              "pick": "Under",
+              "team": null,
+              "odds": 1800,
+              "odds_decimal": 19.0,
+              "model_prob": 0.171,
+              "implied_prob": 0.0506,
+              "edge": 0.1204,
+              "book": "fanduel"
+            },
+            {
+              "market": "Total 7.0",
+              "side": "Under",
+              "pick": "Under",
+              "team": null,
+              "odds": -205,
+              "odds_decimal": 1.4878048780487805,
+              "model_prob": 0.7145,
+              "implied_prob": 0.6396,
+              "edge": 0.0749,
+              "book": "fanduel"
+            },
+            {
+              "market": "Total 8.0",
+              "side": "Under",
+              "pick": "Under",
+              "team": null,
+              "odds": -420,
+              "odds_decimal": 1.2380952380952381,
+              "model_prob": 0.814,
+              "implied_prob": 0.7681,
+              "edge": 0.0459,
+              "book": "fanduel"
+            },
+            {
+              "market": "Puck Line (-1.5)",
+              "side": "Calgary Flames",
+              "pick": "Calgary Flames",
+              "team": "CGY",
+              "odds": 138,
+              "odds_decimal": 2.38,
+              "model_prob": 0.413,
+              "implied_prob": 0.4002,
+              "edge": 0.0128,
+              "book": "fanduel"
+            },
+            {
+              "market": "Moneyline",
+              "side": "Calgary Flames",
+              "pick": "Calgary Flames",
+              "team": "CGY",
+              "odds": -180,
+              "odds_decimal": 1.5555555555555556,
+              "model_prob": 0.582,
+              "implied_prob": 0.6164,
+              "edge": -0.0344,
+              "book": "draftkings"
+            }
+          ]
+        },
         {
           "home": "BOS",
           "away": "NYI",
@@ -38329,124 +38447,6 @@
               "implied_prob": 0.7931,
               "edge": 0.0534,
               "book": "fanduel"
-            }
-          ]
-        },
-        {
-          "home": "CGY",
-          "away": "VAN",
-          "home_name": "Flames",
-          "away_name": "Canucks",
-          "start_time": "2026-12-27T03:00:00Z",
-          "best_edge": 0.1942,
-          "edges": [
-            {
-              "market": "Total 5.0",
-              "side": "Under",
-              "pick": "Under",
-              "team": null,
-              "odds": 270,
-              "odds_decimal": 3.7,
-              "model_prob": 0.4515,
-              "implied_prob": 0.2573,
-              "edge": 0.1942,
-              "book": "fanduel"
-            },
-            {
-              "market": "Total 4.0",
-              "side": "Under",
-              "pick": "Under",
-              "team": null,
-              "odds": 570,
-              "odds_decimal": 6.7,
-              "model_prob": 0.3065,
-              "implied_prob": 0.1422,
-              "edge": 0.1643,
-              "book": "fanduel"
-            },
-            {
-              "market": "Total 6.5",
-              "side": "Under",
-              "pick": "Under",
-              "team": null,
-              "odds": -120,
-              "odds_decimal": 1.8333333333333335,
-              "model_prob": 0.658,
-              "implied_prob": 0.5193,
-              "edge": 0.1387,
-              "book": "fanduel"
-            },
-            {
-              "market": "Total 6.0",
-              "side": "Under",
-              "pick": "Under",
-              "team": null,
-              "odds": 108,
-              "odds_decimal": 2.08,
-              "model_prob": 0.586,
-              "implied_prob": 0.458,
-              "edge": 0.128,
-              "book": "fanduel"
-            },
-            {
-              "market": "Total 3.0",
-              "side": "Under",
-              "pick": "Under",
-              "team": null,
-              "odds": 1800,
-              "odds_decimal": 19.0,
-              "model_prob": 0.171,
-              "implied_prob": 0.0506,
-              "edge": 0.1204,
-              "book": "fanduel"
-            },
-            {
-              "market": "Total 7.0",
-              "side": "Under",
-              "pick": "Under",
-              "team": null,
-              "odds": -215,
-              "odds_decimal": 1.4651162790697674,
-              "model_prob": 0.7145,
-              "implied_prob": 0.6499,
-              "edge": 0.0646,
-              "book": "fanduel"
-            },
-            {
-              "market": "Total 8.0",
-              "side": "Under",
-              "pick": "Under",
-              "team": null,
-              "odds": -430,
-              "odds_decimal": 1.2325581395348837,
-              "model_prob": 0.814,
-              "implied_prob": 0.7731,
-              "edge": 0.0409,
-              "book": "fanduel"
-            },
-            {
-              "market": "Puck Line (-1.5)",
-              "side": "Calgary Flames",
-              "pick": "Calgary Flames",
-              "team": "CGY",
-              "odds": 136,
-              "odds_decimal": 2.3600000000000003,
-              "model_prob": 0.413,
-              "implied_prob": 0.4033,
-              "edge": 0.0097,
-              "book": "fanduel"
-            },
-            {
-              "market": "Moneyline",
-              "side": "Calgary Flames",
-              "pick": "Calgary Flames",
-              "team": "CGY",
-              "odds": -180,
-              "odds_decimal": 1.5555555555555556,
-              "model_prob": 0.582,
-              "implied_prob": 0.6164,
-              "edge": -0.0344,
-              "book": "draftkings"
             }
           ]
         },
@@ -39041,6 +39041,124 @@
           ]
         },
         {
+          "home": "MIN",
+          "away": "WPG",
+          "home_name": "Wild",
+          "away_name": "Jets",
+          "start_time": "2026-12-27T00:00:00Z",
+          "best_edge": 0.1154,
+          "edges": [
+            {
+              "market": "Total 7.0",
+              "side": "Over",
+              "pick": "Over",
+              "team": null,
+              "odds": 186,
+              "odds_decimal": 2.8600000000000003,
+              "model_prob": 0.448,
+              "implied_prob": 0.3326,
+              "edge": 0.1154,
+              "book": "fanduel"
+            },
+            {
+              "market": "Total 8.0",
+              "side": "Over",
+              "pick": "Over",
+              "team": null,
+              "odds": 360,
+              "odds_decimal": 4.6,
+              "model_prob": 0.318,
+              "implied_prob": 0.2069,
+              "edge": 0.1111,
+              "book": "fanduel"
+            },
+            {
+              "market": "Total 6.0",
+              "side": "Over",
+              "pick": "Over",
+              "team": null,
+              "odds": -120,
+              "odds_decimal": 1.8333333333333335,
+              "model_prob": 0.577,
+              "implied_prob": 0.5193,
+              "edge": 0.0577,
+              "book": "fanduel"
+            },
+            {
+              "market": "Total 6.5",
+              "side": "Over",
+              "pick": "Over",
+              "team": null,
+              "odds": 108,
+              "odds_decimal": 2.08,
+              "model_prob": 0.513,
+              "implied_prob": 0.458,
+              "edge": 0.055,
+              "book": "fanduel"
+            },
+            {
+              "market": "Puck Line (-1.5)",
+              "side": "Minnesota Wild",
+              "pick": "Minnesota Wild",
+              "team": "MIN",
+              "odds": 128,
+              "odds_decimal": 2.2800000000000002,
+              "model_prob": 0.463,
+              "implied_prob": 0.4173,
+              "edge": 0.0457,
+              "book": "fanduel"
+            },
+            {
+              "market": "Total 4.0",
+              "side": "Under",
+              "pick": "Under",
+              "team": null,
+              "odds": 570,
+              "odds_decimal": 6.7,
+              "model_prob": 0.178,
+              "implied_prob": 0.1422,
+              "edge": 0.0358,
+              "book": "fanduel"
+            },
+            {
+              "market": "Total 5.0",
+              "side": "Under",
+              "pick": "Under",
+              "team": null,
+              "odds": 250,
+              "odds_decimal": 3.5,
+              "model_prob": 0.303,
+              "implied_prob": 0.272,
+              "edge": 0.031,
+              "book": "fanduel"
+            },
+            {
+              "market": "Total 3.0",
+              "side": "Under",
+              "pick": "Under",
+              "team": null,
+              "odds": 1800,
+              "odds_decimal": 19.0,
+              "model_prob": 0.076,
+              "implied_prob": 0.0506,
+              "edge": 0.0254,
+              "book": "fanduel"
+            },
+            {
+              "market": "Moneyline",
+              "side": "Minnesota Wild",
+              "pick": "Minnesota Wild",
+              "team": "MIN",
+              "odds": -198,
+              "odds_decimal": 1.5050505050505052,
+              "model_prob": 0.586,
+              "implied_prob": 0.6369,
+              "edge": -0.0509,
+              "book": "draftkings"
+            }
+          ]
+        },
+        {
           "home": "NSH",
           "away": "DET",
           "home_name": "Predators",
@@ -39149,11 +39267,11 @@
               "side": "Nashville Predators",
               "pick": "Nashville Predators",
               "team": "NSH",
-              "odds": -155,
-              "odds_decimal": 1.6451612903225805,
+              "odds": -148,
+              "odds_decimal": 1.6756756756756757,
               "model_prob": 0.526,
-              "implied_prob": 0.583,
-              "edge": -0.057,
+              "implied_prob": 0.5721,
+              "edge": -0.0461,
               "book": "draftkings"
             }
           ]
@@ -39273,100 +39391,6 @@
               "implied_prob": 0.4764,
               "edge": 0.0176,
               "book": "fanduel"
-            }
-          ]
-        },
-        {
-          "home": "MIN",
-          "away": "WPG",
-          "home_name": "Wild",
-          "away_name": "Jets",
-          "start_time": "2026-12-27T00:00:00Z",
-          "best_edge": 0.0803,
-          "edges": [
-            {
-              "market": "Total 5.5",
-              "side": "Over",
-              "pick": "Over",
-              "team": null,
-              "odds": -155,
-              "odds_decimal": 1.6451612903225805,
-              "model_prob": 0.641,
-              "implied_prob": 0.5607,
-              "edge": 0.0803,
-              "book": "draftkings"
-            },
-            {
-              "market": "Total 9.5",
-              "side": "Over",
-              "pick": "Over",
-              "team": null,
-              "odds": 800,
-              "odds_decimal": 9.0,
-              "model_prob": 0.17,
-              "implied_prob": 0.1056,
-              "edge": 0.0644,
-              "book": "draftkings"
-            },
-            {
-              "market": "Total 6.5",
-              "side": "Over",
-              "pick": "Over",
-              "team": null,
-              "odds": 110,
-              "odds_decimal": 2.1,
-              "model_prob": 0.513,
-              "implied_prob": 0.4573,
-              "edge": 0.0557,
-              "book": "draftkings"
-            },
-            {
-              "market": "Total 3.5",
-              "side": "Over",
-              "pick": "Over",
-              "team": null,
-              "odds": -800,
-              "odds_decimal": 1.125,
-              "model_prob": 0.891,
-              "implied_prob": 0.8364,
-              "edge": 0.0546,
-              "book": "draftkings"
-            },
-            {
-              "market": "Puck Line (-1.5)",
-              "side": "Minnesota Wild",
-              "pick": "Minnesota Wild",
-              "team": "MIN",
-              "odds": 128,
-              "odds_decimal": 2.2800000000000002,
-              "model_prob": 0.463,
-              "implied_prob": 0.4173,
-              "edge": 0.0457,
-              "book": "fanduel"
-            },
-            {
-              "market": "Total 4.5",
-              "side": "Under",
-              "pick": "Under",
-              "team": null,
-              "odds": 280,
-              "odds_decimal": 3.8,
-              "model_prob": 0.247,
-              "implied_prob": 0.2453,
-              "edge": 0.0017,
-              "book": "draftkings"
-            },
-            {
-              "market": "Moneyline",
-              "side": "Minnesota Wild",
-              "pick": "Minnesota Wild",
-              "team": "MIN",
-              "odds": -198,
-              "odds_decimal": 1.5050505050505052,
-              "model_prob": 0.586,
-              "implied_prob": 0.6369,
-              "edge": -0.0509,
-              "book": "draftkings"
             }
           ]
         },
