@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T08:40:51.208252+00:00",
+  "generated_at": "2026-12-27T01:07:53.318830+00:00",
   "teams": {
     "BOS": {
       "skaters": [
@@ -160,6 +160,12 @@
           "id": 8480280,
           "position": "G",
           "birthDate": "1998-11-24"
+        },
+        {
+          "name": "Simon Zajicek",
+          "id": 8485538,
+          "position": "G",
+          "birthDate": "2001-06-25"
         }
       ]
     },
@@ -1612,6 +1618,12 @@
           "birthDate": "1993-07-28"
         },
         {
+          "name": "Ben Steeves",
+          "id": 8484834,
+          "position": "LW",
+          "birthDate": "2002-05-10"
+        },
+        {
           "name": "Declan Chisholm",
           "id": 8480990,
           "position": "D",
@@ -2044,6 +2056,12 @@
           "birthDate": "2005-04-27"
         },
         {
+          "name": "Alex Bump",
+          "id": 8483731,
+          "position": "LW",
+          "birthDate": "2003-11-20"
+        },
+        {
           "name": "Michael Bunting",
           "id": 8478047,
           "position": "LW",
@@ -2210,6 +2228,12 @@
           "id": 8480980,
           "position": "C",
           "birthDate": "1999-06-26"
+        },
+        {
+          "name": "David Gustafsson",
+          "id": 8481019,
+          "position": "C",
+          "birthDate": "2000-04-11"
         },
         {
           "name": "Ben Kindel",
@@ -4940,6 +4964,12 @@
           "id": 8478396,
           "position": "D",
           "birthDate": "1997-01-25"
+        },
+        {
+          "name": "Viliam Kmec",
+          "id": 8485138,
+          "position": "D",
+          "birthDate": "2004-01-02"
         },
         {
           "name": "Jeremy Lauzon",

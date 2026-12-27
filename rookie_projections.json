@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T08:40:51.211958+00:00",
+  "generated_at": "2026-12-27T01:07:53.322831+00:00",
   "players": {
     "marcdelgaizo": {
       "points_pg": 0.32,
@@ -12,6 +12,17 @@
       "name": "Marc Del Gaizo",
       "team": "NYR"
     },
+    "davidgustafsson": {
+      "points_pg": 0.2933,
+      "goals_pg": 0.0917,
+      "assists_pg": 0.2017,
+      "shots_pg": 1.0185,
+      "source_league": "AHL",
+      "source_season": 20252026,
+      "source_games": 48,
+      "name": "David Gustafsson",
+      "team": "PIT"
+    },
     "chasepietila": {
       "points_pg": 0.1729,
       "goals_pg": 0.0157,
@@ -22,6 +33,17 @@
       "source_games": 28,
       "name": "Chase Pietila",
       "team": "PIT"
+    },
+    "viliamkmec": {
+      "points_pg": 0.1083,
+      "goals_pg": 0.0271,
+      "assists_pg": 0.0812,
+      "shots_pg": 0.3009,
+      "source_league": "AHL",
+      "source_season": 20252026,
+      "source_games": 65,
+      "name": "Viliam Kmec",
+      "team": "VGK"
     }
   }
 }

@@ -32,13 +32,13 @@
   {
     "team": "BOS",
     "player": "Hampus Lindholm",
-    "status": "dtd",
+    "status": "ir",
     "injured": true
   },
   {
     "team": "BOS",
     "player": "Will Borgen",
-    "status": "dtd",
+    "status": "ir",
     "injured": true
   },
   {
@@ -126,6 +126,12 @@
     "injured": true
   },
   {
+    "team": "CBJ",
+    "player": "Dmitri Voronkov",
+    "status": "out",
+    "injured": true
+  },
+  {
     "team": "COL",
     "player": "Josh Manson",
     "status": "ir",
@@ -183,6 +189,12 @@
     "team": "DET",
     "player": "Mason Appleton",
     "status": "out",
+    "injured": true
+  },
+  {
+    "team": "DET",
+    "player": "Viktor Arvidsson",
+    "status": "dtd",
     "injured": true
   },
   {
@@ -249,6 +261,12 @@
     "team": "NJD",
     "player": "Brett Pesce",
     "status": "ir",
+    "injured": true
+  },
+  {
+    "team": "NJD",
+    "player": "Cody Glass",
+    "status": "dtd",
     "injured": true
   },
   {
@@ -421,12 +439,6 @@
   },
   {
     "team": "SJS",
-    "player": "Ivar Stenberg",
-    "status": "dtd",
-    "injured": true
-  },
-  {
-    "team": "SJS",
     "player": "Michael Misa",
     "status": "dtd",
     "injured": true
@@ -452,12 +464,6 @@
   {
     "team": "STL",
     "player": "Dillon Dube",
-    "status": "ir",
-    "injured": true
-  },
-  {
-    "team": "TBL",
-    "player": "Brandon Hagel",
     "status": "ir",
     "injured": true
   },
@@ -494,12 +500,6 @@
   {
     "team": "TOR",
     "player": "Max Domi",
-    "status": "ir",
-    "injured": true
-  },
-  {
-    "team": "TOR",
-    "player": "Chris Tanev",
     "status": "ir",
     "injured": true
   },
@@ -582,8 +582,20 @@
     "injured": true
   },
   {
+    "team": "WSH",
+    "player": "Jordan Kyrou",
+    "status": "dtd",
+    "injured": true
+  },
+  {
     "team": "WPG",
     "player": "Nick Bjugstad",
+    "status": "ir",
+    "injured": true
+  },
+  {
+    "team": "WPG",
+    "player": "Gabriel Vilardi",
     "status": "ir",
     "injured": true
   },
@@ -596,13 +608,7 @@
   {
     "team": "WPG",
     "player": "Nico Daws",
-    "status": "dtd",
-    "injured": true
-  },
-  {
-    "team": "WPG",
-    "player": "Elias Salomonsson",
-    "status": "dtd",
+    "status": "ir",
     "injured": true
   }
 ]
