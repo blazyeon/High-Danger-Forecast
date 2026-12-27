@@ -1,6 +1,6 @@
 {
   "source": "daily_faceoff",
-  "updated_at": "2026-12-27T00:36:35.779Z",
+  "updated_at": "2026-12-27T02:49:47.052Z",
   "teams": {
     "ANA": {
       "pp1": [
@@ -17,8 +17,8 @@
         "Stian Solberg",
         "Tristan Luneau"
       ],
-      "updated_at": "2026-12-26T19:07:23.683Z",
-      "source": "Zach Dooley"
+      "updated_at": "2026-12-27T02:49:47.052Z",
+      "source": "Zach Cavanagh"
     },
     "BOS": {
       "pp1": [
@@ -71,8 +71,8 @@
         "Jonathan Huberdeau",
         "Yegor Sharangovich"
       ],
-      "updated_at": "2026-12-26T18:28:35.668Z",
-      "source": "Pat Steinberg"
+      "updated_at": "2026-12-27T02:44:05.126Z",
+      "source": "Ryan Pike"
     },
     "CAR": {
       "pp1": [
@@ -197,8 +197,8 @@
         "Matthew Savoie",
         "Ryan Shea"
       ],
-      "updated_at": "2026-12-21T15:43:08.827Z",
-      "source": "Last Game (2026-12-20)"
+      "updated_at": "2026-12-27T01:51:16.974Z",
+      "source": "Bob Stauffer"
     },
     "FLA": {
       "pp1": [
@@ -227,14 +227,14 @@
         "Brandt Clarke"
       ],
       "pp2": [
-        "Corey Perry",
+        "Kevin Fiala",
         "Erik Haula",
         "Joel Armia",
         "Mats Zuccarello",
         "Erik Gustafsson"
       ],
-      "updated_at": "2026-12-23T18:49:10.999Z",
-      "source": "Last Game (2026-12-22)"
+      "updated_at": "2026-12-27T02:38:38.571Z",
+      "source": "Zach Dooley"
     },
     "MIN": {
       "pp1": [
@@ -413,7 +413,7 @@
         "Dmitry Orlov",
         "Tyler Toffoli"
       ],
-      "updated_at": "2026-12-26T19:20:41.123Z",
+      "updated_at": "2026-12-27T02:38:06.458Z",
       "source": "Max Miller"
     },
     "SEA": {
@@ -449,8 +449,8 @@
         "Justin Barron",
         "Logan Mailloux"
       ],
-      "updated_at": "2026-12-23T18:25:33.919Z",
-      "source": "Last Game (2026-12-22)"
+      "updated_at": "2026-12-27T01:51:57.714Z",
+      "source": "Lou Korac"
     },
     "TBL": {
       "pp1": [
@@ -503,8 +503,8 @@
         "Kailer Yamamoto",
         "Dmitri Simashev"
       ],
-      "updated_at": "2026-12-22T15:17:23.480Z",
-      "source": "Last Game (2026-12-21)"
+      "updated_at": "2026-12-27T02:37:07.567Z",
+      "source": "Utah Mammoth"
     },
     "VAN": {
       "pp1": [
@@ -521,7 +521,7 @@
         "Tom Willander",
         "Kirill Kudryavtsev"
       ],
-      "updated_at": "2026-12-26T18:37:24.727Z",
+      "updated_at": "2026-12-27T02:43:35.367Z",
       "source": "Thomas Drance"
     },
     "VGK": {
