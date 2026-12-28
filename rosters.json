@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T08:49:54.765720+00:00",
+  "generated_at": "2026-12-28T01:44:57.730199+00:00",
   "teams": {
     "BOS": {
       "skaters": [
@@ -650,6 +650,12 @@
           "id": 8483424,
           "position": "C",
           "birthDate": "2004-02-03"
+        },
+        {
+          "name": "Brett Berard",
+          "id": 8482132,
+          "position": "LW",
+          "birthDate": "2002-09-09"
         },
         {
           "name": "Zachary Bolduc",
@@ -2184,12 +2190,6 @@
       ],
       "goalies": [
         {
-          "name": "Aleksei Kolosov",
-          "id": 8482783,
-          "position": "G",
-          "birthDate": "2002-01-04"
-        },
-        {
           "name": "Dan Vladar",
           "id": 8478435,
           "position": "G",
@@ -2992,6 +2992,12 @@
           "id": 8479193,
           "position": "G",
           "birthDate": "1991-08-13"
+        },
+        {
+          "name": "Brandon Halverson",
+          "id": 8477990,
+          "position": "G",
+          "birthDate": "1996-03-29"
         },
         {
           "name": "Jake Oettinger",
@@ -4724,6 +4730,12 @@
           "id": 8478498,
           "position": "LW",
           "birthDate": "1996-10-17"
+        },
+        {
+          "name": "Trey Fix-Wolansky",
+          "id": 8480441,
+          "position": "RW",
+          "birthDate": "1999-05-26"
         },
         {
           "name": "Brendan Gallagher",
