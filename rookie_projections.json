@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T04:06:14.204724+00:00",
+  "generated_at": "2026-12-29T09:34:06.923942+00:00",
   "players": {
     "marcdelgaizo": {
       "points_pg": 0.32,
@@ -44,17 +44,6 @@
       "source_games": 30,
       "name": "Kirill Kirsanov",
       "team": "LAK"
-    },
-    "treyfixwolansky": {
-      "points_pg": 0.3667,
-      "goals_pg": 0.1173,
-      "assists_pg": 0.2493,
-      "shots_pg": 1.3037,
-      "source_league": "AHL",
-      "source_season": 20262027,
-      "source_games": 30,
-      "name": "Trey Fix-Wolansky",
-      "team": "VAN"
     },
     "akilthomas": {
       "points_pg": 0.3011,
