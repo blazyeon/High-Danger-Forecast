@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T09:51:11.387893+00:00",
+  "generated_at": "2026-12-29T04:06:14.201367+00:00",
   "teams": {
     "BOS": {
       "skaters": [
@@ -160,12 +160,6 @@
           "id": 8480280,
           "position": "G",
           "birthDate": "1998-11-24"
-        },
-        {
-          "name": "Simon Zajicek",
-          "id": 8485538,
-          "position": "G",
-          "birthDate": "2001-06-25"
         }
       ]
     },
@@ -1848,12 +1842,6 @@
       ],
       "goalies": [
         {
-          "name": "Joshua Kotai",
-          "id": 8486136,
-          "position": "G",
-          "birthDate": "2003-03-13"
-        },
-        {
           "name": "Ilya Sorokin",
           "id": 8478009,
           "position": "G",
@@ -1946,12 +1934,6 @@
           "id": 8484136,
           "position": "C",
           "birthDate": "2000-09-05"
-        },
-        {
-          "name": "Adam Sykora",
-          "id": 8483669,
-          "position": "LW",
-          "birthDate": "2004-09-07"
         },
         {
           "name": "Vladimir Tarasenko",
@@ -3058,6 +3040,12 @@
           "birthDate": "1997-04-26"
         },
         {
+          "name": "Rieger Lorenz",
+          "id": 8483478,
+          "position": "LW",
+          "birthDate": "2004-03-30"
+        },
+        {
           "name": "Michael McCarron",
           "id": 8477446,
           "position": "C",
@@ -3380,12 +3368,6 @@
           "id": 8480281,
           "position": "RW",
           "birthDate": "1999-06-25"
-        },
-        {
-          "name": "Nathan Walker",
-          "id": 8477573,
-          "position": "LW",
-          "birthDate": "1994-02-07"
         },
         {
           "name": "Justin Barron",
@@ -3900,6 +3882,12 @@
       ],
       "goalies": [
         {
+          "name": "Laurent Brossoit",
+          "id": 8476316,
+          "position": "G",
+          "birthDate": "1993-03-23"
+        },
+        {
           "name": "Lukas Dostal",
           "id": 8480843,
           "position": "G",
@@ -4364,6 +4352,12 @@
           "id": 8476979,
           "position": "D",
           "birthDate": "1992-03-14"
+        },
+        {
+          "name": "Kirill Kirsanov",
+          "id": 8482922,
+          "position": "D",
+          "birthDate": "2002-09-19"
         }
       ],
       "goalies": [
@@ -4396,12 +4390,6 @@
           "birthDate": "2006-06-13"
         },
         {
-          "name": "Igor Chernyshov",
-          "id": 8484994,
-          "position": "LW",
-          "birthDate": "2005-11-30"
-        },
-        {
           "name": "Ty Dellandrea",
           "id": 8480848,
           "position": "C",
@@ -4412,6 +4400,12 @@
           "id": 8478874,
           "position": "RW",
           "birthDate": "1996-10-03"
+        },
+        {
+          "name": "Patrick Giles",
+          "id": 8480825,
+          "position": "RW",
+          "birthDate": "2000-01-03"
         },
         {
           "name": "Barclay Goodrow",
@@ -4796,6 +4790,12 @@
           "id": 8482079,
           "position": "C",
           "birthDate": "2001-09-23"
+        },
+        {
+          "name": "Akil Thomas",
+          "id": 8480851,
+          "position": "C",
+          "birthDate": "2000-01-02"
         },
         {
           "name": "Chase Wouters",

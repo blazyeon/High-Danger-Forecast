@@ -1,5 +1,582 @@
 {
   "source": "daily_faceoff",
-  "updated_at": null,
-  "teams": {}
+  "updated_at": "2026-12-29T02:17:59.176Z",
+  "teams": {
+    "ANA": {
+      "pp1": [
+        "Beckett Sennecke",
+        "Leo Carlsson",
+        "Mikael Granlund",
+        "Jackson Lacombe",
+        "Cutter Gauthier"
+      ],
+      "pp2": [
+        "Alex Killorn",
+        "Ryan Poehling",
+        "Judd Caulfield",
+        "Stian Solberg",
+        "Tristan Luneau"
+      ],
+      "updated_at": "2026-12-28T20:21:23.324Z",
+      "source": "Derek Lee"
+    },
+    "BOS": {
+      "pp1": [
+        "JJ Peterka",
+        "Pavel Zacha",
+        "Morgan Geekie",
+        "David Pastrnak",
+        "Charlie McAvoy"
+      ],
+      "pp2": [
+        "Matthew Poitras",
+        "Fraser Minten",
+        "Casey Mittelstadt",
+        "Mason Lohrei",
+        "James Hagens"
+      ],
+      "updated_at": "2026-12-28T15:14:18.116Z",
+      "source": "Last Game (2026-12-27)"
+    },
+    "BUF": {
+      "pp1": [
+        "Zach Benson",
+        "Josh Doan",
+        "Jack Quinn",
+        "Tage Thompson",
+        "Rasmus Dahlin"
+      ],
+      "pp2": [
+        "Jason Polin",
+        "Konsta Helenius",
+        "Jiri Kulich",
+        "Owen Power",
+        "Olen Zellweger"
+      ],
+      "updated_at": "2026-12-28T23:40:26.971Z",
+      "source": "Rachel Lenzi"
+    },
+    "CGY": {
+      "pp1": [
+        "Matt Coronato",
+        "Morgan Frost",
+        "Joel Farabee",
+        "Matvei Gridin",
+        "Simon Nemec"
+      ],
+      "pp2": [
+        "Yegor Sharangovich",
+        "Ryan Strome",
+        "Aydar Suniev",
+        "Jonathan Huberdeau",
+        "Zayne Parekh"
+      ],
+      "updated_at": "2026-12-28T19:06:29.903Z",
+      "source": "Pat Steinberg"
+    },
+    "CAR": {
+      "pp1": [
+        "Andrei Svechnikov",
+        "Sebastian Aho",
+        "Jackson Blake",
+        "Seth Jarvis",
+        "Shayne Gostisbehere"
+      ],
+      "pp2": [
+        "Taylor Hall",
+        "Jordan Staal",
+        "Logan Stankoven",
+        "Nikolaj Ehlers",
+        "Alexander Nikishin"
+      ],
+      "updated_at": "2026-12-28T23:43:23.264Z",
+      "source": "Walt Ruff"
+    },
+    "CHI": {
+      "pp1": [
+        "Tyler Bertuzzi",
+        "Frank Nazar",
+        "Roman Kantserov",
+        "Sam Rinzel",
+        "Patrick Kane"
+      ],
+      "pp2": [
+        "Oliver Moore",
+        "Ryan Donato",
+        "Teuvo Teravainen",
+        "Wyatt Kaiser",
+        "Anton Frondell"
+      ],
+      "updated_at": "2026-12-28T17:54:42.627Z",
+      "source": "Ben Pope"
+    },
+    "CBJ": {
+      "pp1": [
+        "Matthew Knies",
+        "Luca Del Bel Belluz",
+        "Charlie Coyle",
+        "Zach Werenski",
+        "Kent Johnson"
+      ],
+      "pp2": [
+        "Valeri Nichushkin",
+        "Sean Monahan",
+        "Conor Garland",
+        "Ivan Provorov",
+        "Damon Severson"
+      ],
+      "updated_at": "2026-12-28T15:01:15.874Z",
+      "source": "Last Game (2026-12-27)"
+    },
+    "COL": {
+      "pp1": [
+        "Martin Necas",
+        "Nazem Kadri",
+        "Gabriel Landeskog",
+        "Nathan MacKinnon",
+        "Cale Makar"
+      ],
+      "pp2": [
+        "T.J. Hughes",
+        "Brock Nelson",
+        "Artturi Lehkonen",
+        "Devon Toews",
+        "Jaden Schwartz"
+      ],
+      "updated_at": "2026-12-28T19:55:06.550Z",
+      "source": "@HockeyMtnHighCO"
+    },
+    "DAL": {
+      "pp1": [
+        "Wyatt Johnston",
+        "Roope Hintz",
+        "Jamie Benn",
+        "Miro Heiskanen",
+        "Justin Hryckowian"
+      ],
+      "pp2": [
+        "Arttu Hyry",
+        "Sam Steel",
+        "David Perron",
+        "Thomas Harley",
+        "Kyle Capobianco"
+      ],
+      "updated_at": "2026-12-28T15:10:23.417Z",
+      "source": "Last Game (2026-12-27)"
+    },
+    "DET": {
+      "pp1": [
+        "Michael Brandsegg-Nyg\u00e5rd",
+        "Emmitt Finnie",
+        "Lucas Raymond",
+        "Alex DeBrincat",
+        "Moritz Seider"
+      ],
+      "pp2": [
+        "Kirby Dach",
+        "J.T. Compher",
+        "Nate Danielson",
+        "Justin Faulk",
+        "Marco Kasper"
+      ],
+      "updated_at": "2026-12-27T15:33:59.894Z",
+      "source": "Last Game (2026-12-26)"
+    },
+    "EDM": {
+      "pp1": [
+        "Justin Brazeau",
+        "Ryan Nugent-Hopkins",
+        "Leon Draisaitl",
+        "Connor McDavid",
+        "Evan Bouchard"
+      ],
+      "pp2": [
+        "Vasily Podkolzin",
+        "Colton Dach",
+        "Kasperi Kapanen",
+        "Matthew Savoie",
+        "Ryan Shea"
+      ],
+      "updated_at": "2026-12-28T15:00:21.699Z",
+      "source": "Last Game (2026-12-27)"
+    },
+    "FLA": {
+      "pp1": [
+        "Brady Tkachuk",
+        "Aleksander Barkov",
+        "Sam Reinhart",
+        "Seth Jones",
+        "Matthew Tkachuk"
+      ],
+      "pp2": [
+        "Sam Bennett",
+        "Anton Lundell",
+        "Brad Marchand",
+        "Aaron Ekblad",
+        "Carter Verhaeghe"
+      ],
+      "updated_at": "2026-12-28T23:42:30.530Z",
+      "source": "Jameson Olive"
+    },
+    "LAK": {
+      "pp1": [
+        "Quinton Byfield",
+        "Alex Laferriere",
+        "Adrian Kempe",
+        "Artemi Panarin",
+        "Brandt Clarke"
+      ],
+      "pp2": [
+        "Kevin Fiala",
+        "Erik Haula",
+        "Mats Zuccarello",
+        "Artemi Panarin",
+        "Erik Gustafsson"
+      ],
+      "updated_at": "2026-12-29T02:17:59.176Z",
+      "source": "Zach Dooley"
+    },
+    "MIN": {
+      "pp1": [
+        "Matt Boldy",
+        "Joel Eriksson Ek",
+        "Maxim Shabanov",
+        "Quinn Hughes",
+        "Kirill Kaprizov"
+      ],
+      "pp2": [
+        "Blake Coleman",
+        "Danila Yurov",
+        "Ryan Hartman",
+        "Brock Faber",
+        "Bobby Brink"
+      ],
+      "updated_at": "2026-12-28T18:40:26.910Z",
+      "source": "Michael Russo"
+    },
+    "MTL": {
+      "pp1": [
+        "Chris Kreider",
+        "Nick Suzuki",
+        "Zack Bolduc",
+        "Cole Caufield",
+        "Lane Hutson"
+      ],
+      "pp2": [
+        "Alex Newhook",
+        "Nick Suzuki",
+        "Alexandre Texier",
+        "Oliver Kapanen",
+        "Noah Dobson"
+      ],
+      "updated_at": "2026-12-28T15:11:59.532Z",
+      "source": "Last Game (2026-12-27)"
+    },
+    "NSH": {
+      "pp1": [
+        "Filip Forsberg",
+        "Ryan O'Reilly",
+        "Jonathan Marchessault",
+        "Steven Stamkos",
+        "Roman Josi"
+      ],
+      "pp2": [
+        "Ross Colton",
+        "Alex Kerfoot",
+        "Nils Hoglander",
+        "Shane Wright",
+        "Brady Skjei"
+      ],
+      "updated_at": "2026-12-28T20:13:31.403Z",
+      "source": "Nick Kieser"
+    },
+    "NJD": {
+      "pp1": [
+        "Jesper Bratt",
+        "Nico Hischier",
+        "Connor Brown",
+        "Jack Hughes",
+        "Luke Hughes"
+      ],
+      "pp2": [
+        "Anthony Mantha",
+        "Luke Evangelista",
+        "Timo Meier",
+        "Arseny Gritsyuk",
+        "Dougie Hamilton"
+      ],
+      "updated_at": "2026-12-28T15:15:23.335Z",
+      "source": "Last Game (2026-12-27)"
+    },
+    "NYI": {
+      "pp1": [
+        "Simon Holmstrom",
+        "Mathew Barzal",
+        "Ondrej Palat",
+        "Matias Maccelli",
+        "Matthew Schaefer"
+      ],
+      "pp2": [
+        "Victor Eklund",
+        "Brayden Schenn",
+        "Emil Heineman",
+        "Quinn Finley",
+        "Matthew Schaefer"
+      ],
+      "updated_at": "2026-12-28T15:17:22.948Z",
+      "source": "Last Game (2026-12-27)"
+    },
+    "NYR": {
+      "pp1": [
+        "Alexis Lafreni\u00e8re",
+        "J.T. Miller",
+        "Gabriel Perreault",
+        "Mika Zibanejad",
+        "Adam Fox"
+      ],
+      "pp2": [
+        "Will Cuylle",
+        "Ryan McLeod",
+        "Vladimir Tarasenko",
+        "Pavel Dorofeyev",
+        "Sean Durzi"
+      ],
+      "updated_at": "2026-12-28T18:39:38.932Z",
+      "source": "Vince Mercogliano"
+    },
+    "OTT": {
+      "pp1": [
+        "Ridly Greig",
+        "Tim St\u00fctzle",
+        "Drake Batherson",
+        "Andre Burakovsky",
+        "Jake Sanderson"
+      ],
+      "pp2": [
+        "Stephen Halliday",
+        "Shane Pinto",
+        "Claude Giroux",
+        "Dylan Cozens",
+        "Thomas Chabot"
+      ],
+      "updated_at": "2026-12-28T15:16:03.774Z",
+      "source": "Last Game (2026-12-27)"
+    },
+    "PHI": {
+      "pp1": [
+        "Tyson Foerster",
+        "Christian Dvorak",
+        "Travis Konecny",
+        "Trevor Zegras",
+        "Travis Sanheim"
+      ],
+      "pp2": [
+        "Denver Barkey",
+        "Noah Cates",
+        "Porter Martone",
+        "Matvei Michkov",
+        "Jamie Drysdale"
+      ],
+      "updated_at": "2026-12-28T14:58:47.253Z",
+      "source": "Last Game (2026-12-27)"
+    },
+    "PIT": {
+      "pp1": [
+        "Bryan Rust",
+        "Sidney Crosby",
+        "Tommy Novak",
+        "Erik Karlsson",
+        "Evgeni Malkin"
+      ],
+      "pp2": [
+        "Elmer Soderblom",
+        "Ben Kindel",
+        "Rutger McGroarty",
+        "Kris Letang",
+        "Ville Koivunen"
+      ],
+      "updated_at": "2026-12-28T16:43:38.970Z",
+      "source": "Pens Inside Scoop"
+    },
+    "SJS": {
+      "pp1": [
+        "Ivar Stenberg",
+        "Alexander Wennberg",
+        "Will Smith",
+        "Macklin Celebrini",
+        "Luca Cagnoni"
+      ],
+      "pp2": [
+        "Kiefer Sherwood",
+        "Adam Gaudette",
+        "Mason Marchment",
+        "Dmitry Orlov",
+        "Tyler Toffoli"
+      ],
+      "updated_at": "2026-12-28T23:49:13.214Z",
+      "source": "Sheng Peng"
+    },
+    "SEA": {
+      "pp1": [
+        "Jordan Eberle",
+        "Matty Beniers",
+        "Jared McCann",
+        "Chandler Stephenson",
+        "Vince Dunn"
+      ],
+      "pp2": [
+        "Bobby McMann",
+        "Matthew Wood",
+        "Kaapo Kakko",
+        "Mackie Samoskevich",
+        "Brandon Montour"
+      ],
+      "updated_at": "2026-12-28T19:08:05.913Z",
+      "source": "Sound of Hockey"
+    },
+    "STL": {
+      "pp1": [
+        "Jake Neighbours",
+        "Robert Thomas",
+        "Pavel Buchnevich",
+        "Jimmy Snuggerud",
+        "Philip Broberg"
+      ],
+      "pp2": [
+        "Dylan Holloway",
+        "Mason McTavish",
+        "Connor McMichael",
+        "Justin Barron",
+        "Logan Mailloux"
+      ],
+      "updated_at": "2026-12-28T19:10:20.180Z",
+      "source": "Lou Korac"
+    },
+    "TBL": {
+      "pp1": [
+        "Jake Guentzel",
+        "Anthony Cirelli",
+        "Nikita Kucherov",
+        "Brayden Point",
+        "John Carlson"
+      ],
+      "pp2": [
+        "Ilya Mikheyev",
+        "Dominic James",
+        "Gage Goncalves",
+        "Charle-Edouard D'Astous",
+        "Victor Hedman"
+      ],
+      "updated_at": "2026-12-28T23:44:58.379Z",
+      "source": "Benjamin Pierce"
+    },
+    "TOR": {
+      "pp1": [
+        "Kirill Marchenko",
+        "William Nylander",
+        "Gavin McKenna",
+        "Darren Raddysh",
+        "Auston Matthews"
+      ],
+      "pp2": [
+        "Nick Paul",
+        "John Tavares",
+        "Easton Cowan",
+        "Jack Roslovic",
+        "Morgan Rielly"
+      ],
+      "updated_at": "2026-12-27T15:26:01.466Z",
+      "source": "Last Game (2026-12-26)"
+    },
+    "UTA": {
+      "pp1": [
+        "Dylan Guenther",
+        "Logan Cooley",
+        "Nick Schmaltz",
+        "Mikhail Sergachev",
+        "Clayton Keller"
+      ],
+      "pp2": [
+        "Anders Lee",
+        "Vincent Trocheck",
+        "Lawson Crouse",
+        "Kailer Yamamoto",
+        "Dmitri Simashev"
+      ],
+      "updated_at": "2026-12-28T19:09:36.974Z",
+      "source": "Brogan Houston"
+    },
+    "VAN": {
+      "pp1": [
+        "Jonathan Lekkerimaki",
+        "Marco Rossi",
+        "Brock Boeser",
+        "Filip Hronek",
+        "Liam Ohgren"
+      ],
+      "pp2": [
+        "Paul Cotter",
+        "Linus Karlsson",
+        "Drew O'Connor",
+        "Tom Willander",
+        "Kirill Kudryavtsev"
+      ],
+      "updated_at": "2026-12-29T02:16:03.401Z",
+      "source": "Ben Kuzma"
+    },
+    "VGK": {
+      "pp1": [
+        "Mark Stone",
+        "Tomas Hertl",
+        "Trevor Connelly",
+        "Jack Eichel",
+        "Mitch Marner"
+      ],
+      "pp2": [
+        "Ivan Barbashev",
+        "William Karlsson",
+        "Braeden Bowman",
+        "Noah Hanifin",
+        "Shea Theodore"
+      ],
+      "updated_at": "2026-12-28T19:00:07.600Z",
+      "source": "@SinBinVegas"
+    },
+    "WSH": {
+      "pp1": [
+        "Ilya Protas",
+        "Pierre-Luc Dubois",
+        "Alex Tuch",
+        "Ryan Leonard",
+        "Cole Hutson"
+      ],
+      "pp2": [
+        "Tom Wilson",
+        "Dylan Strome",
+        "Jakob Chychrun",
+        "Alex Ovechkin",
+        "Rasmus Sandin"
+      ],
+      "updated_at": "2026-12-28T23:35:49.637Z",
+      "source": "Sammi Silber"
+    },
+    "WPG": {
+      "pp1": [
+        "Viggo Bj\u00f6rck",
+        "Mark Scheifele",
+        "Cole Perfetti",
+        "Josh Morrissey",
+        "Kyle Connor"
+      ],
+      "pp2": [
+        "Isak Rosen",
+        "Dawson Mercer",
+        "Alex Iafallo",
+        "Neal Pionk",
+        "Vladislav Namestnikov"
+      ],
+      "updated_at": "2026-12-28T23:46:30.427Z",
+      "source": "Connor Hrabchak"
+    }
+  }
 }
