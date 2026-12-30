@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T09:34:06.920832+00:00",
+  "generated_at": "2026-12-30T02:17:30.898537+00:00",
   "teams": {
     "BOS": {
       "skaters": [
@@ -388,6 +388,12 @@
           "birthDate": "2005-06-27"
         },
         {
+          "name": "Dylan James",
+          "id": 8483459,
+          "position": "LW",
+          "birthDate": "2003-10-12"
+        },
+        {
           "name": "Marco Kasper",
           "id": 8483464,
           "position": "C",
@@ -724,6 +730,12 @@
           "birthDate": "1999-09-13"
         },
         {
+          "name": "Florian Xhekaj",
+          "id": 8484403,
+          "position": "LW",
+          "birthDate": "2004-06-27"
+        },
+        {
           "name": "Alexandre Carrier",
           "id": 8478851,
           "position": "D",
@@ -734,6 +746,12 @@
           "id": 8480865,
           "position": "D",
           "birthDate": "2000-01-07"
+        },
+        {
+          "name": "Adam Engstrom",
+          "id": 8483686,
+          "position": "D",
+          "birthDate": "2003-11-17"
         },
         {
           "name": "Kaiden Guhle",
@@ -934,6 +952,12 @@
     "TBL": {
       "skaters": [
         {
+          "name": "Nick Abruzzese",
+          "id": 8481720,
+          "position": "C",
+          "birthDate": "1999-06-04"
+        },
+        {
           "name": "Anthony Cirelli",
           "id": 8478519,
           "position": "C",
@@ -982,6 +1006,12 @@
           "birthDate": "1999-03-09"
         },
         {
+          "name": "Dominic James",
+          "id": 8483752,
+          "position": "C",
+          "birthDate": "2002-07-03"
+        },
+        {
           "name": "Nikita Kucherov",
           "id": 8476453,
           "position": "RW",
@@ -1004,6 +1034,12 @@
           "id": 8484770,
           "position": "RW",
           "birthDate": "2006-03-30"
+        },
+        {
+          "name": "Jakob Pelletier",
+          "id": 8481592,
+          "position": "LW",
+          "birthDate": "2001-03-07"
         },
         {
           "name": "Brayden Point",
@@ -2212,12 +2248,6 @@
           "birthDate": "1999-06-26"
         },
         {
-          "name": "David Gustafsson",
-          "id": 8481019,
-          "position": "C",
-          "birthDate": "2000-04-11"
-        },
-        {
           "name": "Ben Kindel",
           "id": 8485414,
           "position": "C",
@@ -2324,12 +2354,6 @@
           "id": 8471724,
           "position": "D",
           "birthDate": "1987-04-24"
-        },
-        {
-          "name": "Chase Pietila",
-          "id": 8485019,
-          "position": "D",
-          "birthDate": "2004-03-03"
         },
         {
           "name": "Spencer Stastney",
@@ -3040,12 +3064,6 @@
           "birthDate": "1997-04-26"
         },
         {
-          "name": "Rieger Lorenz",
-          "id": 8483478,
-          "position": "LW",
-          "birthDate": "2004-03-30"
-        },
-        {
           "name": "Michael McCarron",
           "id": 8477446,
           "position": "C",
@@ -3194,6 +3212,12 @@
           "id": 8475799,
           "position": "RW",
           "birthDate": "1992-09-08"
+        },
+        {
+          "name": "Cole O'Hara",
+          "id": 8483696,
+          "position": "RW",
+          "birthDate": "2002-06-20"
         },
         {
           "name": "Ryan O'Reilly",
@@ -3726,12 +3750,6 @@
           "birthDate": "2000-12-22"
         },
         {
-          "name": "Domenic DiVincentiis",
-          "id": 8483711,
-          "position": "G",
-          "birthDate": "2004-03-04"
-        },
-        {
           "name": "Stuart Skinner",
           "id": 8479973,
           "position": "G",
@@ -3950,12 +3968,6 @@
           "id": 8483609,
           "position": "RW",
           "birthDate": "2000-09-14"
-        },
-        {
-          "name": "Brennan Othmann",
-          "id": 8482747,
-          "position": "LW",
-          "birthDate": "2003-01-05"
         },
         {
           "name": "Martin Pospisil",

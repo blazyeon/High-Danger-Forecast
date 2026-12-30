@@ -96,18 +96,6 @@
     "injured": true
   },
   {
-    "team": "CGY",
-    "player": "Brennan Othmann",
-    "status": "dtd",
-    "injured": true
-  },
-  {
-    "team": "CGY",
-    "player": "Zayne Parekh",
-    "status": "dtd",
-    "injured": true
-  },
-  {
     "team": "CHI",
     "player": "Bowen Byram",
     "status": "ir",
@@ -126,21 +114,9 @@
     "injured": true
   },
   {
-    "team": "CHI",
-    "player": "Teuvo Teravainen",
-    "status": "dtd",
-    "injured": true
-  },
-  {
     "team": "CBJ",
     "player": "Mathieu Olivier",
     "status": "ir",
-    "injured": true
-  },
-  {
-    "team": "CBJ",
-    "player": "Adam Fantilli",
-    "status": "dtd",
     "injured": true
   },
   {
@@ -151,19 +127,7 @@
   },
   {
     "team": "COL",
-    "player": "Josh Manson",
-    "status": "ir",
-    "injured": true
-  },
-  {
-    "team": "COL",
     "player": "Mackenzie Blackwood",
-    "status": "out",
-    "injured": true
-  },
-  {
-    "team": "COL",
-    "player": "Logan O&#x27;Connor",
     "status": "out",
     "injured": true
   },
@@ -201,12 +165,6 @@
     "team": "DAL",
     "player": "Casey DeSmith",
     "status": "out",
-    "injured": true
-  },
-  {
-    "team": "DET",
-    "player": "Ben Chiarot",
-    "status": "dtd",
     "injured": true
   },
   {
@@ -294,9 +252,21 @@
     "injured": true
   },
   {
+    "team": "MTL",
+    "player": "Kaiden Guhle",
+    "status": "out",
+    "injured": true
+  },
+  {
     "team": "NSH",
     "player": "Mavrik Bourque",
     "status": "out",
+    "injured": true
+  },
+  {
+    "team": "NSH",
+    "player": "Ross Colton",
+    "status": "dtd",
     "injured": true
   },
   {
@@ -313,7 +283,7 @@
   },
   {
     "team": "NJD",
-    "player": "Cody Glass",
+    "player": "Luke Hughes",
     "status": "dtd",
     "injured": true
   },
@@ -439,26 +409,8 @@
   },
   {
     "team": "PIT",
-    "player": "Connor Dewar",
-    "status": "dtd",
-    "injured": true
-  },
-  {
-    "team": "PIT",
-    "player": "Trevor van Riemsdyk",
-    "status": "dtd",
-    "injured": true
-  },
-  {
-    "team": "PIT",
-    "player": "Evgeni Malkin",
-    "status": "dtd",
-    "injured": true
-  },
-  {
-    "team": "PIT",
     "player": "Samuel Girard",
-    "status": "dtd",
+    "status": "out",
     "injured": true
   },
   {
@@ -536,6 +488,18 @@
   {
     "team": "TBL",
     "player": "Brandon Hagel",
+    "status": "dtd",
+    "injured": true
+  },
+  {
+    "team": "TBL",
+    "player": "Jake Guentzel",
+    "status": "dtd",
+    "injured": true
+  },
+  {
+    "team": "TBL",
+    "player": "Charle-Edouard D&#x27;Astous",
     "status": "dtd",
     "injured": true
   },

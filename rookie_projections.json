@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-29T09:34:06.923942+00:00",
+  "generated_at": "2026-12-30T02:17:30.903026+00:00",
   "players": {
+    "dylanjames": {
+      "points_pg": 0.328,
+      "goals_pg": 0.2152,
+      "assists_pg": 0.1128,
+      "shots_pg": 2.3917,
+      "source_league": "NCAA",
+      "source_season": 20252026,
+      "source_games": 40,
+      "name": "Dylan James",
+      "team": "DET"
+    },
     "marcdelgaizo": {
       "points_pg": 0.32,
       "goals_pg": 0.1,
@@ -11,28 +22,6 @@
       "source_games": 22,
       "name": "Marc Del Gaizo",
       "team": "NYR"
-    },
-    "davidgustafsson": {
-      "points_pg": 0.2933,
-      "goals_pg": 0.0917,
-      "assists_pg": 0.2017,
-      "shots_pg": 1.0185,
-      "source_league": "AHL",
-      "source_season": 20252026,
-      "source_games": 48,
-      "name": "David Gustafsson",
-      "team": "PIT"
-    },
-    "chasepietila": {
-      "points_pg": 0.1729,
-      "goals_pg": 0.0157,
-      "assists_pg": 0.1571,
-      "shots_pg": 0.1746,
-      "source_league": "AHL",
-      "source_season": 20262027,
-      "source_games": 28,
-      "name": "Chase Pietila",
-      "team": "PIT"
     },
     "kirillkirsanov": {
       "points_pg": 0.264,
