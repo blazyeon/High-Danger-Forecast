@@ -1,17 +1,6 @@
 {
-  "generated_at": "2026-12-30T02:17:30.903026+00:00",
+  "generated_at": "2026-12-30T09:21:39.488635+00:00",
   "players": {
-    "dylanjames": {
-      "points_pg": 0.328,
-      "goals_pg": 0.2152,
-      "assists_pg": 0.1128,
-      "shots_pg": 2.3917,
-      "source_league": "NCAA",
-      "source_season": 20252026,
-      "source_games": 40,
-      "name": "Dylan James",
-      "team": "DET"
-    },
     "marcdelgaizo": {
       "points_pg": 0.32,
       "goals_pg": 0.1,
