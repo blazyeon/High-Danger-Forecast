@@ -43117,9 +43117,9 @@
     },
     "2026-12-31": {
       "date": "2026-12-31",
-      "computed_at": "2026-12-31T02:01:30.722680+00:00",
+      "computed_at": "2026-12-31T09:25:17.361780+00:00",
       "source": "sharpapi",
-      "odds_fetched_at": "2026-12-31T02:01:00.674328+00:00",
+      "odds_fetched_at": "2026-12-31T09:24:50.394637+00:00",
       "warning": null,
       "no_games": false,
       "scanned": 8,
@@ -43133,18 +43133,18 @@
           "home_name": "Stars",
           "away_name": "Rangers",
           "start_time": "2027-01-01T02:00:00Z",
-          "best_edge": 0.1564,
+          "best_edge": 0.1619,
           "edges": [
             {
               "market": "Total 5.0",
               "side": "Under",
               "pick": "Under",
               "team": null,
-              "odds": 184,
-              "odds_decimal": 2.84,
-              "model_prob": 0.492,
-              "implied_prob": 0.3356,
-              "edge": 0.1564,
+              "odds": 186,
+              "odds_decimal": 2.8600000000000003,
+              "model_prob": 0.4945,
+              "implied_prob": 0.3326,
+              "edge": 0.1619,
               "book": "fanduel"
             },
             {
@@ -43152,11 +43152,11 @@
               "side": "Under",
               "pick": "Under",
               "team": null,
-              "odds": 410,
-              "odds_decimal": 5.1,
-              "model_prob": 0.336,
-              "implied_prob": 0.1865,
-              "edge": 0.1495,
+              "odds": 390,
+              "odds_decimal": 4.9,
+              "model_prob": 0.326,
+              "implied_prob": 0.1943,
+              "edge": 0.1317,
               "book": "fanduel"
             },
             {
@@ -43166,9 +43166,9 @@
               "team": null,
               "odds": 1300,
               "odds_decimal": 14.0,
-              "model_prob": 0.182,
+              "model_prob": 0.177,
               "implied_prob": 0.068,
-              "edge": 0.114,
+              "edge": 0.109,
               "book": "fanduel"
             },
             {
@@ -43176,11 +43176,11 @@
               "side": "Under",
               "pick": "Under",
               "team": null,
-              "odds": -138,
-              "odds_decimal": 1.7246376811594204,
-              "model_prob": 0.627,
-              "implied_prob": 0.5514,
-              "edge": 0.0756,
+              "odds": -134,
+              "odds_decimal": 1.7462686567164178,
+              "model_prob": 0.6355,
+              "implied_prob": 0.546,
+              "edge": 0.0895,
               "book": "fanduel"
             },
             {
@@ -43188,11 +43188,11 @@
               "side": "Under",
               "pick": "Under",
               "team": null,
-              "odds": -105,
-              "odds_decimal": 1.9523809523809523,
-              "model_prob": 0.553,
-              "implied_prob": 0.4892,
-              "edge": 0.0638,
+              "odds": -104,
+              "odds_decimal": 1.9615384615384617,
+              "model_prob": 0.569,
+              "implied_prob": 0.485,
+              "edge": 0.084,
               "book": "fanduel"
             },
             {
@@ -43200,11 +43200,11 @@
               "side": "New York Rangers",
               "pick": "New York Rangers",
               "team": "NYR",
-              "odds": -205,
-              "odds_decimal": 1.4878048780487805,
-              "model_prob": 0.695,
-              "implied_prob": 0.6396,
-              "edge": 0.0554,
+              "odds": -210,
+              "odds_decimal": 1.4761904761904763,
+              "model_prob": 0.71,
+              "implied_prob": 0.6448,
+              "edge": 0.0652,
               "book": "fanduel"
             },
             {
@@ -43212,23 +43212,23 @@
               "side": "Under",
               "pick": "Under",
               "team": null,
-              "odds": -325,
-              "odds_decimal": 1.3076923076923077,
-              "model_prob": 0.749,
-              "implied_prob": 0.728,
-              "edge": 0.021,
+              "odds": -340,
+              "odds_decimal": 1.2941176470588236,
+              "model_prob": 0.7485,
+              "implied_prob": 0.7356,
+              "edge": 0.0129,
               "book": "fanduel"
             },
             {
               "market": "Total 8.0",
-              "side": "Under",
-              "pick": "Under",
+              "side": "Over",
+              "pick": "Over",
               "team": null,
-              "odds": -700,
-              "odds_decimal": 1.1428571428571428,
-              "model_prob": 0.8365,
-              "implied_prob": 0.833,
-              "edge": 0.0035,
+              "odds": 490,
+              "odds_decimal": 5.9,
+              "model_prob": 0.1625,
+              "implied_prob": 0.1611,
+              "edge": 0.0014,
               "book": "fanduel"
             },
             {
@@ -43238,9 +43238,9 @@
               "team": "DAL",
               "odds": -162,
               "odds_decimal": 1.617283950617284,
-              "model_prob": 0.514,
+              "model_prob": 0.517,
               "implied_prob": 0.5934,
-              "edge": -0.0794,
+              "edge": -0.0764,
               "book": "draftkings"
             }
           ]
@@ -43482,23 +43482,23 @@
           ]
         },
         {
-          "home": "TBL",
-          "away": "MTL",
-          "home_name": "Lightning",
-          "away_name": "Canadiens",
+          "home": "DET",
+          "away": "CAR",
+          "home_name": "Red Wings",
+          "away_name": "Hurricanes",
           "start_time": "2026-12-31T19:00:00Z",
-          "best_edge": 0.1209,
+          "best_edge": 0.1275,
           "edges": [
             {
-              "market": "Total 3.0",
+              "market": "Total 5.0",
               "side": "Under",
               "pick": "Under",
               "team": null,
-              "odds": 1260,
-              "odds_decimal": 13.6,
-              "model_prob": 0.191,
-              "implied_prob": 0.0701,
-              "edge": 0.1209,
+              "odds": 280,
+              "odds_decimal": 3.8,
+              "model_prob": 0.378,
+              "implied_prob": 0.2505,
+              "edge": 0.1275,
               "book": "fanduel"
             },
             {
@@ -43506,35 +43506,23 @@
               "side": "Under",
               "pick": "Under",
               "team": null,
-              "odds": 350,
-              "odds_decimal": 4.5,
-              "model_prob": 0.33,
-              "implied_prob": 0.2117,
-              "edge": 0.1183,
+              "odds": 610,
+              "odds_decimal": 7.1,
+              "model_prob": 0.235,
+              "implied_prob": 0.1347,
+              "edge": 0.1003,
               "book": "fanduel"
             },
             {
-              "market": "Total 5.0",
+              "market": "Total 3.0",
               "side": "Under",
               "pick": "Under",
               "team": null,
-              "odds": 152,
-              "odds_decimal": 2.52,
-              "model_prob": 0.481,
-              "implied_prob": 0.3781,
-              "edge": 0.1029,
-              "book": "fanduel"
-            },
-            {
-              "market": "Puck Line (1.5)",
-              "side": "Montreal Canadiens",
-              "pick": "Montreal Canadiens",
-              "team": "MTL",
-              "odds": -265,
-              "odds_decimal": 1.3773584905660377,
-              "model_prob": 0.722,
-              "implied_prob": 0.6889,
-              "edge": 0.0331,
+              "odds": 1800,
+              "odds_decimal": 19.0,
+              "model_prob": 0.122,
+              "implied_prob": 0.0506,
+              "edge": 0.0714,
               "book": "fanduel"
             },
             {
@@ -43542,11 +43530,35 @@
               "side": "Over",
               "pick": "Over",
               "team": null,
-              "odds": 610,
-              "odds_decimal": 7.1,
-              "model_prob": 0.167,
-              "implied_prob": 0.1341,
-              "edge": 0.0329,
+              "odds": 340,
+              "odds_decimal": 4.4,
+              "model_prob": 0.285,
+              "implied_prob": 0.2161,
+              "edge": 0.0689,
+              "book": "fanduel"
+            },
+            {
+              "market": "Total 6.0",
+              "side": "Under",
+              "pick": "Under",
+              "team": null,
+              "odds": 112,
+              "odds_decimal": 2.12,
+              "model_prob": 0.515,
+              "implied_prob": 0.4486,
+              "edge": 0.0664,
+              "book": "fanduel"
+            },
+            {
+              "market": "Total 6.5",
+              "side": "Under",
+              "pick": "Under",
+              "team": null,
+              "odds": -120,
+              "odds_decimal": 1.8333333333333335,
+              "model_prob": 0.58,
+              "implied_prob": 0.5193,
+              "edge": 0.0607,
               "book": "fanduel"
             },
             {
@@ -43554,23 +43566,93 @@
               "side": "Over",
               "pick": "Over",
               "team": null,
-              "odds": 310,
-              "odds_decimal": 4.1,
-              "model_prob": 0.2605,
-              "implied_prob": 0.2319,
-              "edge": 0.0286,
+              "odds": 172,
+              "odds_decimal": 2.7199999999999998,
+              "model_prob": 0.3775,
+              "implied_prob": 0.3501,
+              "edge": 0.0274,
+              "book": "fanduel"
+            },
+            {
+              "market": "Puck Line (-1.5)",
+              "side": "Carolina Hurricanes",
+              "pick": "Carolina Hurricanes",
+              "team": "CAR",
+              "odds": -106,
+              "odds_decimal": 1.9433962264150944,
+              "model_prob": 0.503,
+              "implied_prob": 0.4913,
+              "edge": 0.0117,
               "book": "fanduel"
             },
             {
               "market": "Moneyline",
-              "side": "Montreal Canadiens",
-              "pick": "Montreal Canadiens",
-              "team": "MTL",
-              "odds": 102,
-              "odds_decimal": 2.02,
-              "model_prob": 0.502,
-              "implied_prob": 0.4739,
-              "edge": 0.0281,
+              "side": "Carolina Hurricanes",
+              "pick": "Carolina Hurricanes",
+              "team": "CAR",
+              "odds": -278,
+              "odds_decimal": 1.3597122302158273,
+              "model_prob": 0.697,
+              "implied_prob": 0.705,
+              "edge": -0.008,
+              "book": "draftkings"
+            }
+          ]
+        },
+        {
+          "home": "TBL",
+          "away": "MTL",
+          "home_name": "Lightning",
+          "away_name": "Canadiens",
+          "start_time": "2026-12-31T19:00:00Z",
+          "best_edge": 0.1177,
+          "edges": [
+            {
+              "market": "Total 3.0",
+              "side": "Under",
+              "pick": "Under",
+              "team": null,
+              "odds": 1200,
+              "odds_decimal": 13.0,
+              "model_prob": 0.191,
+              "implied_prob": 0.0733,
+              "edge": 0.1177,
+              "book": "fanduel"
+            },
+            {
+              "market": "Total 4.0",
+              "side": "Under",
+              "pick": "Under",
+              "team": null,
+              "odds": 310,
+              "odds_decimal": 4.1,
+              "model_prob": 0.33,
+              "implied_prob": 0.2319,
+              "edge": 0.0981,
+              "book": "fanduel"
+            },
+            {
+              "market": "Total 5.0",
+              "side": "Under",
+              "pick": "Under",
+              "team": null,
+              "odds": 148,
+              "odds_decimal": 2.48,
+              "model_prob": 0.4815,
+              "implied_prob": 0.3836,
+              "edge": 0.0979,
+              "book": "fanduel"
+            },
+            {
+              "market": "Total 8.0",
+              "side": "Over",
+              "pick": "Over",
+              "team": null,
+              "odds": 590,
+              "odds_decimal": 6.9,
+              "model_prob": 0.167,
+              "implied_prob": 0.1381,
+              "edge": 0.0289,
               "book": "fanduel"
             },
             {
@@ -43580,9 +43662,21 @@
               "team": null,
               "odds": -164,
               "odds_decimal": 1.6097560975609757,
-              "model_prob": 0.62,
+              "model_prob": 0.621,
               "implied_prob": 0.5924,
-              "edge": 0.0276,
+              "edge": 0.0286,
+              "book": "fanduel"
+            },
+            {
+              "market": "Total 7.0",
+              "side": "Over",
+              "pick": "Over",
+              "team": null,
+              "odds": 310,
+              "odds_decimal": 4.1,
+              "model_prob": 0.26,
+              "implied_prob": 0.2319,
+              "edge": 0.0281,
               "book": "fanduel"
             },
             {
@@ -43592,9 +43686,33 @@
               "team": null,
               "odds": -122,
               "odds_decimal": 1.819672131147541,
-              "model_prob": 0.549,
+              "model_prob": 0.55,
               "implied_prob": 0.5236,
-              "edge": 0.0254,
+              "edge": 0.0264,
+              "book": "fanduel"
+            },
+            {
+              "market": "Puck Line (-1.5)",
+              "side": "Montreal Canadiens",
+              "pick": "Montreal Canadiens",
+              "team": "MTL",
+              "odds": 205,
+              "odds_decimal": 3.05,
+              "model_prob": 0.316,
+              "implied_prob": 0.3122,
+              "edge": 0.0038,
+              "book": "fanduel"
+            },
+            {
+              "market": "Moneyline",
+              "side": "Montreal Canadiens",
+              "pick": "Montreal Canadiens",
+              "team": "MTL",
+              "odds": -111,
+              "odds_decimal": 1.900900900900901,
+              "model_prob": 0.502,
+              "implied_prob": 0.5033,
+              "edge": -0.0013,
               "book": "fanduel"
             }
           ]
@@ -43605,7 +43723,7 @@
           "home_name": "Blue Jackets",
           "away_name": "Capitals",
           "start_time": "2026-12-31T19:00:00Z",
-          "best_edge": 0.1206,
+          "best_edge": 0.1131,
           "edges": [
             {
               "market": "Total 5.0",
@@ -43614,57 +43732,9 @@
               "team": null,
               "odds": 320,
               "odds_decimal": 4.2,
-              "model_prob": 0.3475,
+              "model_prob": 0.34,
               "implied_prob": 0.2269,
-              "edge": 0.1206,
-              "book": "fanduel"
-            },
-            {
-              "market": "Total 6.5",
-              "side": "Under",
-              "pick": "Under",
-              "team": null,
-              "odds": -102,
-              "odds_decimal": 1.9803921568627452,
-              "model_prob": 0.576,
-              "implied_prob": 0.4807,
-              "edge": 0.0953,
-              "book": "fanduel"
-            },
-            {
-              "market": "Total 4.0",
-              "side": "Under",
-              "pick": "Under",
-              "team": null,
-              "odds": 650,
-              "odds_decimal": 7.5,
-              "model_prob": 0.2165,
-              "implied_prob": 0.127,
-              "edge": 0.0895,
-              "book": "fanduel"
-            },
-            {
-              "market": "Total 6.0",
-              "side": "Under",
-              "pick": "Under",
-              "team": null,
-              "odds": 128,
-              "odds_decimal": 2.2800000000000002,
-              "model_prob": 0.492,
-              "implied_prob": 0.4173,
-              "edge": 0.0747,
-              "book": "fanduel"
-            },
-            {
-              "market": "Total 3.0",
-              "side": "Under",
-              "pick": "Under",
-              "team": null,
-              "odds": 2200,
-              "odds_decimal": 23.0,
-              "model_prob": 0.109,
-              "implied_prob": 0.0421,
-              "edge": 0.0669,
+              "edge": 0.1131,
               "book": "fanduel"
             },
             {
@@ -43672,35 +43742,59 @@
               "side": "Washington Capitals",
               "pick": "Washington Capitals",
               "team": "WSH",
-              "odds": -114,
-              "odds_decimal": 1.8771929824561404,
-              "model_prob": 0.571,
-              "implied_prob": 0.5098,
-              "edge": 0.0612,
+              "odds": -111,
+              "odds_decimal": 1.900900900900901,
+              "model_prob": 0.584,
+              "implied_prob": 0.5033,
+              "edge": 0.0807,
               "book": "fanduel"
             },
             {
-              "market": "Total 7.0",
+              "market": "Total 4.0",
               "side": "Under",
               "pick": "Under",
               "team": null,
-              "odds": -172,
-              "odds_decimal": 1.5813953488372094,
-              "model_prob": 0.636,
-              "implied_prob": 0.6028,
-              "edge": 0.0332,
+              "odds": 680,
+              "odds_decimal": 7.8,
+              "model_prob": 0.201,
+              "implied_prob": 0.122,
+              "edge": 0.079,
               "book": "fanduel"
             },
             {
-              "market": "Total 8.0",
+              "market": "Total 6.5",
               "side": "Under",
               "pick": "Under",
               "team": null,
-              "odds": -355,
-              "odds_decimal": 1.2816901408450705,
-              "model_prob": 0.7575,
-              "implied_prob": 0.7427,
-              "edge": 0.0148,
+              "odds": -105,
+              "odds_decimal": 1.9523809523809523,
+              "model_prob": 0.565,
+              "implied_prob": 0.4892,
+              "edge": 0.0758,
+              "book": "fanduel"
+            },
+            {
+              "market": "Total 6.0",
+              "side": "Under",
+              "pick": "Under",
+              "team": null,
+              "odds": 126,
+              "odds_decimal": 2.26,
+              "model_prob": 0.4915,
+              "implied_prob": 0.4219,
+              "edge": 0.0696,
+              "book": "fanduel"
+            },
+            {
+              "market": "Total 3.0",
+              "side": "Under",
+              "pick": "Under",
+              "team": null,
+              "odds": 2500,
+              "odds_decimal": 26.0,
+              "model_prob": 0.105,
+              "implied_prob": 0.0374,
+              "edge": 0.0676,
               "book": "fanduel"
             },
             {
@@ -43710,9 +43804,33 @@
               "team": "WSH",
               "odds": 210,
               "odds_decimal": 3.1,
-              "model_prob": 0.313,
+              "model_prob": 0.329,
               "implied_prob": 0.3076,
-              "edge": 0.0054,
+              "edge": 0.0214,
+              "book": "fanduel"
+            },
+            {
+              "market": "Total 7.0",
+              "side": "Under",
+              "pick": "Under",
+              "team": null,
+              "odds": -180,
+              "odds_decimal": 1.5555555555555556,
+              "model_prob": 0.6245,
+              "implied_prob": 0.6126,
+              "edge": 0.0119,
+              "book": "fanduel"
+            },
+            {
+              "market": "Total 8.0",
+              "side": "Over",
+              "pick": "Over",
+              "team": null,
+              "odds": 290,
+              "odds_decimal": 3.9,
+              "model_prob": 0.2545,
+              "implied_prob": 0.2441,
+              "edge": 0.0104,
               "book": "fanduel"
             }
           ]
@@ -43723,7 +43841,7 @@
           "home_name": "Flames",
           "away_name": "Jets",
           "start_time": "2027-01-01T01:00:00Z",
-          "best_edge": 0.1065,
+          "best_edge": 0.107,
           "edges": [
             {
               "market": "Total 5.0",
@@ -43732,9 +43850,9 @@
               "team": null,
               "odds": 250,
               "odds_decimal": 3.5,
-              "model_prob": 0.3785,
+              "model_prob": 0.379,
               "implied_prob": 0.272,
-              "edge": 0.1065,
+              "edge": 0.107,
               "book": "fanduel"
             },
             {
@@ -43744,9 +43862,9 @@
               "team": null,
               "odds": 520,
               "odds_decimal": 6.2,
-              "model_prob": 0.237,
+              "model_prob": 0.234,
               "implied_prob": 0.1536,
-              "edge": 0.0834,
+              "edge": 0.0804,
               "book": "fanduel"
             },
             {
@@ -43756,9 +43874,9 @@
               "team": null,
               "odds": 1600,
               "odds_decimal": 17.0,
-              "model_prob": 0.13,
+              "model_prob": 0.1265,
               "implied_prob": 0.0564,
-              "edge": 0.0736,
+              "edge": 0.0701,
               "book": "fanduel"
             },
             {
@@ -43780,9 +43898,9 @@
               "team": "WPG",
               "odds": -135,
               "odds_decimal": 1.7407407407407407,
-              "model_prob": 0.61,
+              "model_prob": 0.611,
               "implied_prob": 0.5514,
-              "edge": 0.0586,
+              "edge": 0.0596,
               "book": "draftkings"
             },
             {
@@ -43792,9 +43910,9 @@
               "team": "WPG",
               "odds": 190,
               "odds_decimal": 2.9,
-              "model_prob": 0.383,
+              "model_prob": 0.385,
               "implied_prob": 0.3282,
-              "edge": 0.0548,
+              "edge": 0.0568,
               "book": "fanduel"
             },
             {
@@ -43816,9 +43934,9 @@
               "team": null,
               "odds": 350,
               "odds_decimal": 4.5,
-              "model_prob": 0.23,
+              "model_prob": 0.2295,
               "implied_prob": 0.2117,
-              "edge": 0.0183,
+              "edge": 0.0178,
               "book": "fanduel"
             },
             {
@@ -43828,128 +43946,10 @@
               "team": null,
               "odds": 186,
               "odds_decimal": 2.8600000000000003,
-              "model_prob": 0.336,
+              "model_prob": 0.3355,
               "implied_prob": 0.3326,
-              "edge": 0.0034,
+              "edge": 0.0029,
               "book": "fanduel"
-            }
-          ]
-        },
-        {
-          "home": "DET",
-          "away": "CAR",
-          "home_name": "Red Wings",
-          "away_name": "Hurricanes",
-          "start_time": "2026-12-31T19:00:00Z",
-          "best_edge": 0.106,
-          "edges": [
-            {
-              "market": "Total 5.0",
-              "side": "Under",
-              "pick": "Under",
-              "team": null,
-              "odds": 250,
-              "odds_decimal": 3.5,
-              "model_prob": 0.378,
-              "implied_prob": 0.272,
-              "edge": 0.106,
-              "book": "fanduel"
-            },
-            {
-              "market": "Total 4.0",
-              "side": "Under",
-              "pick": "Under",
-              "team": null,
-              "odds": 540,
-              "odds_decimal": 6.4,
-              "model_prob": 0.235,
-              "implied_prob": 0.1487,
-              "edge": 0.0863,
-              "book": "fanduel"
-            },
-            {
-              "market": "Total 8.0",
-              "side": "Over",
-              "pick": "Over",
-              "team": null,
-              "odds": 360,
-              "odds_decimal": 4.6,
-              "model_prob": 0.285,
-              "implied_prob": 0.2069,
-              "edge": 0.0781,
-              "book": "fanduel"
-            },
-            {
-              "market": "Total 3.0",
-              "side": "Under",
-              "pick": "Under",
-              "team": null,
-              "odds": 1800,
-              "odds_decimal": 19.0,
-              "model_prob": 0.122,
-              "implied_prob": 0.0506,
-              "edge": 0.0714,
-              "book": "fanduel"
-            },
-            {
-              "market": "Total 6.5",
-              "side": "Under",
-              "pick": "Under",
-              "team": null,
-              "odds": -130,
-              "odds_decimal": 1.7692307692307692,
-              "model_prob": 0.58,
-              "implied_prob": 0.538,
-              "edge": 0.042,
-              "book": "fanduel"
-            },
-            {
-              "market": "Total 6.0",
-              "side": "Under",
-              "pick": "Under",
-              "team": null,
-              "odds": 100,
-              "odds_decimal": 2.0,
-              "model_prob": 0.515,
-              "implied_prob": 0.4764,
-              "edge": 0.0386,
-              "book": "fanduel"
-            },
-            {
-              "market": "Total 7.0",
-              "side": "Over",
-              "pick": "Over",
-              "team": null,
-              "odds": 180,
-              "odds_decimal": 2.8,
-              "model_prob": 0.3775,
-              "implied_prob": 0.3403,
-              "edge": 0.0372,
-              "book": "fanduel"
-            },
-            {
-              "market": "Puck Line (-1.5)",
-              "side": "Carolina Hurricanes",
-              "pick": "Carolina Hurricanes",
-              "team": "CAR",
-              "odds": -110,
-              "odds_decimal": 1.9090909090909092,
-              "model_prob": 0.503,
-              "implied_prob": 0.5,
-              "edge": 0.003,
-              "book": "fanduel"
-            },
-            {
-              "market": "Moneyline",
-              "side": "Carolina Hurricanes",
-              "pick": "Carolina Hurricanes",
-              "team": "CAR",
-              "odds": -278,
-              "odds_decimal": 1.3597122302158273,
-              "model_prob": 0.697,
-              "implied_prob": 0.705,
-              "edge": -0.008,
-              "book": "draftkings"
             }
           ]
         },
@@ -43959,7 +43959,7 @@
           "home_name": "Golden Knights",
           "away_name": "Blues",
           "start_time": "2026-12-31T20:00:00Z",
-          "best_edge": 0.106,
+          "best_edge": 0.105,
           "edges": [
             {
               "market": "Moneyline",
@@ -43968,22 +43968,10 @@
               "team": "STL",
               "odds": 130,
               "odds_decimal": 2.3,
-              "model_prob": 0.523,
+              "model_prob": 0.522,
               "implied_prob": 0.417,
-              "edge": 0.106,
+              "edge": 0.105,
               "book": "draftkings"
-            },
-            {
-              "market": "Puck Line (1.5)",
-              "side": "St. Louis Blues",
-              "pick": "St. Louis Blues",
-              "team": "STL",
-              "odds": -184,
-              "odds_decimal": 1.5434782608695652,
-              "model_prob": 0.713,
-              "implied_prob": 0.6164,
-              "edge": 0.0966,
-              "book": "fanduel"
             },
             {
               "market": "Total 5.0",
@@ -43998,15 +43986,27 @@
               "book": "fanduel"
             },
             {
+              "market": "Puck Line (1.5)",
+              "side": "St. Louis Blues",
+              "pick": "St. Louis Blues",
+              "team": "STL",
+              "odds": -192,
+              "odds_decimal": 1.5208333333333335,
+              "model_prob": 0.713,
+              "implied_prob": 0.6255,
+              "edge": 0.0875,
+              "book": "fanduel"
+            },
+            {
               "market": "Total 4.0",
               "side": "Under",
               "pick": "Under",
               "team": null,
               "odds": 590,
               "odds_decimal": 6.9,
-              "model_prob": 0.2005,
+              "model_prob": 0.202,
               "implied_prob": 0.1381,
-              "edge": 0.0624,
+              "edge": 0.0639,
               "book": "fanduel"
             },
             {
@@ -44016,9 +44016,9 @@
               "team": null,
               "odds": -115,
               "odds_decimal": 1.8695652173913042,
-              "model_prob": 0.572,
+              "model_prob": 0.571,
               "implied_prob": 0.5108,
-              "edge": 0.0612,
+              "edge": 0.0602,
               "book": "fanduel"
             },
             {
@@ -44028,9 +44028,9 @@
               "team": null,
               "odds": 1800,
               "odds_decimal": 19.0,
-              "model_prob": 0.1005,
+              "model_prob": 0.102,
               "implied_prob": 0.0506,
-              "edge": 0.0499,
+              "edge": 0.0514,
               "book": "fanduel"
             },
             {
@@ -44040,9 +44040,9 @@
               "team": null,
               "odds": 112,
               "odds_decimal": 2.12,
-              "model_prob": 0.49,
+              "model_prob": 0.4895,
               "implied_prob": 0.4471,
-              "edge": 0.0429,
+              "edge": 0.0424,
               "book": "fanduel"
             },
             {
@@ -44052,9 +44052,9 @@
               "team": null,
               "odds": 320,
               "odds_decimal": 4.2,
-              "model_prob": 0.2545,
+              "model_prob": 0.2555,
               "implied_prob": 0.2269,
-              "edge": 0.0276,
+              "edge": 0.0286,
               "book": "fanduel"
             },
             {
@@ -44064,9 +44064,9 @@
               "team": null,
               "odds": 164,
               "odds_decimal": 2.6399999999999997,
-              "model_prob": 0.3665,
+              "model_prob": 0.368,
               "implied_prob": 0.3604,
-              "edge": 0.0061,
+              "edge": 0.0076,
               "book": "fanduel"
             }
           ]

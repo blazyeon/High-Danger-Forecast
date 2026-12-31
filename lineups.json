@@ -1,6 +1,6 @@
 {
   "source": "daily_faceoff",
-  "updated_at": "2026-12-31T00:19:01.815Z",
+  "updated_at": "2026-12-31T03:49:46.395Z",
   "teams": {
     "ANA": {
       "pp1": [
@@ -220,20 +220,20 @@
     },
     "LAK": {
       "pp1": [
-        "Quinton Byfield",
+        "Kevin Fiala",
         "Alex Laferriere",
         "Adrian Kempe",
         "Artemi Panarin",
         "Brandt Clarke"
       ],
       "pp2": [
-        "Kevin Fiala",
+        "Corey Perry",
         "Erik Haula",
         "Joel Armia",
         "Mats Zuccarello",
         "Erik Gustafsson"
       ],
-      "updated_at": "2026-12-30T20:59:24.001Z",
+      "updated_at": "2026-12-31T02:59:03.159Z",
       "source": "Zach Dooley"
     },
     "MIN": {
@@ -431,8 +431,8 @@
         "Mackie Samoskevich",
         "Brandon Montour"
       ],
-      "updated_at": "2026-12-30T15:09:49.700Z",
-      "source": "Last Game (2026-12-29)"
+      "updated_at": "2026-12-31T02:18:16.258Z",
+      "source": "Seattle Kraken"
     },
     "STL": {
       "pp1": [
@@ -454,21 +454,21 @@
     },
     "TBL": {
       "pp1": [
-        "Gage Goncalves",
+        "Jake Guentzel",
         "Anthony Cirelli",
-        "Nikita Kucherov",
+        "Gage Goncalves",
         "Brayden Point",
         "John Carlson"
       ],
       "pp2": [
         "Jakob Pelletier",
         "Dominic James",
-        "Nikita Kucherov",
-        "Victor Hedman",
-        "Ilya Mikheyev"
+        "Ilya Mikheyev",
+        "J.J. Moser",
+        "Victor Hedman"
       ],
-      "updated_at": "2026-12-30T14:26:54.730Z",
-      "source": "Last Game (2026-12-29)"
+      "updated_at": "2026-12-31T03:49:46.395Z",
+      "source": "Projected"
     },
     "TOR": {
       "pp1": [
@@ -485,8 +485,8 @@
         "Jack Roslovic",
         "Morgan Rielly"
       ],
-      "updated_at": "2026-12-30T15:12:52.065Z",
-      "source": "Last Game (2026-12-29)"
+      "updated_at": "2026-12-31T02:40:54.691Z",
+      "source": "David Alter"
     },
     "UTA": {
       "pp1": [
@@ -503,8 +503,8 @@
         "Kailer Yamamoto",
         "John Marino"
       ],
-      "updated_at": "2026-12-30T15:08:02.748Z",
-      "source": "Last Game (2026-12-29)"
+      "updated_at": "2026-12-31T03:00:48.694Z",
+      "source": "Brogan Houston"
     },
     "VAN": {
       "pp1": [
@@ -521,8 +521,8 @@
         "Tom Willander",
         "Trey Fix-Wolansky"
       ],
-      "updated_at": "2026-12-30T18:04:31.082Z",
-      "source": "Ben Kuzma"
+      "updated_at": "2026-12-31T02:10:34.774Z",
+      "source": "Brendan Batchelor"
     },
     "VGK": {
       "pp1": [

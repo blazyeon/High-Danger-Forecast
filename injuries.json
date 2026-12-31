@@ -216,6 +216,12 @@
     "injured": true
   },
   {
+    "team": "LAK",
+    "player": "Quinton Byfield",
+    "status": "dtd",
+    "injured": true
+  },
+  {
     "team": "MIN",
     "player": "Yakov Trenin",
     "status": "out",
