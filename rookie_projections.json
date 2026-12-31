@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-30T09:21:39.488635+00:00",
+  "generated_at": "2026-12-31T02:02:16.089084+00:00",
   "players": {
+    "ethanedwards": {
+      "points_pg": 0.1467,
+      "goals_pg": 0.0638,
+      "assists_pg": 0.0829,
+      "shots_pg": 0.7085,
+      "source_league": "AHL",
+      "source_season": 20252026,
+      "source_games": 69,
+      "name": "Ethan Edwards",
+      "team": "NJD"
+    },
     "marcdelgaizo": {
       "points_pg": 0.32,
       "goals_pg": 0.1,

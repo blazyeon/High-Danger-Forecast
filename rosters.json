@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T09:21:39.484199+00:00",
+  "generated_at": "2026-12-31T02:02:16.086111+00:00",
   "teams": {
     "BOS": {
       "skaters": [
@@ -922,12 +922,6 @@
           "birthDate": "2001-02-24"
         },
         {
-          "name": "Carter Yakemchuk",
-          "id": 8484759,
-          "position": "D",
-          "birthDate": "2005-09-29"
-        },
-        {
           "name": "Artem Zub",
           "id": 8482245,
           "position": "D",
@@ -1010,12 +1004,6 @@
           "id": 8483752,
           "position": "C",
           "birthDate": "2002-07-03"
-        },
-        {
-          "name": "Nikita Kucherov",
-          "id": 8476453,
-          "position": "RW",
-          "birthDate": "1993-06-17"
         },
         {
           "name": "Lucas Mercuri",
@@ -1670,6 +1658,12 @@
           "id": 8475455,
           "position": "D",
           "birthDate": "1990-11-13"
+        },
+        {
+          "name": "Ethan Edwards",
+          "id": 8482194,
+          "position": "D",
+          "birthDate": "2002-06-06"
         },
         {
           "name": "Dougie Hamilton",
@@ -3000,12 +2994,6 @@
           "birthDate": "1991-08-13"
         },
         {
-          "name": "Brandon Halverson",
-          "id": 8477990,
-          "position": "G",
-          "birthDate": "1996-03-29"
-        },
-        {
           "name": "Jake Oettinger",
           "id": 8479979,
           "position": "G",
@@ -4124,12 +4112,6 @@
           "id": 8477406,
           "position": "C",
           "birthDate": "1992-12-08"
-        },
-        {
-          "name": "Max Jones",
-          "id": 8479368,
-          "position": "LW",
-          "birthDate": "1998-02-17"
         },
         {
           "name": "Mathieu Joseph",

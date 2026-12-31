@@ -1,6 +1,6 @@
 {
   "source": "daily_faceoff",
-  "updated_at": "2026-12-30T04:01:15.279Z",
+  "updated_at": "2026-12-31T00:19:01.815Z",
   "teams": {
     "ANA": {
       "pp1": [
@@ -17,8 +17,8 @@
         "Stian Solberg",
         "Tristan Luneau"
       ],
-      "updated_at": "2026-12-30T02:40:40.919Z",
-      "source": "Zach Cavanagh"
+      "updated_at": "2026-12-30T15:13:32.291Z",
+      "source": "Last Game (2026-12-29)"
     },
     "BOS": {
       "pp1": [
@@ -35,26 +35,26 @@
         "Mason Lohrei",
         "James Hagens"
       ],
-      "updated_at": "2026-12-29T15:57:27.542Z",
-      "source": "Belle Fraser"
+      "updated_at": "2026-12-31T00:19:01.815Z",
+      "source": "Russ Macias"
     },
     "BUF": {
       "pp1": [
+        "Tage Thompson",
         "Zach Benson",
         "Josh Doan",
-        "Jack Quinn",
-        "Tage Thompson",
-        "Rasmus Dahlin"
+        "Rasmus Dahlin",
+        "Jiri Kulich"
       ],
       "pp2": [
-        "Justin Danforth",
+        "Jason Zucker",
         "Konsta Helenius",
         "Peyton Krebs",
         "Owen Power",
-        "Jiri Kulich"
+        "Olen Zellweger"
       ],
-      "updated_at": "2026-12-30T04:00:14.388Z",
-      "source": "Last Game (2026-12-28)"
+      "updated_at": "2026-12-30T23:40:16.106Z",
+      "source": "Mike Harrington"
     },
     "CGY": {
       "pp1": [
@@ -71,8 +71,8 @@
         "Jonathan Huberdeau",
         "Zayne Parekh"
       ],
-      "updated_at": "2026-12-30T00:40:01.733Z",
-      "source": "Ryan Pike"
+      "updated_at": "2026-12-30T18:04:04.429Z",
+      "source": "Pat Steinberg"
     },
     "CAR": {
       "pp1": [
@@ -89,8 +89,8 @@
         "Nikolaj Ehlers",
         "Alexander Nikishin"
       ],
-      "updated_at": "2026-12-29T23:45:25.468Z",
-      "source": "Walt Ruff"
+      "updated_at": "2026-12-30T14:59:18.240Z",
+      "source": "Last Game (2026-12-29)"
     },
     "CHI": {
       "pp1": [
@@ -103,12 +103,12 @@
       "pp2": [
         "Oliver Moore",
         "Ryan Donato",
+        "Ryan Greene",
         "Teuvo Teravainen",
-        "Wyatt Kaiser",
         "Artyom Levshunov"
       ],
-      "updated_at": "2026-12-30T00:39:06.527Z",
-      "source": "Kalen Lumpkins"
+      "updated_at": "2026-12-30T15:01:55.151Z",
+      "source": "Last Game (2026-12-29)"
     },
     "CBJ": {
       "pp1": [
@@ -125,8 +125,8 @@
         "Ivan Provorov",
         "Adam Fantilli"
       ],
-      "updated_at": "2026-12-29T17:57:18.998Z",
-      "source": "Projected"
+      "updated_at": "2026-12-30T14:21:43.634Z",
+      "source": "Last Game (2026-12-29)"
     },
     "COL": {
       "pp1": [
@@ -143,8 +143,8 @@
         "Devon Toews",
         "Jaden Schwartz"
       ],
-      "updated_at": "2026-12-30T01:45:29.813Z",
-      "source": "@Avalanche"
+      "updated_at": "2026-12-30T15:05:52.340Z",
+      "source": "Last Game (2026-12-29)"
     },
     "DAL": {
       "pp1": [
@@ -161,8 +161,8 @@
         "Thomas Harley",
         "Kyle Capobianco"
       ],
-      "updated_at": "2026-12-29T17:24:43.851Z",
-      "source": "Projected"
+      "updated_at": "2026-12-30T14:23:24.608Z",
+      "source": "Last Game (2026-12-29)"
     },
     "DET": {
       "pp1": [
@@ -179,8 +179,8 @@
         "Justin Faulk",
         "Marco Kasper"
       ],
-      "updated_at": "2026-12-29T14:48:58.714Z",
-      "source": "Last Game (2026-12-28)"
+      "updated_at": "2026-12-30T14:27:42.294Z",
+      "source": "Last Game (2026-12-29)"
     },
     "EDM": {
       "pp1": [
@@ -197,8 +197,8 @@
         "Matthew Savoie",
         "Ryan Shea"
       ],
-      "updated_at": "2026-12-29T14:52:29.025Z",
-      "source": "Last Game (2026-12-28)"
+      "updated_at": "2026-12-30T17:52:12.709Z",
+      "source": "Bob Stauffer"
     },
     "FLA": {
       "pp1": [
@@ -215,8 +215,8 @@
         "Aaron Ekblad",
         "Carter Verhaeghe"
       ],
-      "updated_at": "2026-12-29T14:51:47.505Z",
-      "source": "Last Game (2026-12-28)"
+      "updated_at": "2026-12-30T23:39:14.836Z",
+      "source": "Jameson Olive"
     },
     "LAK": {
       "pp1": [
@@ -233,8 +233,8 @@
         "Mats Zuccarello",
         "Erik Gustafsson"
       ],
-      "updated_at": "2026-12-29T14:57:18.896Z",
-      "source": "Last Game (2026-12-28)"
+      "updated_at": "2026-12-30T20:59:24.001Z",
+      "source": "Zach Dooley"
     },
     "MIN": {
       "pp1": [
@@ -251,8 +251,8 @@
         "Brock Faber",
         "Bobby Brink"
       ],
-      "updated_at": "2026-12-29T14:47:01.744Z",
-      "source": "Last Game (2026-12-28)"
+      "updated_at": "2026-12-30T18:03:23.906Z",
+      "source": "Michael Russo"
     },
     "MTL": {
       "pp1": [
@@ -269,8 +269,8 @@
         "Oliver Kapanen",
         "Noah Dobson"
       ],
-      "updated_at": "2026-12-29T23:56:55.502Z",
-      "source": "Montreal Canadiens"
+      "updated_at": "2026-12-30T17:57:40.267Z",
+      "source": "Marc-Olivier Cook"
     },
     "NSH": {
       "pp1": [
@@ -283,12 +283,12 @@
       "pp2": [
         "Vitali Pinchuk",
         "Alex Kerfoot",
-        "Nils Hoglander",
+        "Nino Niederreiter",
         "Shane Wright",
         "Brady Skjei"
       ],
-      "updated_at": "2026-12-29T23:41:13.931Z",
-      "source": "Brooks Bratten"
+      "updated_at": "2026-12-30T14:25:29.240Z",
+      "source": "Last Game (2026-12-29)"
     },
     "NJD": {
       "pp1": [
@@ -305,8 +305,8 @@
         "Arseny Gritsyuk",
         "Declan Chisholm"
       ],
-      "updated_at": "2026-12-29T19:24:26.374Z",
-      "source": "Amanda Stein"
+      "updated_at": "2026-12-30T15:07:12.817Z",
+      "source": "Last Game (2026-12-29)"
     },
     "NYI": {
       "pp1": [
@@ -323,7 +323,7 @@
         "Quinn Finley",
         "Matthew Schaefer"
       ],
-      "updated_at": "2026-12-29T16:14:07.548Z",
+      "updated_at": "2026-12-30T20:37:45.108Z",
       "source": "Stefen Rosner"
     },
     "NYR": {
@@ -341,8 +341,8 @@
         "Pavel Dorofeyev",
         "Sean Durzi"
       ],
-      "updated_at": "2026-12-29T23:45:51.500Z",
-      "source": "Mollie Walker"
+      "updated_at": "2026-12-30T14:28:18.664Z",
+      "source": "Last Game (2026-12-29)"
     },
     "OTT": {
       "pp1": [
@@ -359,8 +359,8 @@
         "Dylan Cozens",
         "Thomas Chabot"
       ],
-      "updated_at": "2026-12-29T15:56:44.949Z",
-      "source": "Andrew Wilimek"
+      "updated_at": "2026-12-30T14:24:35.909Z",
+      "source": "Last Game (2026-12-29)"
     },
     "PHI": {
       "pp1": [
@@ -368,17 +368,17 @@
         "Christian Dvorak",
         "Travis Konecny",
         "Trevor Zegras",
-        "Jamie Drysdale"
+        "Oliver Bonk"
       ],
       "pp2": [
         "Denver Barkey",
         "Noah Cates",
         "Porter Martone",
         "Matvei Michkov",
-        "Oliver Bonk"
+        "Jamie Drysdale"
       ],
-      "updated_at": "2026-12-30T02:21:47.046Z",
-      "source": "Jackie Spiegel"
+      "updated_at": "2026-12-30T15:09:11.122Z",
+      "source": "Last Game (2026-12-29)"
     },
     "PIT": {
       "pp1": [
@@ -395,8 +395,8 @@
         "Kris Letang",
         "Ville Koivunen"
       ],
-      "updated_at": "2026-12-29T23:44:28.726Z",
-      "source": "@penguins"
+      "updated_at": "2026-12-30T15:00:11.154Z",
+      "source": "Last Game (2026-12-29)"
     },
     "SJS": {
       "pp1": [
@@ -413,8 +413,8 @@
         "Dmitry Orlov",
         "Tyler Toffoli"
       ],
-      "updated_at": "2026-12-29T23:24:22.540Z",
-      "source": "Projected"
+      "updated_at": "2026-12-30T15:02:59.864Z",
+      "source": "Last Game (2026-12-29)"
     },
     "SEA": {
       "pp1": [
@@ -431,8 +431,8 @@
         "Mackie Samoskevich",
         "Brandon Montour"
       ],
-      "updated_at": "2026-12-30T04:01:15.279Z",
-      "source": "Sound of Hockey"
+      "updated_at": "2026-12-30T15:09:49.700Z",
+      "source": "Last Game (2026-12-29)"
     },
     "STL": {
       "pp1": [
@@ -449,8 +449,8 @@
         "Justin Barron",
         "Logan Mailloux"
       ],
-      "updated_at": "2026-12-29T18:08:51.137Z",
-      "source": "Chris Pinkert"
+      "updated_at": "2026-12-30T15:05:12.259Z",
+      "source": "Last Game (2026-12-29)"
     },
     "TBL": {
       "pp1": [
@@ -461,14 +461,14 @@
         "John Carlson"
       ],
       "pp2": [
-        "Jeffrey Viel",
-        "Dominic James",
         "Jakob Pelletier",
+        "Dominic James",
+        "Nikita Kucherov",
         "Victor Hedman",
         "Ilya Mikheyev"
       ],
-      "updated_at": "2026-12-29T23:38:35.450Z",
-      "source": "Gabby Shirley"
+      "updated_at": "2026-12-30T14:26:54.730Z",
+      "source": "Last Game (2026-12-29)"
     },
     "TOR": {
       "pp1": [
@@ -485,8 +485,8 @@
         "Jack Roslovic",
         "Morgan Rielly"
       ],
-      "updated_at": "2026-12-30T02:40:03.513Z",
-      "source": "David Alter"
+      "updated_at": "2026-12-30T15:12:52.065Z",
+      "source": "Last Game (2026-12-29)"
     },
     "UTA": {
       "pp1": [
@@ -499,12 +499,12 @@
       "pp2": [
         "Anders Lee",
         "Vincent Trocheck",
-        "Lawson Crouse",
+        "Barrett Hayton",
         "Kailer Yamamoto",
-        "Dmitri Simashev"
+        "John Marino"
       ],
-      "updated_at": "2026-12-30T01:36:21.902Z",
-      "source": "Utah Mammoth"
+      "updated_at": "2026-12-30T15:08:02.748Z",
+      "source": "Last Game (2026-12-29)"
     },
     "VAN": {
       "pp1": [
@@ -521,8 +521,8 @@
         "Tom Willander",
         "Trey Fix-Wolansky"
       ],
-      "updated_at": "2026-12-29T14:58:13.033Z",
-      "source": "Last Game (2026-12-28)"
+      "updated_at": "2026-12-30T18:04:31.082Z",
+      "source": "Ben Kuzma"
     },
     "VGK": {
       "pp1": [
@@ -539,8 +539,8 @@
         "Noah Hanifin",
         "Shea Theodore"
       ],
-      "updated_at": "2026-12-29T14:46:11.075Z",
-      "source": "Last Game (2026-12-28)"
+      "updated_at": "2026-12-30T15:00:58.456Z",
+      "source": "Last Game (2026-12-29)"
     },
     "WSH": {
       "pp1": [
@@ -553,12 +553,12 @@
       "pp2": [
         "Tom Wilson",
         "Dylan Strome",
-        "Jakob Chychrun",
+        "Jordan Kyrou",
         "Alex Ovechkin",
-        "Rasmus Sandin"
+        "Jakob Chychrun"
       ],
-      "updated_at": "2026-12-29T14:53:15.347Z",
-      "source": "Last Game (2026-12-28)"
+      "updated_at": "2026-12-30T20:58:07.655Z",
+      "source": "Sammi Silber"
     },
     "WPG": {
       "pp1": [
