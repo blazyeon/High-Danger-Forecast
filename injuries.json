@@ -48,12 +48,6 @@
     "injured": true
   },
   {
-    "team": "BOS",
-    "player": "Jeremy Swayman",
-    "status": "dtd",
-    "injured": true
-  },
-  {
     "team": "BUF",
     "player": "Matt Grzelcyk",
     "status": "ir",
@@ -87,6 +81,12 @@
     "team": "CGY",
     "player": "Kevin Bahl",
     "status": "ir",
+    "injured": true
+  },
+  {
+    "team": "CGY",
+    "player": "Devin Cooley",
+    "status": "dtd",
     "injured": true
   },
   {
@@ -139,12 +139,6 @@
   },
   {
     "team": "DAL",
-    "player": "Tyler Seguin",
-    "status": "ir",
-    "injured": true
-  },
-  {
-    "team": "DAL",
     "player": "Radek Faksa",
     "status": "ir",
     "injured": true
@@ -157,8 +151,8 @@
   },
   {
     "team": "DAL",
-    "player": "Casey DeSmith",
-    "status": "out",
+    "player": "Arttu Hyry",
+    "status": "dtd",
     "injured": true
   },
   {
@@ -325,7 +319,7 @@
   },
   {
     "team": "NYR",
-    "player": "Joe Veleno",
+    "player": "Alberts Smits",
     "status": "ir",
     "injured": true
   },
@@ -338,12 +332,6 @@
   {
     "team": "NYR",
     "player": "Oliver Bjorkstrand",
-    "status": "ir",
-    "injured": true
-  },
-  {
-    "team": "NYR",
-    "player": "Alberts Smits",
     "status": "ir",
     "injured": true
   },
@@ -393,12 +381,6 @@
     "team": "PIT",
     "player": "Blake Lizotte",
     "status": "ir",
-    "injured": true
-  },
-  {
-    "team": "PIT",
-    "player": "Samuel Girard",
-    "status": "out",
     "injured": true
   },
   {
@@ -470,18 +452,6 @@
   {
     "team": "TBL",
     "player": "Brandon Hagel",
-    "status": "dtd",
-    "injured": true
-  },
-  {
-    "team": "TBL",
-    "player": "Jake Guentzel",
-    "status": "dtd",
-    "injured": true
-  },
-  {
-    "team": "TBL",
-    "player": "Charle-Edouard D&#x27;Astous",
     "status": "dtd",
     "injured": true
   },
@@ -590,12 +560,6 @@
   {
     "team": "WPG",
     "player": "Gabriel Vilardi",
-    "status": "ir",
-    "injured": true
-  },
-  {
-    "team": "WPG",
-    "player": "Nico Daws",
     "status": "ir",
     "injured": true
   }

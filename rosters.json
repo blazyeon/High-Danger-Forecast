@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T09:25:59.447203+00:00",
+  "generated_at": "2027-01-01T02:12:29.757726+00:00",
   "teams": {
     "BOS": {
       "skaters": [
@@ -945,12 +945,6 @@
     },
     "TBL": {
       "skaters": [
-        {
-          "name": "Nick Abruzzese",
-          "id": 8481720,
-          "position": "C",
-          "birthDate": "1999-06-04"
-        },
         {
           "name": "Anthony Cirelli",
           "id": 8478519,
@@ -3052,6 +3046,12 @@
           "birthDate": "1997-04-26"
         },
         {
+          "name": "Rieger Lorenz",
+          "id": 8483478,
+          "position": "LW",
+          "birthDate": "2004-03-30"
+        },
+        {
           "name": "Michael McCarron",
           "id": 8477446,
           "position": "C",
@@ -4054,6 +4054,12 @@
           "id": 8481692,
           "position": "G",
           "birthDate": "2001-04-16"
+        },
+        {
+          "name": "Kirill Zarubin",
+          "id": 8485012,
+          "position": "G",
+          "birthDate": "2005-09-20"
         }
       ]
     },
@@ -4360,12 +4366,6 @@
           "id": 8476341,
           "position": "G",
           "birthDate": "1992-11-27"
-        },
-        {
-          "name": "Carter George",
-          "id": 8484857,
-          "position": "G",
-          "birthDate": "2006-05-20"
         },
         {
           "name": "Darcy Kuemper",
@@ -4912,6 +4912,12 @@
           "birthDate": "1993-11-12"
         },
         {
+          "name": "Alexander Holtz",
+          "id": 8482125,
+          "position": "RW",
+          "birthDate": "2002-01-23"
+        },
+        {
           "name": "Brett Howden",
           "id": 8479353,
           "position": "C",
@@ -4942,12 +4948,6 @@
           "birthDate": "1995-07-18"
         },
         {
-          "name": "Jonas Rondbjerg",
-          "id": 8480007,
-          "position": "RW",
-          "birthDate": "1999-03-31"
-        },
-        {
           "name": "Mark Stone",
           "id": 8475913,
           "position": "RW",
@@ -4970,12 +4970,6 @@
           "id": 8478396,
           "position": "D",
           "birthDate": "1997-01-25"
-        },
-        {
-          "name": "Viliam Kmec",
-          "id": 8485138,
-          "position": "D",
-          "birthDate": "2004-01-02"
         },
         {
           "name": "Jeremy Lauzon",
