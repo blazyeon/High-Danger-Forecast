@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:12:29.757726+00:00",
+  "generated_at": "2027-01-01T09:47:17.654028+00:00",
   "teams": {
     "BOS": {
       "skaters": [
@@ -1940,12 +1940,6 @@
           "id": 8484210,
           "position": "RW",
           "birthDate": "2005-05-07"
-        },
-        {
-          "name": "Taylor Raddysh",
-          "id": 8479390,
-          "position": "RW",
-          "birthDate": "1998-02-18"
         },
         {
           "name": "Matt Rempe",

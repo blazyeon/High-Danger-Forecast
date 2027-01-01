@@ -1,6 +1,6 @@
 {
   "source": "daily_faceoff",
-  "updated_at": "2027-01-01T01:57:04.712Z",
+  "updated_at": "2027-01-01T04:48:19.378Z",
   "teams": {
     "ANA": {
       "pp1": [
@@ -256,14 +256,14 @@
     },
     "MTL": {
       "pp1": [
-        "Chris Kreider",
+        "Alex Newhook",
         "Nick Suzuki",
         "Zack Bolduc",
         "Cole Caufield",
         "Lane Hutson"
       ],
       "pp2": [
-        "Alex Newhook",
+        "Chris Kreider",
         "Nick Suzuki",
         "Brett Berard",
         "Oliver Kapanen",
@@ -296,17 +296,17 @@
         "Nico Hischier",
         "Connor Brown",
         "Jack Hughes",
-        "Dougie Hamilton"
+        "Luke Hughes"
       ],
       "pp2": [
         "Anthony Mantha",
         "Luke Evangelista",
         "Timo Meier",
         "Arseny Gritsyuk",
-        "Declan Chisholm"
+        "Dougie Hamilton"
       ],
-      "updated_at": "2026-12-30T15:07:12.817Z",
-      "source": "Last Game (2026-12-29)"
+      "updated_at": "2027-01-01T04:48:19.378Z",
+      "source": "Amanda Stein"
     },
     "NYI": {
       "pp1": [
@@ -377,8 +377,8 @@
         "Matvei Michkov",
         "Jamie Drysdale"
       ],
-      "updated_at": "2026-12-31T19:07:31.374Z",
-      "source": "Charlie O'Connor"
+      "updated_at": "2027-01-01T04:46:55.844Z",
+      "source": "Jackie Spiegel"
     },
     "PIT": {
       "pp1": [
@@ -407,14 +407,14 @@
         "Luca Cagnoni"
       ],
       "pp2": [
-        "Kiefer Sherwood",
-        "Adam Gaudette",
         "Mason Marchment",
+        "Michael Misa",
+        "Cameron Lund",
         "Dmitry Orlov",
         "Tyler Toffoli"
       ],
-      "updated_at": "2026-12-30T15:02:59.864Z",
-      "source": "Last Game (2026-12-29)"
+      "updated_at": "2027-01-01T04:17:01.302Z",
+      "source": "Max Miller"
     },
     "SEA": {
       "pp1": [
