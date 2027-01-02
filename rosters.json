@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T09:47:17.654028+00:00",
+  "generated_at": "2027-01-02T02:20:38.580274+00:00",
   "teams": {
     "BOS": {
       "skaters": [
@@ -467,12 +467,6 @@
         }
       ],
       "goalies": [
-        {
-          "name": "John Gibson",
-          "id": 8476434,
-          "position": "G",
-          "birthDate": "1993-07-14"
-        },
         {
           "name": "Samuel Montembeault",
           "id": 8478470,
@@ -1018,12 +1012,6 @@
           "birthDate": "2006-03-30"
         },
         {
-          "name": "Jakob Pelletier",
-          "id": 8481592,
-          "position": "LW",
-          "birthDate": "2001-03-07"
-        },
-        {
           "name": "Brayden Point",
           "id": 8478010,
           "position": "C",
@@ -1166,6 +1154,12 @@
           "id": 8477426,
           "position": "LW",
           "birthDate": "1995-03-20"
+        },
+        {
+          "name": "Aatu R\u00e4ty",
+          "id": 8482691,
+          "position": "C",
+          "birthDate": "2002-11-14"
         },
         {
           "name": "Jack Roslovic",
@@ -1756,6 +1750,12 @@
           "birthDate": "2004-08-08"
         },
         {
+          "name": "Liam Foudy",
+          "id": 8480853,
+          "position": "C",
+          "birthDate": "2000-02-04"
+        },
+        {
           "name": "Emil Heineman",
           "id": 8482476,
           "position": "LW",
@@ -1814,6 +1814,12 @@
           "id": 8477950,
           "position": "D",
           "birthDate": "1995-10-24"
+        },
+        {
+          "name": "Isaiah George",
+          "id": 8483448,
+          "position": "D",
+          "birthDate": "2004-02-15"
         },
         {
           "name": "Ben Hutton",
@@ -4018,12 +4024,6 @@
           "birthDate": "2004-02-15"
         },
         {
-          "name": "Brayden Pachal",
-          "id": 8481167,
-          "position": "D",
-          "birthDate": "1999-08-23"
-        },
-        {
           "name": "Zayne Parekh",
           "id": 8484768,
           "position": "D",
@@ -4160,6 +4160,12 @@
           "id": 8480803,
           "position": "D",
           "birthDate": "1999-10-20"
+        },
+        {
+          "name": "Joshua Brown",
+          "id": 8477384,
+          "position": "D",
+          "birthDate": "1994-01-21"
         },
         {
           "name": "Mattias Ekholm",
@@ -4510,12 +4516,6 @@
           "id": 8482137,
           "position": "G",
           "birthDate": "2002-06-16"
-        },
-        {
-          "name": "Eric Comrie",
-          "id": 8477480,
-          "position": "G",
-          "birthDate": "1995-07-06"
         },
         {
           "name": "Alex Nedeljkovic",

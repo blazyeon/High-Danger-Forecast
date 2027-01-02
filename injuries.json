@@ -102,12 +102,6 @@
     "injured": true
   },
   {
-    "team": "CHI",
-    "player": "Patrick Kane",
-    "status": "dtd",
-    "injured": true
-  },
-  {
     "team": "CBJ",
     "player": "Mathieu Olivier",
     "status": "ir",
@@ -259,7 +253,7 @@
   },
   {
     "team": "NSH",
-    "player": "Ross Colton",
+    "player": "Ryan O&#x27;Reilly",
     "status": "dtd",
     "injured": true
   },
@@ -271,14 +265,8 @@
   },
   {
     "team": "NJD",
-    "player": "Luke Hughes",
-    "status": "dtd",
-    "injured": true
-  },
-  {
-    "team": "NJD",
     "player": "Anton Silaev",
-    "status": "out",
+    "status": "ir",
     "injured": true
   },
   {
@@ -296,18 +284,30 @@
   {
     "team": "NYI",
     "player": "Anthony Duclair",
-    "status": "out",
+    "status": "ir",
+    "injured": true
+  },
+  {
+    "team": "NYI",
+    "player": "Ben Hutton",
+    "status": "ir",
+    "injured": true
+  },
+  {
+    "team": "NYI",
+    "player": "Ryan Pulock",
+    "status": "ir",
     "injured": true
   },
   {
     "team": "NYI",
     "player": "Bo Horvat",
-    "status": "dtd",
+    "status": "ir",
     "injured": true
   },
   {
     "team": "NYI",
-    "player": "Mitchell Chaffee",
+    "player": "Victor Eklund",
     "status": "dtd",
     "injured": true
   },
@@ -384,21 +384,15 @@
     "injured": true
   },
   {
-    "team": "SJS",
-    "player": "Yaroslav Askarov",
-    "status": "ir",
+    "team": "PIT",
+    "player": "Evgeni Malkin",
+    "status": "out",
     "injured": true
   },
   {
     "team": "SJS",
     "player": "Zack Ostapchuk",
     "status": "ir",
-    "injured": true
-  },
-  {
-    "team": "SJS",
-    "player": "Michael Misa",
-    "status": "dtd",
     "injured": true
   },
   {
@@ -416,12 +410,6 @@
   {
     "team": "STL",
     "player": "Dillon Dube",
-    "status": "ir",
-    "injured": true
-  },
-  {
-    "team": "TBL",
-    "player": "Pontus Holmberg",
     "status": "ir",
     "injured": true
   },
@@ -476,6 +464,12 @@
   {
     "team": "TOR",
     "player": "Miles Wood",
+    "status": "ir",
+    "injured": true
+  },
+  {
+    "team": "TOR",
+    "player": "Nick Paul",
     "status": "ir",
     "injured": true
   },
